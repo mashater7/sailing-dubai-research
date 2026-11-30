@@ -1,5 +1,7 @@
 # Семейный яхтинг — исследование для VLASOVSAIL
 
+**[Подробные портреты гостей и страницы Сочи](family/guests/README.md)** · [Открыть наглядную карту](https://mashater7.github.io/sailing-dubai-research/family/guests/)
+
 **[Открыть удобный список с поиском](https://mashater7.github.io/sailing-dubai-research/family/)** · [Отдельный дубайский раздел](https://mashater7.github.io/sailing-dubai-research/)
 
 VLASOVSAIL — клуб морского отдыха в Сочи и Сириусе: прогулки с капитаном, целая яхта для своих, места в группе и отдельная рыбалка. Семейный отдых — подходящая рамка сравнения, хотя нынешнее предложение шире.
