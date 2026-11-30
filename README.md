@@ -1,6 +1,6 @@
 # Семейный яхтинг — исследование для VLASOVSAIL
 
-**[Подробные портреты гостей и страницы Сочи](family/guests/README.md)** · [Открыть наглядную карту](https://mashater7.github.io/sailing-dubai-research/family/guests/)
+**[Зачем люди идут в море: мотивы и план сайта Сочи](family/guests/README.md)** · [Открыть наглядную карту](https://mashater7.github.io/sailing-dubai-research/family/guests/)
 
 **[Открыть удобный список с поиском](https://mashater7.github.io/sailing-dubai-research/family/)** · [Отдельный дубайский раздел](https://mashater7.github.io/sailing-dubai-research/)
 
