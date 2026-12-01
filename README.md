@@ -1,5 +1,7 @@
 # Семейный яхтинг — исследование для VLASOVSAIL
 
+**[Черновой макет главной Сочи](sochi/README.md)** · [Открыть макет](https://mashater7.github.io/sailing-dubai-research/sochi/)
+
 **[Зачем люди идут в море: мотивы и план сайта Сочи](family/guests/README.md)** · [Открыть наглядную карту](https://mashater7.github.io/sailing-dubai-research/family/guests/)
 
 **[Открыть удобный список с поиском](https://mashater7.github.io/sailing-dubai-research/family/)** · [Отдельный дубайский раздел](https://mashater7.github.io/sailing-dubai-research/)
