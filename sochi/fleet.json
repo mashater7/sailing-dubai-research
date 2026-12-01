@@ -1,0 +1,89 @@
+{
+  "capturedDate": "2026-11-29",
+  "boats": [
+    {
+      "id": "alysia",
+      "name": "АлисиА",
+      "type": "sailing_yacht",
+      "model": "Beneteau Oceanis 43",
+      "capacityLabel": "До 10 гостей + 2 экипаж",
+      "capacityNote": "",
+      "price": 16000,
+      "unit": "₽ / час · весь борт",
+      "image": "../family/guests/assets/2757ce5f29c7b788.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24567/"
+    },
+    {
+      "id": "arabella",
+      "name": "Арабелла",
+      "type": "sailing_yacht",
+      "model": "ЛЭС-35",
+      "capacityLabel": "До 10 гостей + 2 экипаж",
+      "capacityNote": "",
+      "price": 10000,
+      "unit": "₽ / час · весь борт",
+      "image": "../family/guests/assets/548f2d9d940c217a.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24a95/"
+    },
+    {
+      "id": "shadow",
+      "name": "Шэдоу",
+      "type": "sailing_yacht",
+      "model": "Beneteau Oceanis 38",
+      "capacityLabel": "До 10 гостей + 2 экипаж",
+      "capacityNote": "",
+      "price": 16000,
+      "unit": "₽ / час · весь борт",
+      "image": "assets/191d7a368eb8f632.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24ac7/"
+    },
+    {
+      "id": "silvia",
+      "name": "Сильвия",
+      "type": "motor_boat",
+      "model": "Chaparral Sunesta 250",
+      "capacityLabel": "До 10 гостей + 2 экипаж",
+      "capacityNote": "",
+      "price": 11000,
+      "unit": "₽ / час · весь борт",
+      "image": "assets/9cf84d2e958785c7.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24aae/"
+    },
+    {
+      "id": "dragonfly",
+      "name": "DragonFly",
+      "type": "motor_boat",
+      "model": null,
+      "capacityLabel": "Вместимость 7 человек",
+      "capacityNote": "В карточке не разделены гости и экипаж.",
+      "price": 15000,
+      "unit": "₽ / час · весь борт",
+      "image": "assets/0bb69680c9b3b247.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24eda/"
+    },
+    {
+      "id": "grandezza",
+      "name": "Grandezza",
+      "type": "motor_yacht",
+      "model": null,
+      "capacityLabel": "Вместимость 9 человек",
+      "capacityNote": "В карточке не разделены гости и экипаж.",
+      "price": 9500,
+      "unit": "₽ / час · весь борт",
+      "image": "assets/70016baf7a488d31.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24fab/"
+    },
+    {
+      "id": "adel",
+      "name": "Адель",
+      "type": "motor_yacht",
+      "model": "Beneteau 34",
+      "capacityLabel": "Вместимость уточняется",
+      "capacityNote": "",
+      "price": 15000,
+      "unit": "₽ / час · весь борт",
+      "image": "assets/cdea55369fa947d7.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f24ff5/"
+    }
+  ]
+}
