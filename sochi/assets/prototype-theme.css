@@ -1,0 +1,152 @@
+/* Shared prototype styling. Pantone 2027: 14-4812 Aqua Splash.
+   #85CED1 is a screen approximation of the TCX colour, not a print formula.
+   Official selection: https://www.pantone.com/color-of-the-year/2027
+   Screen reference: https://columbiaomnistudio.com/pages/pantone-fhi-hex-rgb-color-chart */
+:root {
+  --aqua-splash: #85ced1;
+  --aqua-light: #eaf6f5;
+  --aqua-hover: #a0dcdd;
+  --color-page: #f7fbfa;
+  --color-surface: #ffffff;
+  --color-text: #183b3e;
+  --color-text-secondary: #486367;
+  --color-accent: var(--aqua-splash);
+  --color-on-accent: #12383c;
+  --color-border: #d5e5e4;
+  --color-input-border: #6b8587;
+  --color-focus: #17616a;
+  --radius-large: 30px;
+  --radius-card: 22px;
+  --radius-image: 20px;
+  --radius-control: 14px;
+  color-scheme: light;
+}
+body { background: var(--color-page); color: var(--color-text); }
+.draft { background: var(--aqua-light); border-color: var(--color-border); color: var(--color-text-secondary); }
+.header { padding-top: 24px; padding-bottom: 24px; }
+.header nav a { text-decoration-color: #6b8587; text-underline-offset: 6px; }
+.header a[aria-current="page"] { text-decoration-color: var(--color-text); }
+.hero { border-radius: var(--radius-large); isolation: isolate; }
+.hero-image { border-radius: inherit; }
+.hero::after { background: rgba(8, 28, 32, .64); }
+.hero .hero-intro { color: #ffffff; }
+.button,
+.hero .button,
+.booking > summary,
+.simple-booking form > .button,
+.booking form > .button {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 13px 26px;
+  min-height: 48px;
+  box-shadow: 0 4px 14px rgba(18, 56, 60, .08);
+  transition: background-color 150ms ease-out, box-shadow 150ms ease-out;
+}
+.button:focus-visible,
+.booking > summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+button:focus-visible,
+a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+.hero a:focus-visible { outline-color: #ffffff; }
+.section-intro,
+.trip-intro p,
+.small,
+.fact p,
+.direction p,
+.booking-steps p,
+details p,
+.booking-preview,
+.boat .crew,
+.footer { color: var(--color-text-secondary); }
+.page-block,
+.choose,
+.footer { border-color: var(--color-border); }
+.direction {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+.trip-gallery img,
+.moments-gallery img,
+.boat img {
+  border-radius: var(--radius-image);
+  outline: 1px solid rgba(0, 0, 0, .08);
+  outline-offset: -1px;
+}
+.trip-gallery a { border-radius: var(--radius-image); }
+.fact {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--aqua-light);
+}
+.fact h2 { color: var(--color-text); }
+.simple-booking,
+.booking form {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--aqua-light);
+}
+input,
+select,
+textarea {
+  border-color: var(--color-input-border);
+  border-radius: var(--radius-control);
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+.faq details {
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: 18px 22px;
+  margin-bottom: 10px;
+  background: var(--color-surface);
+}
+.booking-steps li {
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 20px;
+  background: var(--color-surface);
+}
+.booking-steps li::before {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  border-radius: 50%;
+  color: var(--color-text);
+  background: var(--aqua-light);
+}
+.video-place,
+.media-slot,
+.placeholder {
+  border-color: var(--color-input-border);
+  border-radius: var(--radius-card);
+  background: var(--aqua-light);
+}
+.yandex-reviews iframe { border-radius: var(--radius-control); }
+@media (hover: hover) {
+  .button:hover,
+  .hero .button:hover,
+  .booking > summary:hover,
+  .simple-booking form > .button:hover,
+  .booking form > .button:hover { background: var(--aqua-hover); color: var(--color-on-accent); }
+  .header nav a:hover { text-decoration-color: var(--color-text); }
+}
+@media (max-width: 650px) {
+  .header { padding-top: 18px; padding-bottom: 18px; }
+  .hero { border-radius: 24px; }
+  .direction { padding: 20px; }
+  .fact { border-radius: 20px; }
+  .booking-steps li { padding: 20px 20px 20px 62px; }
+  .booking-steps li::before { left: 18px; top: 19px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button, .hero .button, .booking > summary { transition: none; }
+}
