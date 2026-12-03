@@ -1,3 +1,4 @@
+import {initMediaGalleries} from './media-gallery.mjs?v=20261204';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
@@ -20,8 +21,4 @@ document.querySelectorAll('.enquiry-form').forEach(form=>{
  form.querySelector('[type=submit]').disabled=false;
 });
 const filters=document.querySelectorAll('[data-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('[data-boat-type]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.boatType!==button.dataset.filter;if(!card.hidden)count++;});document.querySelector('[data-filter-status]').textContent=`Показано карточек: ${count}.`;}));
-const dialog=document.querySelector('.lightbox');
-if(dialog){let images=[],index=0,origin=null;const render=()=>{const a=images[index];dialog.querySelector('img').src=a.href;dialog.querySelector('img').alt=a.querySelector('img')?.alt||'Фотография с прогулки';dialog.querySelector('.lightbox-count').textContent=`${index+1} / ${images.length}`;};
- document.querySelectorAll('[data-gallery]').forEach(gallery=>gallery.addEventListener('click',event=>{const a=event.target.closest('a[data-photo]');if(!a)return;event.preventDefault();images=[...gallery.querySelectorAll('a[data-photo]')];index=images.indexOf(a);origin=a;render();dialog.showModal();}));
- const step=n=>{index=(index+n+images.length)%images.length;render();};dialog.querySelector('[data-prev]').addEventListener('click',()=>step(-1));dialog.querySelector('[data-next]').addEventListener('click',()=>step(1));dialog.querySelector('.lightbox-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}if(e.key==='ArrowRight'){e.preventDefault();step(1);}});dialog.addEventListener('close',()=>origin?.focus());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
-}
+initMediaGalleries();

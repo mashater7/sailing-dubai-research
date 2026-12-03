@@ -1,0 +1,34 @@
+// Shared native viewer for the mixed album and existing yacht photo galleries.
+export function initMediaGalleries(){
+ const dialog=document.querySelector('.lightbox');if(!dialog)return;
+ const image=dialog.querySelector('.lightbox-image');
+ const video=document.createElement('video');video.className='lightbox-video';video.controls=true;video.playsInline=true;video.hidden=true;video.preload='metadata';dialog.insertBefore(video,dialog.querySelector('.lightbox-controls'));
+ const caption=document.createElement('p');caption.className='lightbox-caption';dialog.insertBefore(caption,dialog.querySelector('.lightbox-controls'));
+ let items=[],index=0,origin=null;
+ const stop=()=>{video.pause();video.removeAttribute('src');video.load();video.hidden=true;};
+ const render=()=>{
+  stop();const item=items[index];const isVideo=item.dataset.media==='video';
+  image.hidden=isVideo;image.removeAttribute('src');caption.textContent=item.dataset.caption||'';
+  if(isVideo){video.hidden=false;video.poster=item.querySelector('video')?.poster||'';video.src=item.href;video.play().catch(()=>{});}
+  else{image.src=item.href;image.alt=item.querySelector('img')?.alt||'Фотография с прогулки';}
+  dialog.querySelector('.lightbox-count').textContent=`${index+1} / ${items.length}`;
+ };
+ const step=n=>{if(items.length){index=(index+n+items.length)%items.length;render();}};
+ document.querySelectorAll('[data-gallery]').forEach(gallery=>gallery.addEventListener('click',event=>{
+  const a=event.target.closest('a[data-photo],a[data-media]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();items=[...gallery.querySelectorAll('a[data-photo],a[data-media]')].sort((a,b)=>Number(a.dataset.mediaOrder||0)-Number(b.dataset.mediaOrder||0));index=items.indexOf(a);origin=a;dialog.setAttribute('aria-label','Фото и видео с наших прогулок');dialog.showModal();render();updatePreviews();
+ }));
+ dialog.querySelector('[data-prev]').setAttribute('aria-label','Предыдущий кадр');dialog.querySelector('[data-next]').setAttribute('aria-label','Следующий кадр');
+ dialog.querySelector('[data-prev]').addEventListener('click',()=>step(-1));dialog.querySelector('[data-next]').addEventListener('click',()=>step(1));dialog.querySelector('.lightbox-close').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('keydown',e=>{if(e.target===video)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1);}});
+ dialog.addEventListener('close',()=>{stop();origin?.focus({preventScroll:true});updatePreviews();});
+ dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();});
+ let touch=null;image.addEventListener('pointerdown',e=>{touch={x:e.clientX,y:e.clientY};});image.addEventListener('pointerup',e=>{if(touch&&Math.abs(e.clientX-touch.x)>60&&Math.abs(e.clientY-touch.y)<80)step(e.clientX<touch.x?1:-1);touch=null;});
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');const previews=[...document.querySelectorAll('[data-media-gallery] video')];
+ const visible=new Set();function updatePreviews(){for(const v of previews){const canPlay=visible.has(v)&&!reduced.matches&&!document.hidden&&!dialog.open;if(canPlay){if(!v.getAttribute('src'))v.src=v.dataset.previewSrc;v.play().catch(()=>{});}else v.pause();}}
+ const observer=new IntersectionObserver(entries=>{for(const {target,isIntersecting} of entries){if(isIntersecting)visible.add(target);else visible.delete(target);}updatePreviews();},{threshold:.25});previews.forEach(v=>observer.observe(v));reduced.addEventListener('change',updatePreviews);document.addEventListener('visibilitychange',updatePreviews);dialog.addEventListener('click',updatePreviews);
+ document.querySelectorAll('[data-media-gallery]').forEach(gallery=>{
+  const section=gallery.closest('section');const prev=section.querySelector('[data-gallery-prev]');const next=section.querySelector('[data-gallery-next]');const state=()=>{prev.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2;};
+  prev.addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.75,behavior:reduced.matches?'instant':'smooth'}));next.addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.75,behavior:reduced.matches?'instant':'smooth'}));gallery.addEventListener('scroll',state,{passive:true});new ResizeObserver(state).observe(gallery);state();
+ });
+}

@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-03T21:05:33.498Z",
+  "compiledAt": "2026-12-03T22:29:10.962Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -415,6 +415,42 @@
       "note": "SIL Open Font License.",
       "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
       "bytes": 4387
+    },
+    {
+      "file": "assets/sea-150.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 галерея/sea-150.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/150",
+      "note": "Адлер указан в публикации; дельфины видны в кадре. Web H.264 540p.",
+      "sha256": "a81d892395caa800872edf2474caf2b9851e359833c098252b5d05a273706a82",
+      "bytes": 3274862
+    },
+    {
+      "file": "assets/sea-196.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 галерея/sea-196.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/196",
+      "note": "Арабелла и капитан Эдвард подписаны на видео; собственная сочинская яхта. Web H.264 540p.",
+      "sha256": "ba92a97724a1201853d480d577920842decbdce68fd957957f9b3801757407fb",
+      "bytes": 2556376
+    },
+    {
+      "file": "assets/tg-150.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 галерея/tg-150.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/150",
+      "note": "Кадр видео на 2 секунде.",
+      "sha256": "af99720861352c541e09de78e3e2dfc3250310bb1b584e0284ee75480e633e27",
+      "bytes": 26590
+    },
+    {
+      "file": "assets/tg-196.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 галерея/tg-196.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/196",
+      "note": "Кадр видео на 2 секунде.",
+      "sha256": "32cc72013e1497999bcc0cf37750ce4857cc7548403b68d574cf1b668594f2f3",
+      "bytes": 32043
     }
   ]
 }
