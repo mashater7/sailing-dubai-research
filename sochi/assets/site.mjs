@@ -5,7 +5,7 @@ toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expan
 nav?.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle?.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});
 document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
-matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
+matchMedia('(min-width:1025px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
 document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const target=document.querySelector(a.getAttribute('href'));if(target?.tagName==='DETAILS')target.open=true;}));
 document.querySelectorAll('.enquiry-form').forEach(form=>{
  const date=form.elements.namedItem('date');if(date)date.min=moscowToday();

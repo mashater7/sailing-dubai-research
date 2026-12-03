@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-03T20:04:00.062Z",
+  "compiledAt": "2026-12-03T21:00:01.373Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -397,6 +397,24 @@
       "note": "Кадр исходного видео на 2 секунде.",
       "sha256": "4c91b65034f28e5c70c70d6ecfc16bbc9b26513cc6236cc32b550c54155ff0e7",
       "bytes": 63045
+    },
+    {
+      "file": "assets/Manrope.ttf",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-03/fonts/Manrope.ttf",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "note": "Локальный Manrope, variable 200–800, кириллица.",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "bytes": 164700
+    },
+    {
+      "file": "assets/Manrope-LICENSE.txt",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-03/fonts/Manrope-LICENSE.txt",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "note": "SIL Open Font License.",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "bytes": 4387
     }
   ]
 }
