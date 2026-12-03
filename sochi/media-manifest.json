@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-03T22:29:10.962Z",
+  "compiledAt": "2026-12-03T22:53:48.661Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -399,22 +399,22 @@
       "bytes": 63045
     },
     {
-      "file": "assets/Manrope.ttf",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-03/fonts/Manrope.ttf",
-      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
-      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/manrope",
-      "note": "Локальный Manrope, variable 200–800, кириллица.",
-      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
-      "bytes": 164700
+      "file": "assets/GolosText.ttf",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/GolosText.ttf",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/golostext/GolosText%5Bwght%5D.ttf",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/golostext",
+      "note": "Локальный Golos Text с кириллицей.",
+      "sha256": "7beaf350d662e9304e61f0781d90ff340ed013c04b2e56607a160db444be2a4c",
+      "bytes": 180364
     },
     {
-      "file": "assets/Manrope-LICENSE.txt",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-03/fonts/Manrope-LICENSE.txt",
-      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
-      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "file": "assets/GolosText-LICENSE.txt",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/GolosText-LICENSE.txt",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/golostext/OFL.txt",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/golostext",
       "note": "SIL Open Font License.",
-      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
-      "bytes": 4387
+      "sha256": "ff532f9e8789f09a9fdffc3c0954eedfb0a48be77b2e2eb90f5f82e4f347f50c",
+      "bytes": 4394
     },
     {
       "file": "assets/sea-150.mp4",
@@ -451,6 +451,60 @@
       "note": "Кадр видео на 2 секунде.",
       "sha256": "32cc72013e1497999bcc0cf37750ce4857cc7548403b68d574cf1b668594f2f3",
       "bytes": 32043
+    },
+    {
+      "file": "assets/shoot.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/shoot.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/182",
+      "note": "Фотосессия на Алисии: подтверждена подписью и просмотренными кадрами. H.264 540p.",
+      "sha256": "4c02a98bd888274078057346d9f56b27582211ce110cd387a77ef2a6c51361de",
+      "bytes": 1086453
+    },
+    {
+      "file": "assets/sunset.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/sunset.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/140",
+      "note": "Закат с собственной прогулки; кадры проверены. H.264 540p.",
+      "sha256": "1ed638d47f183828d4b83a24771f75368a33867770f23d1738402ae183a0d484",
+      "bytes": 1470545
+    },
+    {
+      "file": "assets/dolphins.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/dolphins.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/140",
+      "note": "Дельфины рядом с бортом; кадры проверены. H.264 540p.",
+      "sha256": "7ea3a943c38dc3ce24741a5127ec84c18ff8f99ea26f6cb96b44b81b9196c901",
+      "bytes": 7536672
+    },
+    {
+      "file": "assets/shoot.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/shoot.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/182",
+      "note": "Постер фотосессии, секунда1.",
+      "sha256": "9bbae89065ad69ba750e3e99ffe00a028eb9f1c8fda37d2aec88382955d6d85a",
+      "bytes": 33382
+    },
+    {
+      "file": "assets/sunset.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/sunset.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/140",
+      "note": "Постер заката, секунда4.",
+      "sha256": "7bb9d4ba99d71f17cb1ebaef717c1153e5f1c9d4c28913a80aef52826071340b",
+      "bytes": 37871
+    },
+    {
+      "file": "assets/dolphins.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-04 акценты/dolphins.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/140",
+      "note": "Постер дельфинов, секунда4.",
+      "sha256": "fd9a3a8dbcb9edfb9e977215a751c9448782dd14ed6ee69d9edafadf2e5aec19",
+      "bytes": 41026
     }
   ]
 }
