@@ -1,0 +1,402 @@
+{
+  "compiledAt": "2026-12-03T20:03:03.732Z",
+  "market": "Сочи / Сириус",
+  "files": [
+    {
+      "file": "assets/2757ce5f29c7b788.jpg",
+      "sourceFile": "recovery/taplink/site/assets/2757ce5f29c7b788.jpg",
+      "sourceUrl": "https://taplink.st/p/b/b/3/e/64967591.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24567/",
+      "note": "",
+      "sha256": "ed5eb8a076e830df92d22a22037d9bd55fe00456f6df3c031af1e24757431559",
+      "bytes": 82272
+    },
+    {
+      "file": "assets/22a2140eeff331dc.jpg",
+      "sourceFile": "recovery/taplink/site/assets/22a2140eeff331dc.jpg",
+      "sourceUrl": "https://taplink.st/p/5/c/5/d/64967595.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24567/",
+      "note": "",
+      "sha256": "ab3215e804afb29be6e2153ebf08a225c63ed1623f0565ad689eaf8420382cdf",
+      "bytes": 133397
+    },
+    {
+      "file": "assets/fd26e9464d2f8049.jpg",
+      "sourceFile": "recovery/taplink/site/assets/fd26e9464d2f8049.jpg",
+      "sourceUrl": "https://taplink.st/p/f/2/7/8/64967598.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24567/",
+      "note": "",
+      "sha256": "c21e2e5e005ae1d3cefdaccce2227fc29532e424d6f7de8de3f43d9f1f6b317a",
+      "bytes": 177097
+    },
+    {
+      "file": "assets/494a560d16d7cde1.jpg",
+      "sourceFile": "recovery/taplink/site/assets/494a560d16d7cde1.jpg",
+      "sourceUrl": "https://taplink.st/p/7/3/b/f/64967599.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24567/",
+      "note": "",
+      "sha256": "04027ffd0e5344af17121bb48daacfc89e64081c62461785c9261b22ff050891",
+      "bytes": 89798
+    },
+    {
+      "file": "assets/97107257f6e0167a.jpg",
+      "sourceFile": "recovery/taplink/site/assets/97107257f6e0167a.jpg",
+      "sourceUrl": "https://taplink.st/p/1/f/7/3/64967603.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24567/",
+      "note": "",
+      "sha256": "7245346e8899a54868d28cff417f3bb28bfebe8ba6d866886bd3bd7c665a1e01",
+      "bytes": 190584
+    },
+    {
+      "file": "assets/548f2d9d940c217a.jpg",
+      "sourceFile": "recovery/taplink/site/assets/548f2d9d940c217a.jpg",
+      "sourceUrl": "https://taplink.st/p/4/d/9/1/64970289.jpg?1",
+      "sourcePage": "https://vlasovsail.com/p/f24a95/",
+      "note": "",
+      "sha256": "6a72a816f541c870825d58e2caa84361fe5dc4b4b8a294f24bece69f3e785bb5",
+      "bytes": 71162
+    },
+    {
+      "file": "assets/67deb83e94712350.jpg",
+      "sourceFile": "recovery/taplink/site/assets/67deb83e94712350.jpg",
+      "sourceUrl": "https://taplink.st/p/6/0/3/0/64970292.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24a95/",
+      "note": "",
+      "sha256": "de2de787f215336afa0dbb326a155aa01bc25821dad01b3b121a861acfd0be8b",
+      "bytes": 68191
+    },
+    {
+      "file": "assets/63e8d37e226957a5.jpg",
+      "sourceFile": "recovery/taplink/site/assets/63e8d37e226957a5.jpg",
+      "sourceUrl": "https://taplink.st/p/9/e/8/0/64970295.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24a95/",
+      "note": "",
+      "sha256": "0699c3d57a0103a730d721213d34ba410f46eb6ba7f912921f086ebbda91b877",
+      "bytes": 54559
+    },
+    {
+      "file": "assets/7c5629d9e2560258.jpg",
+      "sourceFile": "recovery/taplink/site/assets/7c5629d9e2560258.jpg",
+      "sourceUrl": "https://taplink.st/p/8/3/e/1/64972192.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "19d5d971d29016029276b3b7d3c07b95157089fd335a9cfba2652e9fe1781f25",
+      "bytes": 49721
+    },
+    {
+      "file": "assets/d6dffffea14fa5d8.jpg",
+      "sourceFile": "recovery/taplink/site/assets/d6dffffea14fa5d8.jpg",
+      "sourceUrl": "https://taplink.st/p/a/e/e/d/64972196.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "0697851178fbc96d64052a6d05235d3b81c66270c6e2617fbf7dd3a5393e192c",
+      "bytes": 72383
+    },
+    {
+      "file": "assets/191d7a368eb8f632.jpg",
+      "sourceFile": "recovery/taplink/site/assets/191d7a368eb8f632.jpg",
+      "sourceUrl": "https://taplink.st/p/a/1/4/5/64972199.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "5387baf007c78c65dfdff0694b1d7afe58f8ffba23f23d9faddcf7b8eac0152f",
+      "bytes": 73710
+    },
+    {
+      "file": "assets/12ee404881a6dbfe.jpg",
+      "sourceFile": "recovery/taplink/site/assets/12ee404881a6dbfe.jpg",
+      "sourceUrl": "https://taplink.st/p/1/5/3/3/64972200.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "60d4f20389f3899b30f280778f8aa77babb2c946749e15a0acfdf25da497d132",
+      "bytes": 72122
+    },
+    {
+      "file": "assets/33c3e2f5685b7b7f.jpg",
+      "sourceFile": "recovery/taplink/site/assets/33c3e2f5685b7b7f.jpg",
+      "sourceUrl": "https://taplink.st/p/c/1/c/4/64972202.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "232365af01df2008481f7a74c769ec54f17815705ab02ac8b8264a37428bb9c5",
+      "bytes": 68897
+    },
+    {
+      "file": "assets/f9a5cf0e34103976.jpg",
+      "sourceFile": "recovery/taplink/site/assets/f9a5cf0e34103976.jpg",
+      "sourceUrl": "https://taplink.st/p/7/6/5/c/64972204.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "627fbe74b75dc9f301019230c854c30b5111ab4af0d7b88836f346681387e06a",
+      "bytes": 71920
+    },
+    {
+      "file": "assets/3d815b533a4fb070.jpg",
+      "sourceFile": "recovery/taplink/site/assets/3d815b533a4fb070.jpg",
+      "sourceUrl": "https://taplink.st/p/6/c/5/4/64972210.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "5082f09a5a6e9d90de2d2e10bff3e90b74b72e040a18e7555e4d153232a2a489",
+      "bytes": 66255
+    },
+    {
+      "file": "assets/7254b269e1f98689.jpg",
+      "sourceFile": "recovery/taplink/site/assets/7254b269e1f98689.jpg",
+      "sourceUrl": "https://taplink.st/p/7/8/5/9/64972215.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ac7/",
+      "note": "",
+      "sha256": "076633c9252ea8f43a2857f47a7e75dbd0247a65ee3f310b747ff67d506ac1d7",
+      "bytes": 68275
+    },
+    {
+      "file": "assets/9cf84d2e958785c7.jpg",
+      "sourceFile": "recovery/taplink/site/assets/9cf84d2e958785c7.jpg",
+      "sourceUrl": "https://taplink.st/p/6/0/f/a/64970334.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24aae/",
+      "note": "",
+      "sha256": "3058ed9cff7391222e2d299cedd919c53339b963f1c2c13facee48985f9bb6fc",
+      "bytes": 126248
+    },
+    {
+      "file": "assets/4741def4a7c4c0e7.jpg",
+      "sourceFile": "recovery/taplink/site/assets/4741def4a7c4c0e7.jpg",
+      "sourceUrl": "https://taplink.st/p/8/b/5/f/64970340.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24aae/",
+      "note": "",
+      "sha256": "5fb43c027137ddc538f3b2e32b0c931a7e64dfaa3f6490cf9d40fbeee434ef03",
+      "bytes": 132998
+    },
+    {
+      "file": "assets/176e7854059cefcb.jpg",
+      "sourceFile": "recovery/taplink/site/assets/176e7854059cefcb.jpg",
+      "sourceUrl": "https://taplink.st/p/e/1/0/c/64970350.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24aae/",
+      "note": "",
+      "sha256": "1482aef9944e0a1fe2355fc917927051df8938788d3b37b080de717435a45740",
+      "bytes": 146060
+    },
+    {
+      "file": "assets/0bb69680c9b3b247.jpg",
+      "sourceFile": "recovery/taplink/site/assets/0bb69680c9b3b247.jpg",
+      "sourceUrl": "https://taplink.st/p/2/c/3/7/64971984.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "1e982bfe3952d54bfa00028a3be03e946bb1414c7e20db2cb576e3abc840782b",
+      "bytes": 88096
+    },
+    {
+      "file": "assets/c8270f6bc477d8ca.jpg",
+      "sourceFile": "recovery/taplink/site/assets/c8270f6bc477d8ca.jpg",
+      "sourceUrl": "https://taplink.st/p/9/5/e/3/64971978.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "d4523325d676e1d99d757882d9ed582ce5bd3da91582b31c0325d0393232d36d",
+      "bytes": 104942
+    },
+    {
+      "file": "assets/beaf3ddf2c490b66.jpg",
+      "sourceFile": "recovery/taplink/site/assets/beaf3ddf2c490b66.jpg",
+      "sourceUrl": "https://taplink.st/p/3/1/b/5/64971987.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "c56f0391be6877fe866bbccc13b8b3629d1f8de279f433570067634729b1f867",
+      "bytes": 42091
+    },
+    {
+      "file": "assets/dfbbde9e5fc3ca2f.jpg",
+      "sourceFile": "recovery/taplink/site/assets/dfbbde9e5fc3ca2f.jpg",
+      "sourceUrl": "https://taplink.st/p/1/1/4/9/64971990.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "afaca66f122e87759b91d0bcb16d69da89c20683bb6e4507d14835ba5b6a3939",
+      "bytes": 90774
+    },
+    {
+      "file": "assets/c82b5aa07b556ffe.jpg",
+      "sourceFile": "recovery/taplink/site/assets/c82b5aa07b556ffe.jpg",
+      "sourceUrl": "https://taplink.st/p/6/5/1/c/64971997.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "3fec9ae8c939fded59982dbaae7ee6d9b8a24043fd8b0c0a6f78ca594971e9e0",
+      "bytes": 79220
+    },
+    {
+      "file": "assets/8244794eedd8aceb.jpg",
+      "sourceFile": "recovery/taplink/site/assets/8244794eedd8aceb.jpg",
+      "sourceUrl": "https://taplink.st/p/9/5/1/f/64971999.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24eda/",
+      "note": "",
+      "sha256": "300d2d459495adce9a5724fc0a9ed1228112bc8d3b13b64086801f2ac4936daf",
+      "bytes": 100197
+    },
+    {
+      "file": "assets/70016baf7a488d31.jpg",
+      "sourceFile": "recovery/taplink/site/assets/70016baf7a488d31.jpg",
+      "sourceUrl": "https://taplink.st/p/7/a/4/e/64972331.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24fab/",
+      "note": "",
+      "sha256": "6a28329ff26d8d503f39558660b583e788bed145675f6e2a9bae4d719a6ec51b",
+      "bytes": 58194
+    },
+    {
+      "file": "assets/eee6d47a33e44783.jpg",
+      "sourceFile": "recovery/taplink/site/assets/eee6d47a33e44783.jpg",
+      "sourceUrl": "https://taplink.st/p/6/b/3/7/64972335.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24fab/",
+      "note": "",
+      "sha256": "1a8879c7db3a38e9748a9da8dcf3a1e1b281d0fd846ebd6f95e7d022dc8cde0b",
+      "bytes": 63544
+    },
+    {
+      "file": "assets/9f42937d3a26a36a.jpg",
+      "sourceFile": "recovery/taplink/site/assets/9f42937d3a26a36a.jpg",
+      "sourceUrl": "https://taplink.st/p/1/f/9/d/64972345.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24fab/",
+      "note": "",
+      "sha256": "158eee8c6b7c35b24d4519a15357209b8e5408f71d613a37f9a500c596fe5b98",
+      "bytes": 72271
+    },
+    {
+      "file": "assets/cdea55369fa947d7.jpg",
+      "sourceFile": "recovery/taplink/site/assets/cdea55369fa947d7.jpg",
+      "sourceUrl": "https://taplink.st/p/4/c/f/3/64972553.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ff5/",
+      "note": "",
+      "sha256": "990329fa05fdbe5fec4f9feca0733db232411958d1e352a1ff031e8e2dec6d9e",
+      "bytes": 73826
+    },
+    {
+      "file": "assets/12521ec1bfeb08b9.jpg",
+      "sourceFile": "recovery/taplink/site/assets/12521ec1bfeb08b9.jpg",
+      "sourceUrl": "https://taplink.st/p/1/a/2/2/64972554.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ff5/",
+      "note": "",
+      "sha256": "d86a0439cb31161e738d4e6fa7ecfeed685476dd3769c3d7ec5f82695450baff",
+      "bytes": 89636
+    },
+    {
+      "file": "assets/38f1fbcda813f858.jpg",
+      "sourceFile": "recovery/taplink/site/assets/38f1fbcda813f858.jpg",
+      "sourceUrl": "https://taplink.st/p/3/0/7/7/64972555.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ff5/",
+      "note": "",
+      "sha256": "50c542307bae8dd346b28e0ddde0d4d84c121f1d8815a5b190fe7803f4145648",
+      "bytes": 81860
+    },
+    {
+      "file": "assets/7f62cc07ca511b91.jpg",
+      "sourceFile": "recovery/taplink/site/assets/7f62cc07ca511b91.jpg",
+      "sourceUrl": "https://taplink.st/p/e/d/7/0/64972558.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f24ff5/",
+      "note": "",
+      "sha256": "5befcb3b9e9392a60135f4b7560ca01fdd8209a134acba4d905861b6f3af870b",
+      "bytes": 75073
+    },
+    {
+      "file": "assets/04d51bc2be8ec4f0.jpg",
+      "sourceFile": "recovery/taplink/site/assets/04d51bc2be8ec4f0.jpg",
+      "sourceUrl": "https://taplink.st/p/b/d/9/a/64965416.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "",
+      "sha256": "591a7a2b7b788ea24506c44ef92d2a2d6aa4ad6fbefd89d447e2ce68c26b54d4",
+      "bytes": 73889
+    },
+    {
+      "file": "assets/d8ce2ef145868bca.jpg",
+      "sourceFile": "recovery/taplink/site/assets/d8ce2ef145868bca.jpg",
+      "sourceUrl": "https://taplink.st/p/3/7/c/e/64971907.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "",
+      "sha256": "bf87d37ee7a5bde836b43defc2df2ad487acac8c1b8996bab38ce690c99a93ec",
+      "bytes": 53048
+    },
+    {
+      "file": "assets/3ecdbe6621a38a05.jpg",
+      "sourceFile": "recovery/taplink/site/assets/3ecdbe6621a38a05.jpg",
+      "sourceUrl": "https://taplink.st/p/7/c/2/a/64971919.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "",
+      "sha256": "b9930aaf45206165ffc960d854d9c80b97733290e009fdd64344b1f8e7e27348",
+      "bytes": 114800
+    },
+    {
+      "file": "assets/420b822253640ab3.jpg",
+      "sourceFile": "recovery/taplink/site/assets/420b822253640ab3.jpg",
+      "sourceUrl": "https://taplink.st/p/0/3/9/1/64971927.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "",
+      "sha256": "762fb0c741a0e6c2e1010c3c8d6d017a2e769e6c060cb1d581b4ea4540fe8229",
+      "bytes": 100718
+    },
+    {
+      "file": "assets/19fda0a17f402092.jpg",
+      "sourceFile": "recovery/taplink/site/assets/19fda0a17f402092.jpg",
+      "sourceUrl": "https://taplink.st/p/c/1/1/2/66308626.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f243aa/",
+      "note": "",
+      "sha256": "217ee75ec4725cc5e3b45c97110c7ffe336dd8606a4cc754ff95adeff4780fa3",
+      "bytes": 102059
+    },
+    {
+      "file": "assets/3aec0b24e927364b.jpg",
+      "sourceFile": "recovery/taplink/site/assets/3aec0b24e927364b.jpg",
+      "sourceUrl": "https://taplink.st/p/1/4/7/3/66308631.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f243aa/",
+      "note": "",
+      "sha256": "915641bf6758424b71c863fa21318844280fb9d048606914b6128f3df8ae58e7",
+      "bytes": 36591
+    },
+    {
+      "file": "assets/ee2b0c0c7177e852.jpg",
+      "sourceFile": "recovery/taplink/site/assets/ee2b0c0c7177e852.jpg",
+      "sourceUrl": "https://taplink.st/p/f/7/a/f/64965681.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f243aa/",
+      "note": "",
+      "sha256": "50d50f5cad62a579990ee776320d2f85a4c1ceb9c5bbc68d8fee13401f3de6e6",
+      "bytes": 85538
+    },
+    {
+      "file": "assets/82b1e03599bf3a63.jpg",
+      "sourceFile": "recovery/taplink/site/assets/82b1e03599bf3a63.jpg",
+      "sourceUrl": "https://taplink.st/p/8/2/5/0/66308641.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f243aa/",
+      "note": "",
+      "sha256": "6bb8b0e1af61818355120eed2bd797a98f4f0f03354a6b2d14ecb8eb69dced81",
+      "bytes": 150687
+    },
+    {
+      "file": "assets/e9c1e4e423f47f31.jpg",
+      "sourceFile": "recovery/taplink/site/assets/e9c1e4e423f47f31.jpg",
+      "sourceUrl": "https://taplink.st/p/3/9/6/1/64965676.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f243aa/",
+      "note": "",
+      "sha256": "4f21cd2c9dabd2da66f86b4d5d0036de0428e2bd21972d582568f8db24bee5c7",
+      "bytes": 64654
+    },
+    {
+      "file": "assets/photo_2026-05-15_08-53-36.jpg",
+      "sourceFile": "фоткии/photo_2026-05-15_08-53-36.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "Предоставлено владельцем в проекте; визуально читается имя АлисиА.",
+      "sha256": "665841642c07a220b07259dc07cbcddde10d57ba36659717e09f443562b87c0e",
+      "bytes": 193796
+    },
+    {
+      "file": "assets/tg-8695d81eb9de4fad.mp4",
+      "sourceFile": "recovery/taplink/site/assets/tg-8695d81eb9de4fad.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/198",
+      "note": "Сириус прямо указан в публикации о разовом пикнике; без переноса его цены и включений.",
+      "sha256": "81f4ac400d7c2cd03f90db81765da9a1aae29f26fa40eb67a8ee9f7c4af814a0",
+      "bytes": 3080852
+    },
+    {
+      "file": "assets/video-poster.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-03/video-poster.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/198",
+      "note": "Кадр исходного видео на 2 секунде.",
+      "sha256": "4c91b65034f28e5c70c70d6ecfc16bbc9b26513cc6236cc32b550c54155ff0e7",
+      "bytes": 63045
+    }
+  ]
+}
