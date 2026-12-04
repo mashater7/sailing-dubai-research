@@ -1,4 +1,5 @@
-import {initMediaGalleries} from './media-gallery.mjs?v=20261204';
+import {initMotion} from './interface-motion.mjs?v=20261204-v2';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261204-motion2';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
@@ -21,4 +22,5 @@ document.querySelectorAll('.enquiry-form').forEach(form=>{
  form.querySelector('[type=submit]').disabled=false;
 });
 const filters=document.querySelectorAll('[data-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('[data-boat-type]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.boatType!==button.dataset.filter;if(!card.hidden)count++;});document.querySelector('[data-filter-status]').textContent=`Показано карточек: ${count}.`;}));
+initMotion();
 initMediaGalleries();

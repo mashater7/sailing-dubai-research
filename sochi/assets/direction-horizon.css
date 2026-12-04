@@ -1,0 +1,116 @@
+@font-face{font-family:"Rubik";src:url('./direction-fonts/Rubik-Variable.ttf') format('truetype');font-style:normal;font-weight:300 900;font-display:swap}
+@font-face{font-family:"Literata";src:url('./direction-fonts/Literata-Italic-Variable.ttf') format('truetype');font-style:italic;font-weight:200 900;font-display:swap}
+/* Horizon — Apple Design: legible optical type, one clear action, light functional chrome.
+   Motion is supplied by the shared Emil layer; the sail and photograph share one rect. */
+.variant-page[data-direction="horizon"]{
+  --sea:#c8d7eb;--surface:#d7e2f0;--surface-deep:#b9cce6;--ink:#19394f;--muted:#38546a;
+  --accent:#89a8eb;--action:#244cbd;--action-on:#f5f7ff;--action-fill:#bed1fa;--action-on-fill:#19396f;--action-stroke:#657fab;
+  --line:#a0b4cf;font-family:Rubik,Arial,sans-serif;background:var(--sea);color:var(--ink);font-weight:400;
+}
+.variant-page[data-direction="horizon"] h1,
+.variant-page[data-direction="horizon"] h2,
+.variant-page[data-direction="horizon"] h3,
+.variant-page[data-direction="horizon"] button,
+.variant-page[data-direction="horizon"] input,
+.variant-page[data-direction="horizon"] select{font-family:Rubik,Arial,sans-serif}
+.variant-page[data-direction="horizon"] .header-inner{background:#d9e6f3d9;border-color:#eef4ff8c;box-shadow:0 7px 30px #395e8d0a;backdrop-filter:blur(20px) saturate(130%)}
+.variant-page[data-direction="horizon"] .brand-name{font-weight:550;letter-spacing:.045em}
+.variant-page[data-direction="horizon"] .brand-location{font-weight:400;letter-spacing:.13em}
+.variant-page[data-direction="horizon"] .main-nav{font-weight:400}
+
+
+.variant-page[data-direction="horizon"] .variant-photo,
+
+
+
+
+
+
+
+
+
+
+
+.variant-page[data-direction="horizon"] .variant-actions .button,
+.variant-page[data-direction="horizon"] .header-enquiry{--btn-bg:#244cbd;--btn-text:#f5f7ff;--btn-fill:#bfd2fc;--btn-fill-text:#19396f;--btn-border:#244cbd;font-family:Rubik,Arial,sans-serif;font-weight:450}
+.variant-page[data-direction="horizon"] .variant-actions .contact-link{color:#24456f;text-decoration-color:#6e88af;font-weight:400}
+
+
+.variant-page[data-direction="horizon"] h2{font-weight:450;letter-spacing:-.04em}
+.variant-page[data-direction="horizon"] .section-intro{color:#38546a}
+.variant-page[data-direction="horizon"] .service,
+.variant-page[data-direction="horizon"] .boat,
+.variant-page[data-direction="horizon"] .review-panel,
+.variant-page[data-direction="horizon"] .faq-list details{background:#d6e1ef;border-color:#afc2de;box-shadow:none}
+.variant-page[data-direction="horizon"] .service-body h3,
+.variant-page[data-direction="horizon"] .boat h3{font-weight:450;letter-spacing:-.035em}
+.variant-page[data-direction="horizon"] .service .text-link{--btn-text:#24436e;--btn-fill:#bfd1ed;--btn-fill-text:#1a3b6d;--btn-border:#6d86ab}
+.variant-page[data-direction="horizon"] .steps li{background:#d5e0ef;border-color:#afc2de}
+.variant-page[data-direction="horizon"] .steps li:before{background:#afc7ee;color:#214179;font-weight:500}
+.variant-page[data-direction="horizon"] .steps h3{font-weight:500}
+.variant-page[data-direction="horizon"] .booking-section{background:#b4c9e9;border-color:#9bb5da}
+.variant-page[data-direction="horizon"] .enquiry-form input,
+.variant-page[data-direction="horizon"] .enquiry-form select{background:#e0e9f4;border-color:#728fb7;font-weight:400}
+.variant-page[data-direction="horizon"] .enquiry-form label{font-weight:450}
+.variant-page[data-direction="horizon"] .form-note{color:#2d4c6a}
+.variant-page[data-direction="horizon"] .site-footer{background:#adbfdb;border-color:#95adcf}
+.variant-page[data-direction="horizon"] .site-footer p,
+.variant-page[data-direction="horizon"] .footer-bottom{color:#2e4a66}
+.variant-page[data-direction="horizon"] .album-video-mark{background:#244cbded;font-weight:450}
+.variant-page[data-direction="horizon"] .album-buttons button{border-color:#657fab;color:#244cbd}
+.variant-page[data-direction="horizon"] .album-buttons button:not(:disabled):hover{background:#b5c9ec}
+.variant-page[data-direction="horizon"] a:focus-visible,
+.variant-page[data-direction="horizon"] button:focus-visible,
+.variant-page[data-direction="horizon"] input:focus-visible{outline-color:#244cbd;outline-offset:5px}
+@media(min-width:1441px){
+  .variant-page[data-direction="horizon"] .variant-photo,
+
+}
+@media(max-width:1100px) and (min-width:761px){
+
+
+
+  .variant-page[data-direction="horizon"] .variant-photo,
+
+  .variant-page[data-direction="horizon"] .variant-kicker,
+  .variant-page[data-direction="horizon"] .variant-intro,
+
+
+}
+@media(max-width:760px){
+  .variant-page[data-direction="horizon"] .header-inner{background:#d9e6f3eb}
+  .variant-page[data-direction="horizon"] .main-nav{background:#d6e3f2;border-color:#9cb4d7}
+
+
+  .variant-page[data-direction="horizon"] .variant-photo,
+
+
+
+
+
+
+
+  .variant-page[data-direction="horizon"] .variant-actions .button{min-height:52px;font-size:14px}
+  .variant-page[data-direction="horizon"] .variant-actions .contact-link{min-height:38px;font-size:13px}
+
+
+  .variant-page[data-direction="horizon"] h2{font-size:31px}
+}
+@media(max-width:360px){
+
+
+  .variant-page[data-direction="horizon"] .variant-photo,
+
+  .variant-page[data-direction="horizon"] .variant-kicker,
+  .variant-page[data-direction="horizon"] .variant-intro,
+
+
+}
+@media(prefers-reduced-transparency:reduce){
+  .variant-page[data-direction="horizon"] .header-inner{background:#d9e6f3;backdrop-filter:none}
+}
+@media(prefers-contrast:more){
+  .variant-page[data-direction="horizon"] .header-inner{background:#d9e6f3;border-color:#657fab}
+  .variant-page[data-direction="horizon"] .service,
+  .variant-page[data-direction="horizon"] .boat{border-color:#657fab}
+}

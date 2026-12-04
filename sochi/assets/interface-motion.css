@@ -1,0 +1,6 @@
+/* Emil: under300ms for controls; marketing entrances are once, small, ease-out. */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-move:cubic-bezier(.77,0,.175,1);--action-ease:var(--ease-out)}
+.arrow-action{transition:transform 160ms var(--ease-out)}.arrow-action:active{transform:scale(.97)}.lightbox[open]{animation:none}
+@media(max-width:1024px) and (prefers-reduced-motion:no-preference){.main-nav{transform-origin:top right;opacity:0;transform:translateY(-6px) scale(.985);transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),display 180ms allow-discrete}.main-nav[data-open]{opacity:1;transform:none}@starting-style{.main-nav[data-open]{opacity:0;transform:translateY(-6px) scale(.985)}}}
+html[data-input="keyboard"],html[data-input="keyboard"] *{scroll-behavior:auto!important}html[data-input="keyboard"] :is(.action-fill,.action-label-hover,.action-arrow svg,.arrow-action,.main-nav,.contact-link svg){transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){.arrow-action{transition:none}.arrow-action:active{transform:none}.main-nav{transition:none!important}.lightbox{animation:none!important}}

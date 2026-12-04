@@ -1,0 +1,28 @@
+/* One intact photograph. Lettering stays inside the frame; the real sail is the foreground. */
+.variant-page .variant-hero{display:flex;flex-direction:column;align-items:center;isolation:isolate;width:100%;max-width:none;min-height:0;margin:16px auto 0;padding:0 24px 40px;overflow:visible;background:var(--sea);border-radius:0}
+.variant-scene{position:relative;isolation:isolate;container-type:inline-size;width:min(100%,calc(100svh - 250px),820px);min-width:0;aspect-ratio:1;overflow:hidden}
+.variant-page .variant-scene :is(.variant-photo,.variant-sail){position:absolute;inset:0;left:0;right:auto;top:0;bottom:auto;width:100%;height:100%;max-width:none;aspect-ratio:1;object-fit:contain;object-position:center;pointer-events:none;mask-image:none!important;-webkit-mask-image:none!important;filter:none;border-radius:0}
+.variant-scene .variant-photo{z-index:1}.variant-scene .variant-sail{z-index:3}
+.variant-page .variant-scene .variant-title{position:absolute;z-index:2;inset:0;width:100%;height:100%;max-width:none;margin:0;padding:0;font-size:11cqw;font-weight:450;line-height:1;letter-spacing:-.045em;color:#123c43;pointer-events:none;text-wrap:nowrap;text-shadow:none}
+.variant-page .variant-scene .variant-title .title-line{position:absolute;display:block;width:fit-content;max-width:none;white-space:nowrap;margin:0;padding:0;transform:none;line-height:1;font-size:1em;letter-spacing:inherit}
+.variant-page .variant-scene .variant-title .line-1{top:34%;left:10%;right:auto;font-style:normal}
+.variant-page .variant-scene .variant-title .line-2{top:43%;left:auto;right:4%;font-size:.82em;font-style:italic;letter-spacing:-.04em}
+.variant-page[data-direction="horizon"] .variant-scene .variant-title .line-2{font-family:Literata,Georgia,serif}
+.variant-page[data-direction="sol"] .variant-scene .variant-title .line-2{font-family:"PT Serif",Georgia,serif}
+.variant-page .variant-scene .variant-kicker{position:absolute;z-index:4;top:4.5%;left:5%;right:auto;bottom:auto;max-width:none;margin:0;font-size:clamp(10px,1.55cqw,13px);line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:#183f45}
+.variant-footer{display:flex;align-items:flex-start;justify-content:space-between;gap:26px;width:min(100%,calc(100svh - 250px),820px);padding:26px 0 0}
+.variant-page .variant-footer .variant-intro{position:static;inset:auto;width:47%;max-width:38ch;margin:0;font-size:15px;font-weight:400;line-height:1.65;color:var(--ink)}
+.variant-page .variant-footer .variant-actions{position:static;inset:auto;max-width:none;display:flex;align-items:flex-start;flex-direction:column;flex-wrap:wrap;gap:8px;margin:0;pointer-events:auto}
+.variant-page .variant-footer .variant-actions .contact-link{min-height:44px!important}
+.direction-switcher nav a{min-height:44px}
+@media(max-width:760px){.variant-page .variant-hero{padding:0 18px 32px;margin-top:12px}.variant-scene{width:100%;max-width:620px}.variant-footer{width:100%;max-width:620px;display:block;padding-top:24px}.variant-page .variant-footer .variant-intro{width:100%;max-width:38ch;font-size:15px}.variant-page .variant-footer .variant-actions{margin-top:20px;gap:8px}.variant-page .variant-scene .variant-title{font-size:12cqw}.variant-page .variant-scene .variant-title .line-1{left:9%;top:34%}.variant-page .variant-scene .variant-title .line-2{right:3%;top:44%;font-size:.8em}.variant-page .variant-scene .variant-kicker{font-size:9px;letter-spacing:.04em;left:5%;top:5%}}
+/* Filled lettering passes behind the canvas; only its fine outline continues over it. */
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline){position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;font-size:10.8cqw;line-height:1;font-weight:400;letter-spacing:-.035em;pointer-events:none}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .title-line{position:absolute;display:block;white-space:nowrap;width:fit-content;max-width:none;padding:0;margin:0;line-height:1;transform:none;letter-spacing:inherit}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{top:28%;left:8%;right:auto;font-size:1em;font-style:normal;font-weight:450}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{top:39%;left:26%;right:auto;font-size:1.65em;font-style:italic;font-weight:400;letter-spacing:-.05em;transform:rotate(-7deg);transform-origin:center}
+.variant-page[data-direction="brise"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{font-family:Onest,Arial,sans-serif}.variant-page[data-direction="brise"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{font-family:Lora,Georgia,serif}
+.variant-page[data-direction="horizon"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{font-family:Rubik,Arial,sans-serif}.variant-page[data-direction="horizon"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{font-family:Literata,Georgia,serif}
+.variant-page[data-direction="sol"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{font-family:Commissioner,Arial,sans-serif}.variant-page[data-direction="sol"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{font-family:"Marck Script",cursive;font-style:normal;letter-spacing:0;font-size:1.8em}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-2 em{font:inherit}
+.variant-letter-outline{visibility:hidden;z-index:4!important;color:transparent!important;-webkit-text-stroke:.8px #123c43}.scene-ready .variant-letter-outline{visibility:visible}.variant-letter-outline .title-line{color:transparent!important}

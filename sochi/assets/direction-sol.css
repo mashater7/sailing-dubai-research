@@ -1,0 +1,95 @@
+@font-face{font-family:"Commissioner";src:url('./direction-fonts/Commissioner.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Marck Script";src:url('./direction-fonts/MarckScript-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+/* Соль и солнце: warm coastal print, not a luxury-charter template.
+   The original sail photograph is shared by the two identical image planes.
+   The root compositor owns the foreground mask and all Emil motion. */
+body.variant-page[data-direction="sol"]{
+  --sea:#d8aa92;--surface:#e4bca4;--surface-deep:#ce9781;
+  --ink:#173f45;--muted:#344338;--accent:#9d432f;--line:#b77f66;
+  --action:#9d432f;--action-on:#f9e4d3;--action-fill:#173f45;
+  --action-on-fill:#f9e4d3;--action-stroke:#744c3b;
+  background:var(--sea);color:var(--ink);font-family:"Commissioner",Arial,sans-serif;
+  font-size:17px;font-weight:400;line-height:1.6;
+}
+body.variant-page[data-direction="sol"] :is(h1,h2,h3,input,select,button){font-family:"Commissioner",Arial,sans-serif}
+body.variant-page[data-direction="sol"] :is(h2,h3){font-weight:550;letter-spacing:-.035em}
+body.variant-page[data-direction="sol"] .site-header{top:0;padding-top:0}
+body.variant-page[data-direction="sol"] .header-inner{background:var(--sea);border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;min-height:76px;padding-inline:0}
+body.variant-page[data-direction="sol"] .brand-name{font-weight:650;letter-spacing:.035em}
+body.variant-page[data-direction="sol"] .main-nav{font-size:13px;font-weight:450}
+body.variant-page[data-direction="sol"] .main-nav a:hover{color:#7d2d21}
+body.variant-page[data-direction="sol"] .main-nav a.header-enquiry{--btn-bg:#173f45;--btn-text:#f9e4d3;--btn-border:#173f45;--btn-fill:#eac6ad;--btn-fill-text:#173f45}
+
+
+
+
+
+
+
+
+
+
+
+body.variant-page[data-direction="sol"] .variant-actions .button{--btn-bg:#173f45;--btn-text:#f9e4d3;--btn-border:#173f45;--btn-fill:#eac6ad;--btn-fill-text:#173f45;min-height:56px;font-weight:450}
+body.variant-page[data-direction="sol"] .variant-actions .contact-link{color:#173f45;text-decoration-color:#8f5743;font-weight:450}
+
+
+body.variant-page[data-direction="sol"] .section{padding-top:68px;padding-bottom:68px}
+body.variant-page[data-direction="sol"] .section-intro{font-size:17px;line-height:1.65;color:var(--muted)}
+body.variant-page[data-direction="sol"] :is(.service,.boat,.review-panel,.faq-list details,.fact){background:var(--surface);border-color:var(--line);border-radius:7px;box-shadow:none}
+body.variant-page[data-direction="sol"] .service-body{padding:28px}
+body.variant-page[data-direction="sol"] .service-body h3{font-size:27px;font-weight:550}
+body.variant-page[data-direction="sol"] .service-body p{color:var(--muted);font-size:16px;line-height:1.65}
+body.variant-page[data-direction="sol"] .service .text-link{--btn-bg:transparent;--btn-text:#173f45;--btn-fill:#173f45;--btn-fill-text:#f9e4d3;--btn-border:#744c3b;font-weight:450}
+body.variant-page[data-direction="sol"] .steps li{background:var(--surface);border-color:var(--line);border-radius:4px}
+body.variant-page[data-direction="sol"] .steps li:before{background:#9d432f;color:#f9e4d3;border-radius:50%;font-weight:500}
+body.variant-page[data-direction="sol"] :is(.steps p,.boat-meta,.boat-note,.faq-list details p,.fleet-note,.small,.photo-caption){color:var(--muted)}
+body.variant-page[data-direction="sol"] .booking-section{background:#9d432f;color:#f9e4d3;border-color:#9d432f;border-radius:7px}
+body.variant-page[data-direction="sol"] .booking-section :is(h2,p,label,.form-note){color:#f9e4d3}
+body.variant-page[data-direction="sol"] .enquiry-form :is(input,select){background:#eac6ad;color:#173f45;border-color:#6a422f;border-radius:7px;font-family:"Commissioner",Arial,sans-serif}
+body.variant-page[data-direction="sol"] .enquiry-form input::placeholder{color:#485044}
+body.variant-page[data-direction="sol"] .enquiry-form .button{--btn-bg:#173f45;--btn-text:#f9e4d3;--btn-border:#173f45;--btn-fill:#eac6ad;--btn-fill-text:#173f45}
+body.variant-page[data-direction="sol"] .form-error{color:#6f2019}
+body.variant-page[data-direction="sol"] .booking-section .form-error{color:#ffe7d6}
+body.variant-page[data-direction="sol"] .boat .text-link{color:#173f45;text-decoration-color:#8f5743}
+body.variant-page[data-direction="sol"] .album-buttons button{border-color:#744c3b;color:#173f45}
+body.variant-page[data-direction="sol"] .album-buttons button:not(:disabled):hover{background:#eac6ad}
+body.variant-page[data-direction="sol"] .album-video-mark{background:#173f45e8;color:#f9e4d3}
+body.variant-page[data-direction="sol"] .media-album{scrollbar-color:#9d432f transparent}
+body.variant-page[data-direction="sol"] .album-footnote{color:var(--muted)}
+body.variant-page[data-direction="sol"] .site-footer{background:#ca927b;border-color:#ad7059;border-radius:0}
+body.variant-page[data-direction="sol"] .site-footer :is(p,.footer-bottom){color:#103138}
+body.variant-page[data-direction="sol"] .footer-bottom{border-color:#a87560}
+body.variant-page[data-direction="sol"] a:focus-visible,body.variant-page[data-direction="sol"] button:focus-visible{outline-color:#173f45}
+@media(min-width:761px) and (max-width:1100px){
+
+
+
+
+
+  body.variant-page[data-direction="sol"] .main-nav{background:var(--sea);border-color:var(--line);box-shadow:none}
+}
+@media(max-width:760px){
+  body.variant-page[data-direction="sol"]{font-size:16px}
+  body.variant-page[data-direction="sol"] .header-inner{min-height:70px;padding-inline:0}
+  body.variant-page[data-direction="sol"] .main-nav{background:var(--sea);border-color:var(--line);box-shadow:none}
+
+
+
+
+
+
+
+
+
+  body.variant-page[data-direction="sol"] .variant-actions .button{min-height:54px;font-size:15px}
+  body.variant-page[data-direction="sol"] .variant-actions .contact-link{min-height:44px;font-size:14px}
+
+
+  body.variant-page[data-direction="sol"] .section{padding-top:48px;padding-bottom:48px}
+  body.variant-page[data-direction="sol"] .service-body{padding:23px}
+  body.variant-page[data-direction="sol"] .service-body h3{font-size:25px}
+  body.variant-page[data-direction="sol"] .service-body p{font-size:15px}
+  body.variant-page[data-direction="sol"] .booking-section{padding:28px 24px}
+}
+

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "brise",
+    "name": "Бриз",
+    "description": "Прохладная бирюза, коралловая деталь и редакционный курсив. Заголовок свободно проходит за парусом, как строчка из отпускного дневника.",
+    "skill": "Taste",
+    "fonts": [
+      {
+        "family": "Onest",
+        "googlePath": "ofl/onest/Onest[wght].ttf",
+        "filename": "Onest.ttf",
+        "style": "normal",
+        "weight": "100 900"
+      },
+      {
+        "family": "Lora",
+        "googlePath": "ofl/lora/Lora[wght].ttf",
+        "filename": "Lora.ttf",
+        "style": "normal",
+        "weight": "400 700"
+      },
+      {
+        "family": "Lora",
+        "googlePath": "ofl/lora/Lora-Italic[wght].ttf",
+        "filename": "Lora-Italic.ttf",
+        "style": "italic",
+        "weight": "400 700"
+      }
+    ],
+    "headline": [
+      "Ловим",
+      "ветер"
+    ],
+    "italicLine": 1,
+    "palette": {
+      "background": "#a8d4d4",
+      "ink": "#123f43",
+      "accent": "#9b443b"
+    },
+    "designRead": "Морская редакционная страница для отдыха: вода вместо белого фона, простор, мягкое смещение строк и выразительный курсив одной display-семьи.",
+    "dials": {
+      "DESIGN_VARIANCE": 7,
+      "MOTION_INTENSITY": 4,
+      "VISUAL_DENSITY": 3
+    },
+    "fontNotes": "Onest — интерфейс и основной текст. Lora — весь главный заголовок; третья строка использует собственное italic-начертание Lora, не случайную вставку другого семейства. Все три официальных font-файла проверены HTTP200.",
+    "heroIntent": "Фотография и маска паруса должны иметь одинаковые границы. Средняя строка заголовка сдвинута вправо и слегка уходит за передний парус. Другая типографика остаётся слева и читается полностью."
+  },
+  {
+    "id": "horizon",
+    "name": "Горизонт",
+    "description": "Прохладный морской воздух, барвинковый и кобальт. Округлый Rubik и живой курсив Literata; слова проходят за поднятым парусом.",
+    "fonts": [
+      {
+        "family": "Rubik",
+        "googlePath": "ofl/rubik/Rubik[wght].ttf",
+        "filename": "Rubik-Variable.ttf",
+        "style": "normal",
+        "weight": "300 900"
+      },
+      {
+        "family": "Literata",
+        "googlePath": "ofl/literata/Literata-Italic[opsz,wght].ttf",
+        "filename": "Literata-Italic-Variable.ttf",
+        "style": "italic",
+        "weight": "200 900"
+      }
+    ],
+    "headline": [
+      "Ловим",
+      "ветер"
+    ],
+    "italicLine": 1,
+    "palette": {
+      "background": "#c8d7eb",
+      "ink": "#19394f",
+      "accent": "#244cbd"
+    },
+    "skill": "Apple Design"
+  },
+  {
+    "id": "sol",
+    "name": "Соль и солнце",
+    "description": "Тёплая глина, морские чернила и свободная журнальная типографика. Для ощущения дня на море, в котором дела могут подождать.",
+    "fonts": [
+      {
+        "family": "Commissioner",
+        "googlePath": "ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
+        "filename": "Commissioner.ttf"
+      },
+      {
+        "family": "Marck Script",
+        "googlePath": "ofl/marckscript/MarckScript-Regular.ttf",
+        "filename": "MarckScript-Regular.ttf",
+        "style": "normal",
+        "weight": "400"
+      }
+    ],
+    "headline": [
+      "Ловим",
+      "ветер"
+    ],
+    "italicLine": 1,
+    "palette": {
+      "background": "#D8AA92",
+      "ink": "#173F45",
+      "accent": "#9D432F"
+    },
+    "skill": "Impeccable"
+  }
+]

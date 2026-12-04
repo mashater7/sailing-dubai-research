@@ -1,3 +1,4 @@
+import {closeDialog} from './interface-motion.mjs?v=20261204-v2';
 // Shared native viewer for the mixed album and existing yacht photo galleries.
 export function initMediaGalleries(){
  const dialog=document.querySelector('.lightbox');if(!dialog)return;
@@ -19,7 +20,7 @@ export function initMediaGalleries(){
   event.preventDefault();items=[...gallery.querySelectorAll('a[data-photo],a[data-media]')].sort((a,b)=>Number(a.dataset.mediaOrder||0)-Number(b.dataset.mediaOrder||0));index=items.indexOf(a);origin=a;dialog.setAttribute('aria-label','Фото и видео с наших прогулок');dialog.showModal();render();updatePreviews();
  }));
  dialog.querySelector('[data-prev]').setAttribute('aria-label','Предыдущий кадр');dialog.querySelector('[data-next]').setAttribute('aria-label','Следующий кадр');
- dialog.querySelector('[data-prev]').addEventListener('click',()=>step(-1));dialog.querySelector('[data-next]').addEventListener('click',()=>step(1));dialog.querySelector('.lightbox-close').addEventListener('click',()=>dialog.close());
+ dialog.querySelector('[data-prev]').addEventListener('click',()=>step(-1));dialog.querySelector('[data-next]').addEventListener('click',()=>step(1));dialog.querySelector('.lightbox-close').addEventListener('click',e=>{video.pause();closeDialog(dialog,{instant:e.detail===0});});
  dialog.addEventListener('keydown',e=>{if(e.target===video)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1);}});
  dialog.addEventListener('close',()=>{stop();origin?.focus({preventScroll:true});updatePreviews();});
  dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();});
@@ -29,6 +30,6 @@ export function initMediaGalleries(){
  const observer=new IntersectionObserver(entries=>{for(const {target,isIntersecting} of entries){if(isIntersecting)visible.add(target);else visible.delete(target);}updatePreviews();},{threshold:.25});previews.forEach(v=>observer.observe(v));reduced.addEventListener('change',updatePreviews);document.addEventListener('visibilitychange',updatePreviews);dialog.addEventListener('click',updatePreviews);
  document.querySelectorAll('[data-media-gallery]').forEach(gallery=>{
   const section=gallery.closest('section');const prev=section.querySelector('[data-gallery-prev]');const next=section.querySelector('[data-gallery-next]');const state=()=>{prev.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2;};
-  prev.addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.75,behavior:reduced.matches?'instant':'smooth'}));next.addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.75,behavior:reduced.matches?'instant':'smooth'}));gallery.addEventListener('scroll',state,{passive:true});new ResizeObserver(state).observe(gallery);state();
+  prev.addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.75,behavior:reduced.matches||document.documentElement.dataset.input==='keyboard'?'instant':'smooth'}));next.addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.75,behavior:reduced.matches||document.documentElement.dataset.input==='keyboard'?'instant':'smooth'}));gallery.addEventListener('scroll',state,{passive:true});new ResizeObserver(state).observe(gallery);state();
  });
 }

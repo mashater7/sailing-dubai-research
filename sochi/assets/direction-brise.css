@@ -1,0 +1,90 @@
+@font-face{font-family:"Onest";src:url('./direction-fonts/Onest.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Lora";src:url('./direction-fonts/Lora.ttf') format('truetype');font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:"Lora";src:url('./direction-fonts/Lora-Italic.ttf') format('truetype');font-style:italic;font-weight:400 700;font-display:swap}
+/* Taste / Бриз: cool-water editorial. Motion is supplied by the shared Emil layer. */
+.variant-page[data-direction="brise"]{
+  --sea:#a8d4d4;--surface:#c4e1dc;--surface-deep:#95c4c3;--ink:#123f43;--muted:#315f62;--line:#739f9f;
+  --action:#9b443b;--action-on:#f4faf6;--action-fill:#d0e4da;--action-on-fill:#123f43;--action-stroke:#628e8f;
+  font-family:Onest,Arial,sans-serif;background:var(--sea);color:var(--ink);font-size:17px;font-weight:400;
+}
+.variant-page[data-direction="brise"] :is(h1,h2,h3,button,input,select){font-family:Onest,Arial,sans-serif}
+.variant-page[data-direction="brise"] :is(h2,h3){font-weight:500;letter-spacing:-.035em}
+.variant-page[data-direction="brise"] .site-header{position:relative;top:0;padding-top:16px}
+.variant-page[data-direction="brise"] .header-inner{background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;min-height:66px;padding-inline:0}
+.variant-page[data-direction="brise"] .brand-name{font-family:Onest,Arial,sans-serif;font-weight:650;letter-spacing:.075em;font-size:18px}
+.variant-page[data-direction="brise"] .brand-location{font-family:Onest,Arial,sans-serif;font-size:10px;font-weight:450;letter-spacing:.16em}
+.variant-page[data-direction="brise"] .main-nav{font-size:13px;font-weight:450}
+.variant-page[data-direction="brise"] .header-contact{font-weight:450;font-size:12px}
+.variant-page[data-direction="brise"] .main-nav a.header-enquiry{--btn-bg:transparent;--btn-text:#123f43;--btn-fill:#c7e1d8;--btn-fill-text:#123f43;--btn-border:#739f9f}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.variant-page[data-direction="brise"] .variant-actions .button{--btn-bg:#9b443b;--btn-text:#f4faf6;--btn-fill:#d0e4da;--btn-fill-text:#123f43;--btn-border:#9b443b;font-family:Onest,Arial,sans-serif;font-size:15px;font-weight:500;min-height:55px}
+.variant-page[data-direction="brise"] .variant-actions .contact-link{color:#123f43;text-decoration-color:#628e8f;font-family:Onest,Arial,sans-serif;font-size:13px;font-weight:450}
+
+
+
+.variant-page[data-direction="brise"] .section{padding-block:82px}
+.variant-page[data-direction="brise"] .section-head{margin-bottom:34px}
+.variant-page[data-direction="brise"] .section :is(h2,.album-heading h2){font-size:clamp(30px,3.2vw,44px);font-family:Onest,Arial,sans-serif;font-weight:500;line-height:1.2;letter-spacing:-.04em}
+.variant-page[data-direction="brise"] .section-intro{font-family:Onest,Arial,sans-serif;color:#315f62;font-size:16px;font-weight:400;line-height:1.7}
+.variant-page[data-direction="brise"] .service{background:#c4e1dc;border-color:#88b3b0;border-radius:18px;box-shadow:none}
+.variant-page[data-direction="brise"] .service :is(h3,p){font-family:Onest,Arial,sans-serif}
+.variant-page[data-direction="brise"] .service h3{font-weight:500}
+.variant-page[data-direction="brise"] .service .text-link{--btn-bg:transparent;--btn-text:#123f43;--btn-fill:#d0e4da;--btn-fill-text:#123f43;--btn-border:#628e8f;font-family:Onest,Arial,sans-serif}
+.variant-page[data-direction="brise"] .album-buttons button{border-color:#628e8f;color:#123f43}
+.variant-page[data-direction="brise"] .album-buttons button:not(:disabled):hover{background:#c8e2dc}
+.variant-page[data-direction="brise"] :is(.booking-section,.review-panel,.faq-list details){background:#c4e1dc;border-color:#88b3b0;border-radius:18px;box-shadow:none}
+.variant-page[data-direction="brise"] .enquiry-form :is(input,select){font-family:Onest,Arial,sans-serif;background:#edf5ef;color:#123f43;border-color:#739f9f;border-radius:10px}
+.variant-page[data-direction="brise"] .enquiry-form .arrow-action{--btn-bg:#9b443b;--btn-text:#f4faf6;--btn-fill:#d0e4da;--btn-fill-text:#123f43;--btn-border:#9b443b}
+.variant-page[data-direction="brise"] .boat{background:#c4e1dc;border-color:#88b3b0;box-shadow:none;border-radius:18px}
+.variant-page[data-direction="brise"] .steps li{background:#c4e1dc;border-color:#88b3b0;border-radius:14px}
+.variant-page[data-direction="brise"] .steps li:before{background:#95c4c3;color:#123f43}
+.variant-page[data-direction="brise"] .site-footer{background:#8ebdbd;border-color:#739f9f;color:#123f43;border-radius:0}
+.variant-page[data-direction="brise"] .site-footer :is(p,.footer-bottom){color:#244e52}
+.variant-page[data-direction="brise"] .main-nav[data-open]{background:#b8dcd7;border-color:#739f9f;box-shadow:0 14px 30px #123f431c}
+
+
+@media(max-width:1100px) and (min-width:761px){
+
+
+
+
+
+
+
+  .variant-page[data-direction="brise"] .variant-actions .contact-link{font-size:12px}
+}
+@media(max-width:760px){
+  .variant-page[data-direction="brise"]{font-size:16px}
+  .variant-page[data-direction="brise"] .site-header{padding-top:8px}
+  .variant-page[data-direction="brise"] .header-inner{min-height:64px;padding-inline:0}
+  .variant-page[data-direction="brise"] .brand-name{font-size:16px}
+
+
+
+
+
+
+
+
+
+  .variant-page[data-direction="brise"] .variant-actions .button{min-height:53px;font-size:14px}
+  .variant-page[data-direction="brise"] .variant-actions .contact-link{min-height:42px;font-size:12px;margin-left:4px}
+
+  .variant-page[data-direction="brise"] .section{padding-block:54px}
+  .variant-page[data-direction="brise"] .section :is(h2,.album-heading h2){font-size:30px}
+  .variant-page[data-direction="brise"] .section-intro{font-size:15px;line-height:1.7}
+  .variant-page[data-direction="brise"] .service-body h3{font-size:24px}
+}
+
