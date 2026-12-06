@@ -60,6 +60,10 @@ components:
     textColor: "{colors.ink}"
     rounded: "{rounded.card}"
   programme-card:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    rounded: "0px"
+  programme-fishing:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.action-on}"
     rounded: "{rounded.card}"
@@ -89,7 +93,7 @@ Clear sky blue, marine ink and cobalt controls support genuine owned Sochi/Siriu
 - Three whole-card programme links, a free media wall and large native vessel galleries.
 - Once-only marketing entrances, short control feedback and instant keyboard/reduced-motion behavior.
 
-Ground truth: assets/experience.css, assets/collections.css, assets/actions.css, assets/mosaic-gallery.css, assets/fleet-gallery.mjs, assets/interface-motion.mjs, assets/interface-motion.css and index.html; build-home-experience.mjs, build-mixed-gallery.mjs, build-reviews.mjs and build-air-hero.mjs in github-publication. collections.css owns the current programme, vessel-gallery and review refinements over the shared base. PRODUCT.md fixes the Sochi/Sirius scope; source cards govern vessel-specific facts.
+Ground truth: assets/experience.css, assets/collections.css, assets/programmes.css, assets/actions.css, assets/mosaic-gallery.css, assets/fleet-gallery.mjs, assets/interface-motion.mjs, assets/interface-motion.css and index.html; build-home-experience.mjs, build-mixed-gallery.mjs, build-reviews.mjs and build-air-hero.mjs in github-publication. programmes.css loads after incumbent styles on the homepage/direction pages and owns only #choose. collections.css retains vessel-gallery, booking-guide and review refinements over the shared base. PRODUCT.md fixes the Sochi/Sirius scope; source cards govern vessel-specific facts.
 
 ## Colors
 
@@ -99,19 +103,19 @@ Cobalt action and its light text identify buttons and focus. Hover uses the deep
 
 ### Neutral
 
-Sea is the shared page background; surface holds vessel cards, surface-deep holds product-page booking panels/footer, ink is body text and muted is supporting text. Programme cards use ink as their navy body with light text. Thin lines separate FAQ and navigation surfaces. Photo counts and play icons use marine ink with alpha; the media wall has no text overlays. On the homepage, light header and hero copy overlay the photograph. Directional dark gradients support contrast over water; mobile navigation opens on a blue surface.
+Sea is the shared page background; surface holds vessel cards, surface-deep holds product-page booking panels/footer, ink is body text and muted is supporting text. Group/charter programme text is open on the page; fishing alone uses a navy panel with light text. Thin lines separate FAQ and navigation surfaces. Photo counts and play icons use marine ink with alpha; the media wall has no text overlays. On the homepage, light header and hero copy overlay the photograph. Directional dark gradients support contrast over water; mobile navigation opens on a blue surface.
 
 **The Shared Blue Rule.** Keep the final shared body tokens consistent across routes; the old green palette is not the current system.
 
 ## Typography
 
-Local Onest with Arial/sans-serif fallback. The visible two-line h1 is «Прогулки на яхтах» using display; mobile uses clamp(36px,10.5vw,44px), 36px at widths up to 360px, with leading 1.04. Only geography follows. Body inherits (16px /400 /1.65); section headings use headline, mobile (29px). Homepage vessel names overlay photos at 34px /450 /1.15, mobile 28px; rental-catalogue names remain 29px /500, tablet/mobile 26px. Programme titles use 27px /500 /1.2, tablet 24px and mobile 26px. Descriptions use 15px, with two 13px facts and a 15px rate/catalogue line. The introductory sentence uses clamp(24px,2.6vw,36px), phone 23px /1.45. Button labels use (15px /550 /1.3). Brand VLASOVSAIL remains in the header.
+Local Onest with Arial/sans-serif fallback. The visible two-line h1 is «Прогулки на яхтах» using display; mobile uses clamp(36px,10.5vw,44px), 36px at widths up to 360px, with leading 1.04. Only geography follows. Body inherits (16px /400 /1.65); section headings use headline, mobile (29px). Homepage vessel names overlay photos at 34px /450 /1.15, mobile 28px; rental-catalogue names remain 29px /500, tablet/mobile 26px. Programme titles use 450 /1.13: group clamp(32px,3.2vw,44px), fishing 32px, charter clamp(28px,3vw,40px); phone 30px/28px/32px respectively, narrowing to 28px/25px/29px. Descriptions are 16px desktop and 15px tablet/phone; facts are 14px desktop and 13px tablet/phone. The introductory sentence uses clamp(24px,2.6vw,36px), phone 23px /1.45. Programme action spans use 14px /500 /1.4, with 44px minimum height. Other button labels use (15px /550 /1.3). Brand VLASOVSAIL remains in the header.
 
 ## Layout
 
 The homepage hero fills the width and first viewport (100svh), with an edge-to-edge photograph using cover in its original orientation. Desktop retains 20fb8857bc564bfb.jpg and upper-left copy. Phone uses the native portrait 28da7d7e643eb505.jpg at 60% center, with copy at top:116px (108px at widths up to 360px), not at the bottom. Header navigation overlays the photograph; “Связаться” links to contacts. There is no hero CTA or introductory paragraph. The phone crop preserves the visible cockpit heads, not the whole hull; the mast top is already outside the source. Crop coordinates are implementation details, not system tokens.
 
-The sentence «Мы организуем прогулки в группе, морскую рыбалку и выходы на яхте только для вашей компании» precedes three complete programme choices. Each pairs a large photograph with a navy content area, title, concise description, two facts and rate/catalogue line. Each entire card is one native link to progulki/, rybalka/ or arenda/; there is no internal choose action or form jump. Wide screens have three columns; mobile has one column of full cards, with photo above text and image ratio 1.65. Source-specific object-position preserves faces in the image windows. These navy cards remain visually distinct from the media wall.
+The sentence «Мы организуем прогулки в группе, морскую рыбалку и выходы на яхте только для вашей компании» precedes three distinct programme compositions. Group sailing spans a full desktop row: open text left (.86fr), genuine sunset-guests photo 3ecdbe6621a38a05.jpg right (1.14fr, 1.7:1, center 70%). Fishing and charter occupy the next two columns with independent heights. Fishing is a compact navy panel: an uncropped square photograph beside the title, followed by full-width description, facts and tariff/action. Charter has a 1.3:1 photo, title over clear water at upper right, then open description/facts/action below. At 760px and below, all three are sequential; the group photo moves above its open text at 1.55:1, while fishing retains its photo/title row. Existing copy, facts, rates and URLs remain. Each whole anchor links to progulki/, rybalka/ or arenda/; action spans say «О прогулке», «О рыбалке» or «Смотреть яхты» with 44px minimum height, without nested interactive controls or a form jump.
 
 The media section is headed «Наши впечатления». Its wall uses CSS columns: five on desktop, four below 1100px and three on phones. Its 15 tiles contain nine square photos and six videos at native proportions: five 9:16 videos and the photoshoot at 540:676 (approximately 4:5). The first photo is 4d6972d9e2940964.jpg, a guest with a camera under sail; family fishing 82b1e03599bf3a63.jpg replaces d8ce. Tile captions, duration badges and item numbers are absent; a small play icon identifies video. Accessible names, video playback and the native viewer remain.
 
@@ -121,17 +125,17 @@ The generic homepage enquiry is removed. The new #booking guide, «Как зап
 
 ## Elevation & Depth
 
-Cards use tonal separation rather than a resting shadow: navy programme bodies and light vessel bodies. Expanded mobile navigation retains a contextual shadow. Hero copy has no raised panel or text shadow; the existing native modal retains its backdrop.
+Programme choices use open page space for group sailing/charter and a navy panel for fishing; vessel bodies remain light. There are no resting card shadows. The charter title alone has a subtle photo-overlay text shadow; hero copy has no raised panel or text shadow. Expanded mobile navigation retains a contextual shadow; the existing native modal retains its backdrop.
 
 ## Shapes
 
-Cards and product-page booking panels use card radius; native buttons and fields use control radius. Programme cards remain 16px on phones; mobile vessel cards use 14px. The homepage booking guide uses 20px corners on desktop and 16px on phones. The hero fills the viewport without an inset frame or rounded corners. Media wall tiles use 12px on desktop and 10px on mobile; play icons use 8px/7px. Vessel photo tools use 12px corners and 44px controls; mobile outer-rail arrow buttons are 40×44px.
+Programme group/charter layouts have no enclosing card frame; their photos and the fishing panel use 16px corners, with a 12px fishing photo. Native buttons, programme action spans and fields use 12px control corners. Other cards and product-page booking panels retain card radius; mobile vessel cards use 14px. The homepage booking guide uses 20px corners on desktop and 16px on phones. The hero fills the viewport without an inset frame or rounded corners. Media wall tiles use 12px on desktop and 10px on mobile; play icons use 8px/7px. Vessel photo tools use 12px corners and 44px controls; mobile outer-rail arrow buttons are 40×44px.
 
 ## Components
 
 **Buttons:** native single-label controls, one shape and no duplicated visual label. Hover deepens cobalt; direct press takes 100ms, and repeated controls remain under 300ms. Focus is visible. Disabled form buttons remain subdued. Keyboard and reduced motion are immediate. Arrow Fill controls are retired.
 
-**Programme entrances:** an introductory sentence explains the three formats. All three complete cards place large photographs above navy content bodies, including on phones. Concise descriptions, two facts and rates/catalogue lines accompany the title. Each whole card links directly to its programme section with visible hover and focus; there is no nested choose control.
+**Programme entrances:** group sailing is an open text/photo row; fishing is a compact navy photo/title panel with full-width supporting text; charter has its title on the image and open supporting text below. These compositions are owned by #choose-only programmes.css rather than one shared card template. Every whole anchor keeps its short description, two facts and rate/catalogue line, plus a visible action span and keyboard focus. No nested button is introduced. The 960px sunset-guests group image replaces the former 430px beaf thumbnail; a sunset image does not change the published starting tariff or imply that all time slots have the same price.
 
 **Vessel galleries:** the previously retrieved [21st Place Card 7734](https://21st.dev/ravikatiyar162/card-22/default) informed the initial photo → content → price hierarchy. The current large card/rail arrangement adapts the read-only [Barnhouse house gallery](https://zavidovobarn.ru/#houses) in native HTML/CSS/JS. Each source-specific photo links to the native viewer; arrows move a translated photo strip and update its count without changing the metadata. Fullscreen opens the current photo. Homepage names/types sit on the image; only the capacity/detail body links to the vessel page, and it has no price. Rental cards retain their metadata headings and prices with units adjacent to amounts. Photo and outer-rail controls are separate, clamped at their ends and instant for keyboard/reduced motion. All eight cards remain in the rail; there is no disclosure split.
 
