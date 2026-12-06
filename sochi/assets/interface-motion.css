@@ -1,6 +1,19 @@
-/* Emil: under300ms for controls; marketing entrances are once, small, ease-out. */
-:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-move:cubic-bezier(.77,0,.175,1);--action-ease:var(--ease-out)}
-.arrow-action{transition:transform 160ms var(--ease-out)}.arrow-action:active{transform:scale(.97)}.lightbox[open]{animation:none}
-@media(max-width:1024px) and (prefers-reduced-motion:no-preference){.main-nav{transform-origin:top right;opacity:0;transform:translateY(-6px) scale(.985);transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),display 180ms allow-discrete}.main-nav[data-open]{opacity:1;transform:none}@starting-style{.main-nav[data-open]{opacity:0;transform:translateY(-6px) scale(.985)}}}
-html[data-input="keyboard"],html[data-input="keyboard"] *{scroll-behavior:auto!important}html[data-input="keyboard"] :is(.action-fill,.action-label-hover,.action-arrow svg,.arrow-action,.main-nav,.contact-link svg){transition:none!important;animation:none!important}
-@media(prefers-reduced-motion:reduce){.arrow-action{transition:none}.arrow-action:active{transform:none}.main-nav{transition:none!important}.lightbox{animation:none!important}}
+/* Motion only; geometry and default content visibility belong to their CSS owners. */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-move:cubic-bezier(.77,0,.175,1)}
+html{scroll-padding-top:24px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.lightbox[open]{animation:none}
+.button,.catalog-more>summary{transition:background 180ms var(--ease-out),transform 100ms var(--ease-out)}
+.button:active,.catalog-more>summary:active{transform:scale(.98);transition-duration:100ms!important}
+.programme-choice:active{transition-duration:100ms!important}
+@media(max-width:1024px) and (prefers-reduced-motion:no-preference){
+  .main-nav[data-open]{transform-origin:top right;transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),display 180ms allow-discrete}
+  @starting-style{.main-nav[data-open]{opacity:0;transform:translateY(-6px) scale(.985)}}
+}
+html[data-input="keyboard"],html[data-input="keyboard"] *{scroll-behavior:auto!important}
+html[data-input="keyboard"] *,html[data-input="keyboard"] *:before,html[data-input="keyboard"] *:after{transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  html,html *{scroll-behavior:auto!important}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+  .button:active,.catalog-more>summary:active,.programme-choice:active{transform:none}
+}

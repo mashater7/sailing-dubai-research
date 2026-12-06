@@ -13,6 +13,12 @@ colors:
   action-stroke: "#637ea4"
   action-hover: "#1945bf"
 typography:
+  display:
+    fontFamily: "Onest, Arial, sans-serif"
+    fontSize: "clamp(46px, 5.4vw, 86px)"
+    fontWeight: 450
+    lineHeight: 1.02
+    letterSpacing: "-0.035em"
   headline:
     fontFamily: "Onest, Arial, sans-serif"
     fontSize: "clamp(28px, 3vw, 40px)"
@@ -65,15 +71,16 @@ components:
 
 **Creative North Star: "Clear sky, real sailing"**
 
-Clear sky blue, marine ink and cobalt controls frame genuine owned Sochi/Sirius photographs. The shared palette and Onest apply across routes. The homepage leads from an uninterrupted photographic first viewport to three formats, media, a compact fleet and one contextual enquiry. This is an interface revision, not a new logo or invented brand promise.
+Clear sky blue, marine ink and cobalt controls support genuine owned Sochi/Sirius photographs. The shared palette and Onest apply across routes. The homepage first explains the offer beside a complete upright photo, then distinguishes three service choices from the media gallery, a compact fleet and one contextual enquiry. This is an interface revision, not a logo redesign or invented brand promise.
 
 **Key Characteristics:**
 
-- Edge-to-edge real photography, with one clear hero action.
-- 16px cards and12px controls on blue tonal surfaces.
-- Compact photo choices, native grids, details and media viewer.
+- Clear offer text beside a complete photograph; copy precedes the photo on phones.
+- 16px cards and 12px controls on blue tonal surfaces.
+- Descriptive service panels, a free media mosaic and native fleet disclosure.
+- Once-only marketing entrances, short control feedback and instant keyboard/reduced-motion behavior.
 
-Ground truth: assets/experience.css, assets/actions.css, assets/mosaic-gallery.css, index.html; build-home-experience.mjs and build-air-hero.mjs in github-publication. PRODUCT.md fixes the Sochi/Sirius scope and forbids invented product claims; source cards govern vessel-specific facts.
+Ground truth: assets/experience.css, assets/actions.css, assets/mosaic-gallery.css, assets/interface-motion.mjs, assets/interface-motion.css, index.html; build-home-experience.mjs and build-air-hero.mjs in github-publication. PRODUCT.md fixes the Sochi/Sirius scope and forbids invented product claims; source cards govern vessel-specific facts.
 
 ## Colors
 
@@ -83,39 +90,45 @@ Cobalt action and its light text identify buttons and focus. Hover uses the deep
 
 ### Neutral
 
-Sea is the shared page background; surface holds cards, surface-deep holds booking panels/footer, ink is body text and muted is supporting text. Thin lines separate FAQ and navigation surfaces. Photo overlays use marine ink with alpha for captions/video markers and a darker top gradient for header legibility; they are not new palette primitives.
+Sea is the shared page background; surface holds cards, surface-deep holds booking panels/footer, ink is body text and muted is supporting text. Thin lines separate FAQ and navigation surfaces. Media overlays use marine ink with alpha for captions and video markers; they are not new palette primitives. Header and hero copy sit on the blue page surface.
 
 **The Shared Blue Rule.** Keep the final shared body tokens consistent across routes; the old green palette is not the current system.
 
 ## Typography
 
-Local Onest with Arial/sans-serif fallback. Body inherits (16px /400 /1.65); section headings use headline, mobile (29px). Catalogue names use title, mobile (21px), narrow (19px). Programme titles are (22px /550), becoming compact (15px), narrow (14px). Button labels are (15px /550 /1.3). There is no hero display headline: the h1 is visually hidden VLASOVSAIL, with the brand visible in the header.
+Local Onest with Arial/sans-serif fallback. The visible two-line h1 is «Прогулки на яхтах» using display; mobile (48px), narrow (42px), with the same tracking. Geography and one explanatory sentence follow. Body inherits (16px /400 /1.65); section headings use headline, mobile (29px). Catalogue names use title, mobile (21px), narrow (19px). Service titles are (20px /550), mobile (19px), narrow (18px). Button labels are (15px /550 /1.3). Brand VLASOVSAIL remains in the header.
 
 ## Layout
 
-Desktop hero is edge-to-edge (100svh), without an inner frame. Its real aerial1024px square frame is rotated90deg in CSS for a wide composition. Mobile swaps to the real upright768px frame through picture, with height min(100svh,225vw); a short-landscape override exists. One “Выбрать формат” action sits on water; Telegram is absent from hero. Header “Связаться” links to contacts.
+Desktop hero is a full-width split composition: explanatory copy and one “Выбрать формат” CTA on the left, the complete upright photograph on the right. The image uses contain, with no geometry transform. Its square column and hero height adapt to available viewport size; exact offsets are not system tokens. On phones copy appears above the complete square photo. Header “Связаться” links to contacts.
 
-Three photographic format choices remain side-by-side, including mobile. The15 mixed media tiles contain6 videos, use a native six-column desktop grid with selected double-width tiles and three mobile columns; no visible “Фото и видео” heading. Fleet shows4 cards plus native details containing4 more:7 source boat records and1 jetski, not a claim of7 independently proven vessels. Grandezza/Adel ambiguity remains explicit.
+Three bordered service panels pair intrinsic-ratio, contained thumbnails with a title, description, duration/payment basis, published rate where applicable and a distinct CTA. They are three columns on wide screens and stacked panels on tablet/mobile. Photos retain faces and original proportions; these panels are not gallery tiles.
+
+The 15 mixed media tiles contain 6 videos, using a six-column desktop grid with selected double-width tiles and three mobile columns; no visible “Фото и видео” heading. Fleet shows 4 cards plus native details containing 4 more: 7 source boat records and 1 jetski, not a claim of 7 independently proven vessels. Grandezza/Adel ambiguity remains explicit.
 
 One homepage form selects group sailing or fishing and updates the enquiry context. Rental follows the specific vessel page. No how-booking, duplicate booking section or Yandex iframe. Content container is (1180px max); mobile grids use two catalogue columns. Source-specific data and manual Telegram handoff remain intact.
 
 ## Elevation & Depth
 
-Card depth is restrained: a light ambient shadow and a tonal hover surface. Expanded mobile navigation has a stronger shadow. Hero CTA has a small photo-surface shadow; the existing native modal retains its backdrop. These are contextual roles, not a universal raised-panel treatment.
+Card depth is restrained: a light ambient shadow and a tonal hover surface. Expanded mobile navigation has a stronger shadow. Hero copy and CTA have no photo-surface shadow; the existing native modal retains its backdrop. These are contextual roles, not a universal raised-panel treatment.
 
 ## Shapes
 
-Cards, programme images and booking panels use card radius; buttons, fields and disclosure controls use control radius. Hero stays unframed with square viewport edges. Media tiles use card radius on desktop, control radius on mobile; video markers use their smaller component corner.
+Cards and booking panels use card radius; service thumbnails, buttons, fields and disclosure controls use control radius. The hero photograph stays square and whole, without an inset rounded frame. Media tiles use card radius on desktop, control radius on mobile; video markers use their smaller component corner.
 
 ## Components
 
-**Buttons:** native single-label controls, one shape and no duplicated visual label. Hover deepens cobalt; press briefly scales; focus is visible. Disabled form buttons remain subdued. Reduced motion removes transitions. Arrow Fill controls are retired.
+**Buttons:** native single-label controls, one shape and no duplicated visual label. Hover deepens cobalt; direct press takes 100ms, and repeated controls remain under 300ms. Focus is visible. Disabled form buttons remain subdued. Keyboard and reduced motion are immediate. Arrow Fill controls are retired.
 
-**Catalogue cards:** [21st Place Card7734](https://21st.dev/ravikatiyar162/card-22/default) informed photo → content → price/action hierarchy. Adapted to native HTML, with actual vessel data; no sample ratings, badges, tilt or nested carousel. The whole card is a link. Price units remain adjacent to amounts.
+**Service panels:** real contained thumbnails are paired with complete descriptions, duration/payment basis and an explicit action. The whole panel is one link; the CTA is a visual span, not a nested interactive button.
 
-**Media tiles:** [21st Masonry Lightbox26223](https://21st.dev/ayushmxxn/masonry-lightbox/default) informed tile/hover/caption behavior. Existing native dialog continues; no React/Framer installation or reference images imported.
+**Catalogue cards:** [21st Place Card 7734](https://21st.dev/ravikatiyar162/card-22/default) informed photo → content → price/action hierarchy. Adapted to native HTML, with actual vessel data; no sample ratings, badges, tilt or nested carousel. The whole card is a link. Price units remain adjacent to amounts.
 
-**Hero sources:** desktop assets/22a2140eeff331dc.jpg (1024 square), mobile assets/494a560d16d7cde1.jpg (768 square). Layout may enlarge them. These sources are not4K; CSS rotation or enlargement adds no photographic detail. No high-resolution claim is made. The source audit in research_notes/Сайт Сочи 2026-12-06 полноэкранный/media-audit.json records the limits. Crop and CTA coordinates are composition details, not system tokens.
+**Media tiles:** [21st Masonry Lightbox 26223](https://21st.dev/ayushmxxn/masonry-lightbox/default) informed tile/hover/caption behavior. Existing native dialog continues; no React/Framer installation or reference images imported.
+
+**Motion:** actual hero lines enter once at (620ms), with (75ms) stagger and a small upward translation; supporting copy/actions use (550ms). Photo appearance is opacity-only (650ms), with no animated scale, rotation or crop. Service panels reveal once on intersection (400ms /55ms stagger). Native catalogue disclosure may reveal its grid briefly (220ms). Pointer modal close is short (160ms) and interruptible; Escape preserves native close, focus return and media cleanup. Default/no-JavaScript content is visible. Native anchor scrolling is smooth only under no-preference; keyboard and reduced-motion scrolling stay immediate, with no scroll hijacking or timer-driven scroll.
+
+**Hero sources:** desktop assets/22a2140eeff331dc.jpg (1024 square), mobile assets/494a560d16d7cde1.jpg (768 square), both upright and fully contained. They are not 4K; no high-resolution claim is made. Source limits remain in research_notes/Сайт Сочи 2026-12-06 полноэкранный/media-audit.json. Resolution details are technical documentation, not UI copy.
 
 ## Do's and Don'ts
 
@@ -127,7 +140,7 @@ Cards, programme images and booking panels use card radius; buttons, fields and 
 
 ### Don't:
 
-- **Don't** add a headline, lettering or a Telegram action to the hero.
+- **Don't** rotate or crop the hero photograph, cover the vessel with controls or add a duplicate Telegram hero action.
 - **Don't** imply seven catalogue records prove seven distinct boats; Grandezza/Adel may be aliases.
 - **Don't** mix Dubai media, capacities or tariffs into Sochi.
 - **Don't** promise high-resolution originals or use AI expansion to hide source limits.

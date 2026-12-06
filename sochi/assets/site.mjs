@@ -1,6 +1,6 @@
-import {initProgrammePicker} from './programme-picker.mjs?v=20261206-fullscreen';
-import {initMotion} from './interface-motion.mjs?v=20261206-fullscreen';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261206-fullscreen';
+import {initProgrammePicker} from './programme-picker.mjs?v=20261206-motion-fix';
+import {initMotion} from './interface-motion.mjs?v=20261206-motion-fix';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261206-motion-fix';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
