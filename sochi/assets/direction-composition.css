@@ -26,3 +26,7 @@
 .variant-page[data-direction="sol"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{font-family:Commissioner,Arial,sans-serif}.variant-page[data-direction="sol"] .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{font-family:"Marck Script",cursive;font-style:normal;letter-spacing:0;font-size:1.8em}
 .variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-2 em{font:inherit}
 .variant-letter-outline{visibility:hidden;z-index:4!important;color:transparent!important;-webkit-text-stroke:.8px #123c43}.scene-ready .variant-letter-outline{visibility:visible}.variant-letter-outline .title-line{color:transparent!important}
+/* Exact heading from the owner's homepage. */
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-1{font-size:.57em;top:28%;left:8%}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-2{font-size:.9em!important;top:38%;left:12%}
+.variant-page .variant-scene :is(.variant-title,.variant-letter-outline) .line-3{font-size:.33em;top:54%;left:12%;font-style:normal;font-family:inherit;letter-spacing:0}

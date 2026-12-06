@@ -58,7 +58,7 @@ Sea continues between sections; ink colors fields and outline actions. General t
 
 ## Typography
 
-Onest is local; body is (17px / 400 / 1.65), mobile (16px). Section headings use headline; mobile (34px), narrow (30px). Service titles are (28px / 450), mobile (27px). Lora Italic is reserved for the hero word “отдых”; the other display line is Onest (350). Do not turn this scene-specific pairing into a product-page migration.
+Onest is local; body is (17px / 400 / 1.65), mobile (16px). Section headings use headline; mobile (34px), narrow (30px). Service titles are (28px / 450), mobile (27px). Lora Italic is reserved for the hero line “путешествий”; the other display lines are Onest. Do not turn this scene-specific pairing into a product-page migration.
 
 ## Layout
 
@@ -92,3 +92,7 @@ Hero: owned d8ce2ef145868bca.jpg (two yachts and guests). 494a560d16d7cde1.jpg r
 
 - **Don't** apply the homepage layer to product pages automatically.
 - **Don't** mix Dubai data or synthetic yacht imagery into Sochi.
+
+## Content authority
+
+The homepage heading is verbatim vlasovsail.com: «Клуб морских путешествий и активного отдыха», verified on the live source 2026-12-06 and in recovery/taplink/sources/home.json. User wording and their own source pages govern copy. Do not invent a slogan or label agent-written copy as approved.
