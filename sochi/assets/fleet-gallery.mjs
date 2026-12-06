@@ -43,6 +43,7 @@ export function initFleetGalleries(){
   });
 
   document.querySelectorAll('[data-fleet-gallery]').forEach(rail=>{
+    if(rail.closest('[data-scroll-collection]'))return;
     if(readyRails.has(rail))return;
     const section=rail.closest('[data-fleet-section]');
     const cards=[...rail.querySelectorAll(':scope > .catalog-card')];

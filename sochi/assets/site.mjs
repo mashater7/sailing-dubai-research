@@ -1,9 +1,10 @@
-import {initFleetGalleries} from './fleet-gallery.mjs?v=20261207-editorial';
+import {initFleetGalleries} from './fleet-gallery.mjs?v=20261207-scroll';
 import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
-import {initMotion} from './interface-motion.mjs?v=20261207-editorial';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261207-editorial';
+import {initMotion} from './interface-motion.mjs?v=20261207-scroll';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261207-scroll';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs?v=20261207-editorial';
 import {initEditorial} from './editorial.mjs?v=20261207-layout';
+import {initScrollCollections} from './scroll-collections.mjs?v=20261207-scroll';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
@@ -30,3 +31,4 @@ initMotion();
 initFleetGalleries();
 initMediaGalleries();
 initEditorial();
+initScrollCollections();

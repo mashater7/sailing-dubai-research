@@ -1,7 +1,25 @@
 {
-  "compiledAt": "2026-12-06T22:01:52.384Z",
+  "compiledAt": "2026-12-06T22:55:29.925Z",
   "market": "Сочи / Сириус",
   "files": [
+    {
+      "file": "assets/Oranienbaum.ttf",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/Oranienbaum.ttf",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/oranienbaum",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/oranienbaum",
+      "note": "Oranienbaum with Cyrillic, SIL Open Font License; editorial display paired with Onest.",
+      "sha256": "d0c2527f106ddaf53bebce08e903b585d1fd1d830eddd23ed723c313b4fe2c6c",
+      "bytes": 141220
+    },
+    {
+      "file": "assets/Oranienbaum-LICENSE.txt",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/Oranienbaum-LICENSE.txt",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/oranienbaum",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/oranienbaum",
+      "note": "Oranienbaum with Cyrillic, SIL Open Font License; editorial display paired with Onest.",
+      "sha256": "d941c5b788d47aa469ee54e30f4c12d6a43c45a295f10c568bdf9772f2893b7b",
+      "bytes": 4434
+    },
     {
       "file": "assets/pappas-compass.svg",
       "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/pappas-compass.svg",

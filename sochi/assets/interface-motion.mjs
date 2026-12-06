@@ -53,7 +53,7 @@ export function initMotion(){
     document.querySelectorAll('.hero-copy > .eyebrow,.hero-copy > h1,.hero-copy > .hero-intro,.hero-copy > .hero-actions')
       .forEach((element,i)=>enter(element,{duration:550,delay:i*70,distance:16}));
   }
-  const choices=[...document.querySelectorAll('.programme-choice,.programme-option-link,.editorial-service')];
+  const choices=[...document.querySelectorAll('.programme-choice,.programme-option-link,.editorial-service')].filter(element=>!element.closest('[data-scroll-collection]'));
   const observer=new IntersectionObserver(entries=>{
     for(const {target,isIntersecting} of entries){
       if(!isIntersecting)continue;observer.unobserve(target);
