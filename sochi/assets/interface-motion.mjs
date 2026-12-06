@@ -19,7 +19,7 @@ export function initMotion(){
  if(!reduced.matches){const hero=[...document.querySelectorAll('.variant-title .title-line,.variant-letter-outline .title-line,.air-title .title-line,.air-outline .title-line')];if(!hero.length)hero.push(...document.querySelectorAll('.hero-copy > .eyebrow,.hero-copy > h1,.hero-copy > .hero-intro,.hero-copy > .hero-actions'));
   const lines=document.querySelector('.variant-title,.air-title')?.querySelectorAll('.title-line').length||0;hero.forEach((el,i)=>{const end=getComputedStyle(el).transform;play(el,[{opacity:0,transform:`translateY(16px) ${end==='none'?'':end}`},{opacity:1,transform:end}],{duration:460,delay:(lines?i%lines:i)*45});});
   const observer=new IntersectionObserver(entries=>{for(const {target,isIntersecting} of entries){if(!isIntersecting)continue;observer.unobserve(target);if(input==='keyboard'||reduced.matches)continue;play(target,[{opacity:.2,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:360});}},{threshold:.08});
-  document.querySelectorAll('.section,.booking-section').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)observer.observe(el);});
+  document.querySelectorAll('.programme-picker').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)observer.observe(el);});
  }
  const dialog=document.querySelector('.lightbox');if(dialog){new MutationObserver(()=>{if(!dialog.open){closing.get(dialog)?.cancel();closing.delete(dialog);return;}if(input==='pointer'&&!reduced.matches)play(dialog,[{opacity:0,transform:'translateY(8px) scale(.98)'},{opacity:1,transform:'none'}]);}).observe(dialog,{attributes:true,attributeFilter:['open']});}
 }

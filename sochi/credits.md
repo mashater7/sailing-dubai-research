@@ -1,13 +1,17 @@
 # Interface references
 
-The native arrow-fill actions adapt the source of [Arrow Fill Button by Hyperiux Vault](https://21st.dev/@hyperiux/components/arrow-fill-button), retrieved with 21st.dev get_component, demo26022. The adaptation retains the expanding circle fill, clipped duplicate visual label and two SVG arrows; React state is replaced with native hover, focus-visible and active states. Duplicate labels and icons are hidden from assistive technology. Colors, sizing and timing follow this site's marine palette and motion preferences.
+## Current native interface
 
-[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), revision eceaaca451febd5d6928f7edde90809ad20d7831, informed action hierarchy,44px touch targets,8px gaps, contrast, keyboard focus and reduced motion. Its CLI design-system and UX searches were run for this iteration. Existing approved page content, own yacht photographs and mixed gallery are retained.
+[Place Card by ravikatiyar162](https://21st.dev/ravikatiyar162/card-22/default), component7734, was actually retrieved through21st.dev. The native catalogue adaptation retains the image/content/price/action hierarchy using real source records. Sample ratings, badges, tilt, carousel controls, React and Framer dependencies were not copied.
 
-# Текущая главная — 6 декабря 2026
+[Masonry Lightbox by ayushmxxn](https://21st.dev/ayushmxxn/masonry-lightbox/default), component26223, was actually retrieved through21st.dev. Tile hover, captions and focus treatment are adapted into the15-item native mixed grid; the existing HTML dialog viewer continues. Reference photographs and React/Next/Framer packages were not imported.
 
-Настоящий кадр АлисиА `22a2140eeff331dc.jpg` (1024×1024) из собственной карточки, CSS-ширина ограничена 1024px. Все исходники и SHA-256 сохранены в media-manifest.json. Надписей поверх яхты нет; имя VLASOVSAIL в шапке.
+Current buttons are native single-label controls. Earlier [Arrow Fill Button by Hyperiux Vault](https://21st.dev/@hyperiux/components/arrow-fill-button), demo26022, belongs to a retired iteration; expanding circles, duplicated labels and paired arrows are no longer the implemented button system.
 
-Галерея использует адаптированные обработки плиток, hover и caption/focus из реально полученного [Masonry Lightbox by ayushmxxn](https://21st.dev/ayushmxxn/masonry-lightbox/default), demo26223. Колонная React/Next/Framer реализация заменена нативной сеткой из15 собственных фото/видео и существующим HTML dialog; сторонние фотографии и зависимости не перенесены.
+## Media
 
-[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) применён к группировке выбора,44px+ touchtargets,8px+ gaps, контексту заявки, доступным именам и reduced motion. Taste, Apple Design и Emil — к визуальной иерархии, нативному отклику и коротким прерываемым анимациям; это инструкции, не автоматическая гарантия дизайна.
+Desktop hero: own AlysiA photograph `22a2140eeff331dc.jpg` (1024×1024), CSS-rotated90deg. Mobile hero: own `494a560d16d7cde1.jpg` (768×768), upright. The current full-screen layout can enlarge these files; no camera-original/high-resolution claim is made. Source URLs and hashes remain in `media-manifest.json`; further limits are recorded in `research_notes/Сайт Сочи 2026-12-06 полноэкранный/media-audit.json` at workspace root. No AI expansion or Dubai substitution.
+
+## Fonts and guidance
+
+Onest is served locally from assets/direction-fonts; preserve its bundled font licence. [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), revision eceaaca451febd5d6928f7edde90809ad20d7831, informed grouping, targets, contrast, focus and reduced motion. Apple Design, Taste and Emil guidance informed hierarchy and short native feedback; these are design instructions, not installed Apple components or automatic quality guarantees.
