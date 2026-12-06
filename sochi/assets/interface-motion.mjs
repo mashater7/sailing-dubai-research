@@ -30,7 +30,17 @@ export function closeDialog(dialog,{instant=false}={}){
 }
 export function initMotion(){
   if(ready)return;ready=true;document.documentElement.dataset.input=input;
+  const mainHero=document.querySelector('.air-copy')?.closest('.air-hero');
+  const settleHero=()=>{if(mainHero)document.documentElement.dataset.heroMotion='settled';};
+  const heroStillEntering=()=>mainHero?.getAnimations({subtree:true}).some(animation=>
+    animation.animationName?.startsWith('sochi-hero-')&&animation.playState!=='finished');
+  // CSS already ran at first paint. Observing completion must not replay it.
+  if(mainHero){
+    if(reduced.matches||!heroStillEntering())settleHero();
+    else mainHero.addEventListener('animationend',()=>{if(!heroStillEntering())settleHero();});
+  }
   const settle=()=>{
+    settleHero();
     for(const dialog of closingDialogs){const animation=closing.get(dialog);closing.delete(dialog);animation?.cancel();if(dialog.open)dialog.close();}
     closingDialogs.clear();for(const animation of running)animation.cancel();running.clear();
     // Also finish CSS control/menu transitions already in flight.
@@ -39,15 +49,8 @@ export function initMotion(){
   document.addEventListener('keydown',()=>{input='keyboard';document.documentElement.dataset.input=input;settle();},true);
   document.addEventListener('pointerdown',()=>{input='pointer';document.documentElement.dataset.input=input;},true);
   reduced.addEventListener('change',event=>{if(event.matches)settle();});
-  if(!reduced.matches){
-    const lines=[...document.querySelectorAll('.air-copy #title [data-hero-line]')];
-    const extras=[...document.querySelectorAll('[data-hero-enter]')];
-    lines.forEach((line,i)=>enter(line,{duration:620,delay:60+i*75,distance:22}));
-    extras.forEach((element,i)=>enter(element,{duration:550,delay:i===0?0:150+i*70,distance:16}));
-    // Opacity only: never animate the photograph's geometry, scale or crop.
-    const photo=document.querySelector('.air-photo');
-    if(photo)play(photo,[{opacity:.45},{opacity:getComputedStyle(photo).opacity}],{duration:650});
-    if(!lines.length)document.querySelectorAll('.hero-copy > .eyebrow,.hero-copy > h1,.hero-copy > .hero-intro,.hero-copy > .hero-actions')
+  if(!reduced.matches&&!mainHero){
+    document.querySelectorAll('.hero-copy > .eyebrow,.hero-copy > h1,.hero-copy > .hero-intro,.hero-copy > .hero-actions')
       .forEach((element,i)=>enter(element,{duration:550,delay:i*70,distance:16}));
   }
   const choices=[...document.querySelectorAll('.programme-choice')];

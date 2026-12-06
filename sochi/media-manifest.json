@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-06T14:18:59.227Z",
+  "compiledAt": "2026-12-06T14:57:41.641Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -307,6 +307,15 @@
       "note": "",
       "sha256": "bf87d37ee7a5bde836b43defc2df2ad487acac8c1b8996bab38ce690c99a93ec",
       "bytes": 53048
+    },
+    {
+      "file": "assets/20fb8857bc564bfb.jpg",
+      "sourceFile": "recovery/taplink/site/assets/20fb8857bc564bfb.jpg",
+      "sourceUrl": "https://taplink.st/p/2/4/2/1/64971911.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "",
+      "sha256": "de784d2ee70366d33dad9f50efde8633fa2d58152bafd084cde4bce852a6e2ec",
+      "bytes": 71145
     },
     {
       "file": "assets/3ecdbe6621a38a05.jpg",

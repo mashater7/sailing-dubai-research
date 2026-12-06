@@ -2,6 +2,22 @@
 :root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-move:cubic-bezier(.77,0,.175,1)}
 html{scroll-padding-top:24px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* First-paint entrance has no dependency on the JavaScript module graph. */
+@keyframes sochi-hero-line{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes sochi-hero-support{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes sochi-hero-photo{from{opacity:.45}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+  .air-copy [data-hero-line]{animation:sochi-hero-line 620ms var(--ease-out) 60ms backwards}
+  .air-copy [data-hero-line]:nth-child(2){animation-delay:135ms}
+  .air-copy [data-hero-enter]{animation:sochi-hero-support 550ms var(--ease-out) backwards}
+  .air-copy .air-intro[data-hero-enter]{animation-delay:220ms}
+  .air-copy .air-actions[data-hero-enter]{animation-delay:290ms}
+  .air-hero .air-photo{animation:sochi-hero-photo 650ms var(--ease-out) backwards}
+}
+/* A cancelled entrance must never restart when pointer input follows a key. */
+html[data-hero-motion="settled"] .air-copy [data-hero-line],
+html[data-hero-motion="settled"] .air-copy [data-hero-enter],
+html[data-hero-motion="settled"] .air-hero .air-photo{animation:none!important}
 .lightbox[open]{animation:none}
 .button,.catalog-more>summary{transition:background 180ms var(--ease-out),transform 100ms var(--ease-out)}
 .button:active,.catalog-more>summary:active{transform:scale(.98);transition-duration:100ms!important}

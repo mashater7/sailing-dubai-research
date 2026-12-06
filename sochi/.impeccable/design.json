@@ -1,1 +1,288 @@
-{"schemaVersion":2,"generatedAt":"2026-12-06T14:18:14.560Z","title":"Design System: VLASOVSAIL — Sochi / Sirius","extensions":{"colorMeta":{"sea":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0285 246.49)","oklch(26.43% 0.0285 246.49)","oklch(37.86% 0.0285 246.49)","oklch(49.29% 0.0285 246.49)","oklch(60.71% 0.0285 246.49)","oklch(72.14% 0.0285 246.49)","oklch(83.57% 0.0285 246.49)","oklch(95.00% 0.0285 246.49)"]},"surface":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0190 248.03)","oklch(26.43% 0.0190 248.03)","oklch(37.86% 0.0190 248.03)","oklch(49.29% 0.0190 248.03)","oklch(60.71% 0.0190 248.03)","oklch(72.14% 0.0190 248.03)","oklch(83.57% 0.0190 248.03)","oklch(95.00% 0.0190 248.03)"]},"surface-deep":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0410 250.60)","oklch(26.43% 0.0410 250.60)","oklch(37.86% 0.0410 250.60)","oklch(49.29% 0.0410 250.60)","oklch(60.71% 0.0410 250.60)","oklch(72.14% 0.0410 250.60)","oklch(83.57% 0.0410 250.60)","oklch(95.00% 0.0410 250.60)"]},"ink":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0622 249.26)","oklch(26.43% 0.0622 249.26)","oklch(37.86% 0.0622 249.26)","oklch(49.29% 0.0622 249.26)","oklch(60.71% 0.0622 249.26)","oklch(72.14% 0.0622 249.26)","oklch(83.57% 0.0622 249.26)","oklch(95.00% 0.0622 249.26)"]},"muted":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0618 250.04)","oklch(26.43% 0.0618 250.04)","oklch(37.86% 0.0618 250.04)","oklch(49.29% 0.0618 250.04)","oklch(60.71% 0.0618 250.04)","oklch(72.14% 0.0618 250.04)","oklch(83.57% 0.0618 250.04)","oklch(95.00% 0.0618 250.04)"]},"line":{"role":"neutral","tonalRamp":["oklch(15.00% 0.0476 250.45)","oklch(26.43% 0.0476 250.45)","oklch(37.86% 0.0476 250.45)","oklch(49.29% 0.0476 250.45)","oklch(60.71% 0.0476 250.45)","oklch(72.14% 0.0476 250.45)","oklch(83.57% 0.0476 250.45)","oklch(95.00% 0.0476 250.45)"]},"action":{"role":"primary","tonalRamp":["oklch(15.00% 0.2091 264.35)","oklch(26.43% 0.2091 264.35)","oklch(37.86% 0.2091 264.35)","oklch(49.29% 0.2091 264.35)","oklch(60.71% 0.2091 264.35)","oklch(72.14% 0.2091 264.35)","oklch(83.57% 0.2091 264.35)","oklch(95.00% 0.2091 264.35)"]},"action-on":{"role":"primary","tonalRamp":["oklch(15.00% 0.0115 264.51)","oklch(26.43% 0.0115 264.51)","oklch(37.86% 0.0115 264.51)","oklch(49.29% 0.0115 264.51)","oklch(60.71% 0.0115 264.51)","oklch(72.14% 0.0115 264.51)","oklch(83.57% 0.0115 264.51)","oklch(95.00% 0.0115 264.51)"]},"action-stroke":{"role":"primary","tonalRamp":["oklch(15.00% 0.0665 256.97)","oklch(26.43% 0.0665 256.97)","oklch(37.86% 0.0665 256.97)","oklch(49.29% 0.0665 256.97)","oklch(60.71% 0.0665 256.97)","oklch(72.14% 0.0665 256.97)","oklch(83.57% 0.0665 256.97)","oklch(95.00% 0.0665 256.97)"]},"action-hover":{"role":"primary","tonalRamp":["oklch(15.00% 0.1968 264.32)","oklch(26.43% 0.1968 264.32)","oklch(37.86% 0.1968 264.32)","oklch(49.29% 0.1968 264.32)","oklch(60.71% 0.1968 264.32)","oklch(72.14% 0.1968 264.32)","oklch(83.57% 0.1968 264.32)","oklch(95.00% 0.1968 264.32)"]}},"shadows":[{"name":"card","value":"0 8px 24px #12304c0a","purpose":"Subtle resting catalogue depth."},{"name":"mobile-menu","value":"0 16px 40px #12304c29","purpose":"Expanded navigation only."}],"motion":[{"name":"hero-lines","value":"620ms cubic-bezier(.23,1,.32,1); stagger75ms","purpose":"Actual [data-hero-line] opacity/translate22px entrance, once per load."},{"name":"hero-support","value":"550ms cubic-bezier(.23,1,.32,1)","purpose":"Geography, intro and action containers; small16px entrance."},{"name":"hero-photo","value":"650ms cubic-bezier(.23,1,.32,1)","purpose":"Opacity only; preserve geometry and orientation."},{"name":"service-entry","value":"400ms cubic-bezier(.23,1,.32,1); stagger55ms","purpose":"Once-per-intersection programme panels."},{"name":"press","value":"100ms cubic-bezier(.23,1,.32,1)","purpose":"Direct control press feedback."},{"name":"catalogue-open","value":"220ms cubic-bezier(.23,1,.32,1)","purpose":"Optional native-details grid reveal."},{"name":"dialog-close","value":"160ms cubic-bezier(.23,1,.32,1)","purpose":"Pointer exit; keyboard interrupts and closes instantly."},{"name":"native-anchor","value":"scroll-behavior:smooth under prefers-reduced-motion:no-preference","purpose":"Native anchor navigation; keyboard and reduced motion use auto. No JS scroll timing."}],"breakpoints":[{"name":"tablet","value":"1100px"},{"name":"menu","value":"1024px"},{"name":"mobile","value":"760px"},{"name":"narrow","value":"360px"}],"typographyMeta":{"display":{"displayName":"Descriptive homepage heading","purpose":"Visible user-authorized «Прогулки на яхтах»; two actual span[data-hero-line] elements."}}},"components":[{"name":"Primary native button","kind":"button","refersTo":"button-primary","html":"<button class=\"ds-button\">Выбрать формат</button>","css":".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;border:1px solid var(--action,#2354d8);border-radius:12px;background:var(--action,#2354d8);color:var(--action-on,#f3f7ff);font:550 15px/1.3 Onest,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-button:hover{background:#1945bf;color:var(--action-on,#f3f7ff);border-color:#1945bf}.ds-button:active{transform:scale(.98);transition-duration:100ms}.ds-button:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}.ds-button:disabled{opacity:.5;cursor:default;transform:none}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}.ds-button:active{transform:none}}"},{"name":"Secondary native button","kind":"button","refersTo":"button-secondary","html":"<button class=\"ds-button ds-secondary\">Подобрать яхту</button>","css":".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;border:1px solid var(--action,#2354d8);border-radius:12px;background:var(--action,#2354d8);color:var(--action-on,#f3f7ff);font:550 15px/1.3 Onest,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-button:hover{background:#1945bf;color:var(--action-on,#f3f7ff);border-color:#1945bf}.ds-button:active{transform:scale(.98);transition-duration:100ms}.ds-button:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}.ds-button:disabled{opacity:.5;cursor:default;transform:none}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}.ds-button:active{transform:none}}.ds-secondary{background:transparent;color:var(--ink,#12304c);border-color:var(--line,#9db6d1)}"},{"name":"Contact field","kind":"input","html":"<label class=\"ds-field\">Телефон<input type=\"tel\" placeholder=\"+7 999 123-45-67\"></label>","css":".ds-field{display:grid;gap:8px;color:var(--ink,#12304c);font:450 14px/1.65 Onest,Arial,sans-serif}.ds-field input{min-height:51px;padding:12px;border:1px solid #6b88aa;border-radius:12px;background:#e4eef8;color:var(--ink,#12304c);font:400 16px/1.65 Onest,Arial,sans-serif}.ds-field input::placeholder{color:#466481}.ds-field input:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:5px}"},{"name":"Header navigation","kind":"nav","html":"<nav class=\"ds-nav\"><a href=\"progulki/\">Морские прогулки</a><a href=\"#contacts\">Связаться</a></nav>","css":".ds-nav{display:flex;flex-wrap:wrap;gap:24px;color:var(--ink,#12304c);font:450 13px/1.65 Onest,Arial,sans-serif}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:12px 0;color:inherit;text-decoration:none}.ds-nav a:hover{color:inherit}.ds-nav a:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}"},{"name":"Catalogue content hierarchy","kind":"card","refersTo":"catalogue-card","description":"Content portion below the real photo; source photos are deliberately not duplicated in this preview.","html":"<a class=\"ds-card\" href=\"arenda/alysia/\"><span>Парусная яхта</span><h3>АлисиА</h3><p>До10 гостей +2 экипаж</p><div><strong>16 000 ₽<small>/ час · весь борт</small></strong><span>Подробнее</span></div></a>","css":".ds-card{display:flex;flex-direction:column;padding:18px;border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;box-shadow:0 8px 24px #12304c0a;transition:background 180ms ease-out}.ds-card>span{font-size:11px;color:var(--muted,#405e7d)}.ds-card h3{margin:7px 0 0;font-size:24px;line-height:1.2;font-weight:550}.ds-card p{margin:10px 0 20px;color:var(--muted,#405e7d);font-size:12px;line-height:1.5}.ds-card>div{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}.ds-card strong{font-size:18px;line-height:1.4;font-weight:600}.ds-card small{display:block;font-size:11px;font-weight:400}.ds-card div>span{font-size:11px;color:var(--action,#2354d8)}.ds-card:hover{background:#e6eff9}.ds-card:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:-4px}@media(prefers-reduced-motion:reduce){.ds-card{transition:none}}"},{"name":"Service panel content","kind":"card","description":"Content hierarchy beside the real contained thumbnail; source photographs are not duplicated in the panel preview.","html":"<a class=\"ds-service\" href=\"rybalka/#booking\"><h2>Морская рыбалка</h2><p>Выход в группе. Снасти на борту.</p><small>3 часа</small><strong>2 500 ₽ / чел.</strong><span>Поехать на рыбалку</span></a>","css":".ds-service{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid var(--line,#9db6d1);border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;transition:border-color 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-service h2{margin:0;font:550 20px/1.25 Onest,Arial,sans-serif;letter-spacing:-.025em}.ds-service p{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted,#405e7d)}.ds-service small{margin-top:14px;font-size:12px;color:var(--muted,#405e7d)}.ds-service strong{margin-top:3px;font-size:14px;line-height:1.5;font-weight:550}.ds-service span{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:16px;padding:10px 12px;border-radius:12px;background:var(--action,#2354d8);color:var(--action-on,#f3f7ff);font-size:12px}.ds-service:hover{border-color:var(--action,#2354d8)}.ds-service:active{transform:scale(.985)}.ds-service:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-service{transition:none}.ds-service:active{transform:none}}"}],"narrative":{"northStar":"Clear sky, real sailing","overview":"Clear sky blue, marine ink and cobalt controls support genuine owned Sochi/Sirius photographs. The shared palette and Onest apply across routes. The homepage first explains the offer beside a complete upright photo, then distinguishes three service choices from the media gallery, a compact fleet and one contextual enquiry. This is an interface revision, not a logo redesign or invented brand promise.","keyCharacteristics":["Clear offer text beside a complete photograph; copy precedes the photo on phones.","16px cards and 12px controls on blue tonal surfaces.","Descriptive service panels, a free media mosaic and native fleet disclosure.","Once-only marketing entrances, short control feedback and instant keyboard/reduced-motion behavior."],"rules":[{"name":"The Shared Blue Rule","body":"Keep the final shared body tokens consistent across routes; the old green palette is not the current system.","section":"colors"}],"dos":["Do preserve source-specific photographs, prices, units and capacity distinctions.","Do use the shared blue tokens across routes.","Do keep one visible label per native button and visible keyboard focus."],"donts":["Don't rotate or crop the hero photograph, cover the vessel with controls or add a duplicate Telegram hero action.","Don't imply seven catalogue records prove seven distinct boats; Grandezza/Adel may be aliases.","Don't mix Dubai media, capacities or tariffs into Sochi.","Don't promise high-resolution originals or use AI expansion to hide source limits."]}}
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T14:55:46.142Z",
+  "title": "Design System: VLASOVSAIL — Sochi / Sirius",
+  "extensions": {
+    "colorMeta": {
+      "sea": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0285 246.49)",
+          "oklch(26.43% 0.0285 246.49)",
+          "oklch(37.86% 0.0285 246.49)",
+          "oklch(49.29% 0.0285 246.49)",
+          "oklch(60.71% 0.0285 246.49)",
+          "oklch(72.14% 0.0285 246.49)",
+          "oklch(83.57% 0.0285 246.49)",
+          "oklch(95.00% 0.0285 246.49)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0190 248.03)",
+          "oklch(26.43% 0.0190 248.03)",
+          "oklch(37.86% 0.0190 248.03)",
+          "oklch(49.29% 0.0190 248.03)",
+          "oklch(60.71% 0.0190 248.03)",
+          "oklch(72.14% 0.0190 248.03)",
+          "oklch(83.57% 0.0190 248.03)",
+          "oklch(95.00% 0.0190 248.03)"
+        ]
+      },
+      "surface-deep": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0410 250.60)",
+          "oklch(26.43% 0.0410 250.60)",
+          "oklch(37.86% 0.0410 250.60)",
+          "oklch(49.29% 0.0410 250.60)",
+          "oklch(60.71% 0.0410 250.60)",
+          "oklch(72.14% 0.0410 250.60)",
+          "oklch(83.57% 0.0410 250.60)",
+          "oklch(95.00% 0.0410 250.60)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0622 249.26)",
+          "oklch(26.43% 0.0622 249.26)",
+          "oklch(37.86% 0.0622 249.26)",
+          "oklch(49.29% 0.0622 249.26)",
+          "oklch(60.71% 0.0622 249.26)",
+          "oklch(72.14% 0.0622 249.26)",
+          "oklch(83.57% 0.0622 249.26)",
+          "oklch(95.00% 0.0622 249.26)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0618 250.04)",
+          "oklch(26.43% 0.0618 250.04)",
+          "oklch(37.86% 0.0618 250.04)",
+          "oklch(49.29% 0.0618 250.04)",
+          "oklch(60.71% 0.0618 250.04)",
+          "oklch(72.14% 0.0618 250.04)",
+          "oklch(83.57% 0.0618 250.04)",
+          "oklch(95.00% 0.0618 250.04)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15.00% 0.0476 250.45)",
+          "oklch(26.43% 0.0476 250.45)",
+          "oklch(37.86% 0.0476 250.45)",
+          "oklch(49.29% 0.0476 250.45)",
+          "oklch(60.71% 0.0476 250.45)",
+          "oklch(72.14% 0.0476 250.45)",
+          "oklch(83.57% 0.0476 250.45)",
+          "oklch(95.00% 0.0476 250.45)"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.2091 264.35)",
+          "oklch(26.43% 0.2091 264.35)",
+          "oklch(37.86% 0.2091 264.35)",
+          "oklch(49.29% 0.2091 264.35)",
+          "oklch(60.71% 0.2091 264.35)",
+          "oklch(72.14% 0.2091 264.35)",
+          "oklch(83.57% 0.2091 264.35)",
+          "oklch(95.00% 0.2091 264.35)"
+        ]
+      },
+      "action-on": {
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.0115 264.51)",
+          "oklch(26.43% 0.0115 264.51)",
+          "oklch(37.86% 0.0115 264.51)",
+          "oklch(49.29% 0.0115 264.51)",
+          "oklch(60.71% 0.0115 264.51)",
+          "oklch(72.14% 0.0115 264.51)",
+          "oklch(83.57% 0.0115 264.51)",
+          "oklch(95.00% 0.0115 264.51)"
+        ]
+      },
+      "action-stroke": {
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.0665 256.97)",
+          "oklch(26.43% 0.0665 256.97)",
+          "oklch(37.86% 0.0665 256.97)",
+          "oklch(49.29% 0.0665 256.97)",
+          "oklch(60.71% 0.0665 256.97)",
+          "oklch(72.14% 0.0665 256.97)",
+          "oklch(83.57% 0.0665 256.97)",
+          "oklch(95.00% 0.0665 256.97)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.1968 264.32)",
+          "oklch(26.43% 0.1968 264.32)",
+          "oklch(37.86% 0.1968 264.32)",
+          "oklch(49.29% 0.1968 264.32)",
+          "oklch(60.71% 0.1968 264.32)",
+          "oklch(72.14% 0.1968 264.32)",
+          "oklch(83.57% 0.1968 264.32)",
+          "oklch(95.00% 0.1968 264.32)"
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 8px 24px #12304c0a",
+        "purpose": "Subtle resting catalogue depth."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 16px 40px #12304c29",
+        "purpose": "Expanded navigation only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hero-lines",
+        "value": "620ms cubic-bezier(.23,1,.32,1); stagger75ms",
+        "purpose": "Native CSS from first paint, independent of module arrival; never replayed by initMotion. Actual [data-hero-line] opacity/translate22px entrance, once per load."
+      },
+      {
+        "name": "hero-support",
+        "value": "550ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Native CSS from first paint, independent of module arrival; never replayed by initMotion. Geography only; small16px entrance."
+      },
+      {
+        "name": "hero-photo",
+        "value": "650ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Native CSS from first paint, independent of module arrival; never replayed by initMotion. Opacity only; preserve geometry and orientation."
+      },
+      {
+        "name": "service-entry",
+        "value": "400ms cubic-bezier(.23,1,.32,1); stagger55ms",
+        "purpose": "Progressive WAAPI after initialization. Once-per-intersection whole-card programme entrances."
+      },
+      {
+        "name": "press",
+        "value": "100ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Direct control press feedback."
+      },
+      {
+        "name": "catalogue-open",
+        "value": "220ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Progressive WAAPI after initialization. Optional native-details grid reveal."
+      },
+      {
+        "name": "dialog-close",
+        "value": "160ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Progressive WAAPI after initialization. Pointer exit; keyboard interrupts and closes instantly."
+      },
+      {
+        "name": "native-anchor",
+        "value": "scroll-behavior:smooth under prefers-reduced-motion:no-preference",
+        "purpose": "Native anchor navigation; keyboard and reduced motion use auto. No JS scroll timing."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "menu",
+        "value": "1024px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px"
+      }
+    ],
+    "typographyMeta": {
+      "display": {
+        "displayName": "Descriptive homepage heading",
+        "purpose": "Visible user-authorized «Прогулки на яхтах»; two actual span[data-hero-line] elements."
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary native button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "html": "<button class=\"ds-button\">Продолжить в Telegram</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;border:1px solid var(--action,#2354d8);border-radius:12px;background:var(--action,#2354d8);color:var(--action-on,#f3f7ff);font:550 15px/1.3 Onest,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-button:hover{background:#1945bf;color:var(--action-on,#f3f7ff);border-color:#1945bf}.ds-button:active{transform:scale(.98);transition-duration:100ms}.ds-button:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}.ds-button:disabled{opacity:.5;cursor:default;transform:none}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}.ds-button:active{transform:none}}"
+    },
+    {
+      "name": "Secondary native button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "html": "<button class=\"ds-button ds-secondary\">Подобрать яхту</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;border:1px solid var(--action,#2354d8);border-radius:12px;background:var(--action,#2354d8);color:var(--action-on,#f3f7ff);font:550 15px/1.3 Onest,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-button:hover{background:#1945bf;color:var(--action-on,#f3f7ff);border-color:#1945bf}.ds-button:active{transform:scale(.98);transition-duration:100ms}.ds-button:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}.ds-button:disabled{opacity:.5;cursor:default;transform:none}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}.ds-button:active{transform:none}}.ds-secondary{background:transparent;color:var(--ink,#12304c);border-color:var(--line,#9db6d1)}"
+    },
+    {
+      "name": "Contact field",
+      "kind": "input",
+      "html": "<label class=\"ds-field\">Телефон<input type=\"tel\" placeholder=\"+7 999 123-45-67\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:var(--ink,#12304c);font:450 14px/1.65 Onest,Arial,sans-serif}.ds-field input{min-height:51px;padding:12px;border:1px solid #6b88aa;border-radius:12px;background:#e4eef8;color:var(--ink,#12304c);font:400 16px/1.65 Onest,Arial,sans-serif}.ds-field input::placeholder{color:#466481}.ds-field input:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:5px}"
+    },
+    {
+      "name": "Header navigation",
+      "kind": "nav",
+      "html": "<nav class=\"ds-nav\"><a href=\"progulki/\">Морские прогулки</a><a href=\"#contacts\">Связаться</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:24px;color:var(--ink,#12304c);font:450 13px/1.65 Onest,Arial,sans-serif}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:12px 0;color:inherit;text-decoration:none}.ds-nav a:hover{color:inherit}.ds-nav a:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}"
+    },
+    {
+      "name": "Catalogue content hierarchy",
+      "kind": "card",
+      "refersTo": "catalogue-card",
+      "description": "Content portion below the real photo; source photos are deliberately not duplicated in this preview.",
+      "html": "<a class=\"ds-card\" href=\"arenda/alysia/\"><span>Парусная яхта</span><h3>АлисиА</h3><p>До10 гостей +2 экипаж</p><div><strong>16 000 ₽<small>/ час · весь борт</small></strong><span>Подробнее</span></div></a>",
+      "css": ".ds-card{display:flex;flex-direction:column;padding:18px;border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;box-shadow:0 8px 24px #12304c0a;transition:background 180ms ease-out}.ds-card>span{font-size:11px;color:var(--muted,#405e7d)}.ds-card h3{margin:7px 0 0;font-size:24px;line-height:1.2;font-weight:550}.ds-card p{margin:10px 0 20px;color:var(--muted,#405e7d);font-size:12px;line-height:1.5}.ds-card>div{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}.ds-card strong{font-size:18px;line-height:1.4;font-weight:600}.ds-card small{display:block;font-size:11px;font-weight:400}.ds-card div>span{font-size:11px;color:var(--action,#2354d8)}.ds-card:hover{background:#e6eff9}.ds-card:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:-4px}@media(prefers-reduced-motion:reduce){.ds-card{transition:none}}"
+    },
+    {
+      "name": "Programme entrance content",
+      "kind": "card",
+      "description": "Content portion beside the real intrinsic-ratio thumbnail. The entire native card opens the programme section; no nested choose action. Source photographs are not duplicated in this preview.",
+      "html": "<a class=\"ds-service\" href=\"rybalka/\"><h2>Рыбалка</h2><p>Выход в группе. Снасти на борту.</p><small>3 часа</small><strong>2 500 ₽ / чел.</strong></a>",
+      "css": ".ds-service{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid var(--line,#9db6d1);border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;transition:border-color 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-service h2{margin:0;font:550 20px/1.25 Onest,Arial,sans-serif;letter-spacing:-.025em}.ds-service p{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted,#405e7d)}.ds-service small{margin-top:14px;font-size:12px;color:var(--muted,#405e7d)}.ds-service strong{margin-top:3px;font-size:14px;line-height:1.5;font-weight:550}.ds-service:hover{border-color:var(--action,#2354d8)}.ds-service:active{transform:scale(.985)}.ds-service:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-service{transition:none}.ds-service:active{transform:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Clear sky, real sailing",
+    "overview": "Clear sky blue, marine ink and cobalt controls support genuine owned Sochi/Sirius photographs. The shared palette and Onest apply across routes. The homepage opens on a full-screen sea photograph with a brief heading and geography, then offers three programme entrances, a media gallery, a compact fleet and one contextual enquiry. This is an interface revision, not a logo redesign or invented brand promise.",
+    "keyCharacteristics": [
+      "Full-screen owned sea photography with concise type over free water.",
+      "16px cards and 12px controls on blue tonal surfaces.",
+      "Three whole-card programme links, a free media mosaic and native fleet disclosure.",
+      "Once-only marketing entrances, short control feedback and instant keyboard/reduced-motion behavior."
+    ],
+    "rules": [
+      {
+        "name": "The Shared Blue Rule",
+        "body": "Keep the final shared body tokens consistent across routes; the old green palette is not the current system.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do preserve source-specific photographs, prices, units and capacity distinctions.",
+      "Do use the shared blue tokens across routes.",
+      "Do keep one visible label per native button and visible keyboard focus."
+    ],
+    "donts": [
+      "Don't rotate the source photograph, lose the principal vessel in responsive crops or add hero controls over the scene.",
+      "Don't imply seven catalogue records prove seven distinct boats; Grandezza/Adel may be aliases.",
+      "Don't mix Dubai media, capacities or tariffs into Sochi.",
+      "Don't promise high-resolution originals or use AI expansion to hide source limits."
+    ]
+  }
+}
