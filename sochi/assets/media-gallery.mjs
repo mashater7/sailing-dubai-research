@@ -1,4 +1,4 @@
-import {closeDialog} from './interface-motion.mjs?v=20261204-v2';
+import {closeDialog} from './interface-motion.mjs?v=20261206-air';
 // Shared native viewer for the mixed album and existing yacht photo galleries.
 export function initMediaGalleries(){
  const dialog=document.querySelector('.lightbox');if(!dialog)return;

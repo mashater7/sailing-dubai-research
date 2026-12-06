@@ -1,5 +1,5 @@
-import {initMotion} from './interface-motion.mjs?v=20261204-v2';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261204-motion2';
+import {initMotion} from './interface-motion.mjs?v=20261206-air';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261206-air';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
