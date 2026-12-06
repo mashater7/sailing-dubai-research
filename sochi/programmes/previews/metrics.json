@@ -38,5 +38,25 @@
       "width": 390,
       "height": 1407
     }
+  },
+  "hallmark": {
+    "desktop": {
+      "width": 1200,
+      "height": 1474
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1826
+    }
+  },
+  "astryx": {
+    "desktop": {
+      "width": 1200,
+      "height": 475
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1101
+    }
   }
 }
