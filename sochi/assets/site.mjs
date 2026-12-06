@@ -3,7 +3,7 @@ import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
 import {initMotion} from './interface-motion.mjs?v=20261207-editorial';
 import {initMediaGalleries} from './media-gallery.mjs?v=20261207-editorial';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs?v=20261207-editorial';
-import {initEditorial} from './editorial.mjs?v=20261207-pappas';
+import {initEditorial} from './editorial.mjs?v=20261207-layout';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};

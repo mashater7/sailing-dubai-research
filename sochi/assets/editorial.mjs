@@ -55,8 +55,9 @@ export function initEditorial(){
   previous.addEventListener('click',e=>move(-1,e.detail===0));next.addEventListener('click',e=>move(1,e.detail===0));rail.addEventListener('scroll',schedule,{passive:true});rail.addEventListener('keydown',e=>{if(e.target===rail&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1,true)}});new ResizeObserver(schedule).observe(rail);update();
  });
  document.querySelectorAll('[data-reserve-product]').forEach(link=>link.addEventListener('click',()=>{const details=document.querySelector('#reserve-form'),select=details?.querySelector('select[name="product"]');if(details){details.open=true;if(select&&[...select.options].some(option=>option.value===link.dataset.reserveProduct)){select.value=link.dataset.reserveProduct;select.dispatchEvent(new Event('input',{bubbles:true}))}}}));
- const details=document.querySelector('#reserve-form');
- if(details&&location.hash==='#reserve-form')details.open=true;
- details?.addEventListener('toggle',()=>{if(!details.open||reduce.matches)return;details.querySelector('form')?.animate([{opacity:.35,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.23,1,.32,1)'});});
+ document.querySelectorAll('.editorial-booking-details').forEach(details=>{
+  if(location.hash==='#'+details.id)details.open=true;
+  details.addEventListener('toggle',()=>{if(!details.open||reduce.matches||document.documentElement.dataset.input==='keyboard')return;details.querySelector('form')?.animate([{opacity:.35,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.23,1,.32,1)'});});
+ });
  initEditorialReveals();
 }

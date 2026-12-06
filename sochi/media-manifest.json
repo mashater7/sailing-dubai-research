@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-06T21:48:37.621Z",
+  "compiledAt": "2026-12-06T22:01:52.384Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -622,6 +622,24 @@
       "note": "Постер дельфинов, секунда4.",
       "sha256": "fd9a3a8dbcb9edfb9e977215a751c9448782dd14ed6ee69d9edafadf2e5aec19",
       "bytes": 41026
+    },
+    {
+      "file": "assets/fishing-134.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 видео рыбалки/fishing-134.mp4",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/134",
+      "note": "Собственная рыбалка: двое гостей с удочками и рыба на поднятой снасти. Полный ролик5.32с, H.264540×960, исходный звук AAC сохранён.",
+      "sha256": "cbce1c9737c56b6a315f8ffc7550d3238f0ea9f9f1b1f6fb90554110bf9ffb54",
+      "bytes": 1854866
+    },
+    {
+      "file": "assets/fishing-134.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 видео рыбалки/fishing-134.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://t.me/vlasovsailfamily/134",
+      "note": "Кадр с рыболовом и уловом,4.5секунды.",
+      "sha256": "91f0f98c2c3d6d13ee4ba47ec18c8d57151d3a552dfdec2f0cd4f3b58d0800c2",
+      "bytes": 46299
     }
   ]
 }
