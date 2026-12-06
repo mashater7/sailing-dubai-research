@@ -1,4 +1,4 @@
-import {closeDialog} from './interface-motion.mjs?v=20261206-bento';
+import {closeDialog} from './interface-motion.mjs?v=20261207-editorial';
 // Shared native viewer for the mixed album and existing yacht photo galleries.
 export function initMediaGalleries(){
  const dialog=document.querySelector('.lightbox');if(!dialog)return;

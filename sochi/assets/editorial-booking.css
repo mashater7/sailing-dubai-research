@@ -1,0 +1,50 @@
+/* A full-width invitation, followed by a native, progressively enhanced form. */
+.editorial-booking{--booking-navy:#12304c;--booking-sea:#ffffff;--booking-cobalt:#2354d8;background:var(--booking-navy);color:var(--booking-sea);width:100%;margin:0;padding:clamp(64px,8vw,128px) 0;font-family:Onest,Arial,sans-serif}
+.editorial-booking .editorial-booking-inner{position:relative;width:min(1440px,calc(100% - 112px));margin-inline:auto;min-width:0}
+.editorial-booking .editorial-booking-intro{width:calc(100% - clamp(240px,26vw,380px));padding-right:24px}
+.editorial-booking .editorial-booking-location,.editorial-booking .editorial-booking-kicker{margin:0 0 30px;font-size:12px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.editorial-booking h2{margin:0;font-family:var(--editorial-font,"Cormorant Garamond"),Georgia,serif;font-size:clamp(72px,8.4vw,142px);line-height:.92;letter-spacing:-.045em;font-weight:400;color:var(--booking-sea)}
+.editorial-booking .editorial-booking-lead{margin-top:32px;font-size:clamp(16px,1.35vw,20px);line-height:1.65;font-weight:400}
+.editorial-booking .editorial-booking-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 38px;margin-top:38px;padding:0;font-size:15px;line-height:1.5}
+.editorial-booking .editorial-booking-contacts a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--booking-sea);text-decoration:none;border-bottom:1px solid #d2e3f359}
+.editorial-booking .editorial-booking-contacts a span{font-size:12px}
+.editorial-booking a:hover{color:#fff}
+.editorial-booking .editorial-booking-details{margin:0;padding:0;border:0;background:transparent;border-radius:0}
+.editorial-booking .editorial-booking-trigger{position:absolute;right:0;top:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;width:clamp(220px,23vw,330px);aspect-ratio:1;min-height:44px;padding:24px;border:1px solid var(--booking-sea);border-radius:50%;background:var(--booking-sea);color:var(--booking-navy);font-size:clamp(17px,1.5vw,22px);font-weight:500;line-height:1.3;list-style:none;cursor:pointer;user-select:none}
+.editorial-booking .editorial-booking-trigger::-webkit-details-marker{display:none}
+.editorial-booking .editorial-booking-trigger::marker{content:""}
+.editorial-booking .editorial-booking-trigger svg{width:48px;height:48px}
+.editorial-booking .editorial-booking-trigger:hover,.editorial-booking .editorial-booking-details[open]>.editorial-booking-trigger{background:var(--booking-cobalt);color:#fff;border-color:var(--booking-cobalt)}
+.editorial-booking .editorial-booking-form-panel{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(40px,7vw,112px);padding-top:60px;margin-top:64px;border-top:1px solid #d2e3f354}
+.editorial-booking .editorial-booking-form-intro h3{font-family:var(--editorial-font,"Cormorant Garamond"),Georgia,serif;font-weight:400;letter-spacing:-.035em;font-size:clamp(42px,4.5vw,68px);line-height:1.05;color:var(--booking-sea)}
+.editorial-booking .editorial-booking-form-intro>p:last-child{max-width:30ch;margin-top:22px;font-size:16px;line-height:1.7}
+.editorial-booking .editorial-booking-kicker{margin-bottom:20px}
+.editorial-booking .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 28px}
+.editorial-booking .enquiry-form label{display:block;min-width:0;color:var(--booking-sea);font-size:13px;font-weight:400;line-height:1.5}
+.editorial-booking .editorial-booking-wide{grid-column:1/-1}
+.editorial-booking .editorial-booking-required{font-size:11px}
+.editorial-booking .enquiry-form input,.editorial-booking .enquiry-form select,.editorial-booking .enquiry-form textarea{display:block;width:100%;max-width:100%;min-width:0;min-height:52px;margin:7px 0 0;padding:10px 0 13px;border:0;border-bottom:1px solid #d2e3f38c;border-radius:0;background:transparent;color:var(--booking-sea);box-shadow:none;font:400 16px/1.5 Onest,Arial,sans-serif;color-scheme:dark;letter-spacing:0}
+.editorial-booking .enquiry-form textarea{resize:vertical;min-height:88px}
+.editorial-booking .enquiry-form input::placeholder,.editorial-booking .enquiry-form textarea::placeholder{color:#adc6dd;opacity:1}
+.editorial-booking .enquiry-form select{padding-right:26px;cursor:pointer}
+.editorial-booking .enquiry-form option{background:var(--booking-navy);color:var(--booking-sea)}
+.editorial-booking .enquiry-form [aria-invalid=true]{border-bottom-color:#ffb4ba}
+.editorial-booking .enquiry-form .form-error{margin:16px 0 0;color:#ffb4ba;font-size:14px;line-height:1.6}
+.editorial-booking .form-error:empty{display:none}
+.editorial-booking .enquiry-form .button{display:inline-flex;justify-content:center;align-items:center;gap:24px;width:auto;max-width:100%;min-height:56px;margin:32px 0 0;padding:15px 24px;border:1px solid var(--booking-sea);border-radius:0;background:var(--booking-sea);color:var(--booking-navy);font:500 15px/1.5 Onest,Arial,sans-serif;letter-spacing:0;text-decoration:none;box-shadow:none;cursor:pointer}
+.editorial-booking .enquiry-form .button span{font-size:24px;line-height:1}
+.editorial-booking .enquiry-form .button:hover{background:#fff;border-color:#fff;color:var(--booking-navy)}
+.editorial-booking .enquiry-form .button:disabled{opacity:.6;cursor:default}
+.editorial-booking .enquiry-form .form-note{max-width:60ch;margin-top:18px;color:var(--booking-sea);font-size:12px;line-height:1.75}
+.editorial-booking .enquiry-result{margin-top:32px;padding-top:24px;border-top:1px solid #d2e3f354}
+.editorial-booking .enquiry-result p{font-size:15px;line-height:1.7}
+.editorial-booking .enquiry-result pre{margin:20px 0;font:400 14px/1.75 Onest,Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.editorial-booking .result-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.editorial-booking .result-actions .button{margin:0}
+.editorial-booking .copy-message{min-height:44px;padding:10px 0;background:transparent;border:0;border-radius:0;color:var(--booking-sea);font:400 14px/1.5 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+.editorial-booking .editorial-booking-noscript{margin-top:20px;font-size:14px;line-height:1.7}
+.editorial-booking :is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #fff;outline-offset:6px}
+@media(min-width:761px) and (prefers-reduced-motion:no-preference){.editorial-booking .editorial-booking-trigger{transition:background-color .2s,color .2s,border-color .2s}.editorial-booking .editorial-booking-trigger svg{transition:transform .25s}.editorial-booking .editorial-booking-trigger:hover svg{transform:translate(3px,-3px)}}
+@media(max-width:1000px){.editorial-booking .editorial-booking-inner{width:calc(100% - 64px)}.editorial-booking h2{font-size:clamp(64px,8.6vw,96px)}.editorial-booking .editorial-booking-form-panel{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:40px}}
+@media(max-width:760px){.editorial-booking{padding:56px 0}.editorial-booking .editorial-booking-inner{width:calc(100% - 36px)}.editorial-booking .editorial-booking-intro{width:100%;padding:0}.editorial-booking .editorial-booking-location{margin-bottom:24px;font-size:11px}.editorial-booking h2{font-size:clamp(52px,12vw,88px);line-height:.98;letter-spacing:-.04em}.editorial-booking .editorial-booking-lead{margin-top:24px;font-size:15px}.editorial-booking .editorial-booking-contacts{margin-top:24px;gap:8px 28px;font-size:14px}.editorial-booking .editorial-booking-trigger{position:static;width:180px;min-height:180px;margin:32px 0 0 auto;padding:22px;gap:20px;font-size:16px}.editorial-booking .editorial-booking-trigger svg{width:38px;height:38px}.editorial-booking .editorial-booking-form-panel{grid-template-columns:1fr;gap:32px;margin-top:40px;padding-top:36px}.editorial-booking .editorial-booking-kicker{margin-bottom:14px}.editorial-booking .editorial-booking-form-intro h3{font-size:46px}.editorial-booking .editorial-booking-form-intro>p:last-child{max-width:36ch;margin-top:14px;font-size:15px}.editorial-booking .form-grid{grid-template-columns:1fr;gap:22px}.editorial-booking .enquiry-form .button{width:100%;justify-content:space-between;gap:16px;padding-inline:18px;font-size:14px}.editorial-booking .enquiry-form .form-note{font-size:12px}.editorial-booking .result-actions{align-items:stretch;flex-direction:column;gap:10px}.editorial-booking .copy-message{align-self:flex-start}}
+@media(max-width:360px){.editorial-booking .editorial-booking-inner{width:calc(100% - 28px)}.editorial-booking h2{font-size:51px}.editorial-booking .editorial-booking-contacts{gap:4px 18px}.editorial-booking .editorial-booking-trigger{width:164px;min-height:164px;font-size:15px}}

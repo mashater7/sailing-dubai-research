@@ -1,7 +1,88 @@
 {
-  "compiledAt": "2026-12-06T20:52:51.048Z",
+  "compiledAt": "2026-12-06T21:48:37.621Z",
   "market": "Сочи / Сириус",
   "files": [
+    {
+      "file": "assets/pappas-compass.svg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/pappas-compass.svg",
+      "sourceUrl": "https://www.pappasbros.gr/",
+      "sourcePage": "https://www.pappasbros.gr/",
+      "note": "Оригинальная декоративная роза ветров .scroll_horizontal_svg, включена по прямому запросу владельца. Не логотип и не фотография.",
+      "sha256": "db1577eedb88fc108e4048d861f8e16646209eef06888199946057bb7a81209d",
+      "bytes": 275548
+    },
+    {
+      "file": "assets/captain-alexander.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/family/captain-alexander.jpg",
+      "sourceUrl": "https://vlasovsail.ru/img/p6173331.jpg",
+      "sourcePage": "https://vlasovsail.ru/",
+      "note": "Портрет: Александр Власов. Прямая привязка к биографии в исходном HTML собственного сайта; проверено 07.12.2026. Оригинал 311 × 233.",
+      "sha256": "fd3e26bbfa05cc69b22db8c90c0157d1c7ec9253fdcdb99592cf79af0f93f931",
+      "bytes": 20420
+    },
+    {
+      "file": "assets/captain-klim.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/family/captain-klim.jpg",
+      "sourceUrl": "https://vlasovsail.ru/img/Vlasov-Klim-Alexandrovich.jpg",
+      "sourcePage": "https://vlasovsail.ru/",
+      "note": "Портрет: Клим Власов. Прямая привязка к биографии в исходном HTML собственного сайта; проверено 07.12.2026. Оригинал 648 × 1152.",
+      "sha256": "36e80919c0f09f774a77b0baa0e6007ad948d6372281fb4faf320963711849d4",
+      "bytes": 115691
+    },
+    {
+      "file": "assets/captain-konstantin.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/family/captain-konstantin.jpg",
+      "sourceUrl": "https://vlasovsail.ru/img/Koren-Konstantin-Igorevich.jpg",
+      "sourcePage": "https://vlasovsail.ru/",
+      "note": "Портрет: Константин Корень. Прямая привязка к биографии в исходном HTML собственного сайта; проверено 07.12.2026. Оригинал 960 × 1280.",
+      "sha256": "957b2f989c611aedd0399598065a816a1e9fd7656585a3d0d36e1c3216c829b4",
+      "bytes": 157671
+    },
+    {
+      "file": "assets/captain-oleg.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/family/captain-oleg.jpg",
+      "sourceUrl": "https://vlasovsail.ru/img/Samarski-Oleg-Alexandrovich.jpg",
+      "sourcePage": "https://vlasovsail.ru/",
+      "note": "Портрет: Олег Самарский. Прямая привязка к биографии в исходном HTML собственного сайта; проверено 07.12.2026. Оригинал 960 × 1280.",
+      "sha256": "9741a3c446c98263f1d79f8fd33d9255a33bcebbafdef219b45d669e5b9d26a4",
+      "bytes": 139961
+    },
+    {
+      "file": "assets/captain-maria.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/family/captain-maria.jpg",
+      "sourceUrl": "https://vlasovsail.ru/img/terentieva-mariya-vladimirovna.jpg",
+      "sourcePage": "https://vlasovsail.ru/",
+      "note": "Портрет: Мария Терентьева. Прямая привязка к биографии в исходном HTML собственного сайта; проверено 07.12.2026. Оригинал 1090 × 1600.",
+      "sha256": "d2041844c44d08c2ec4f9ad1c21d67dde17f2072c33226c6b582c792a32ae6df",
+      "bytes": 155885
+    },
+    {
+      "file": "assets/CormorantGaramond.ttf",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/CormorantGaramond.ttf",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+      "note": "Cormorant Garamond, Cyrillic; SIL Open Font License.",
+      "sha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+      "bytes": 1195560
+    },
+    {
+      "file": "assets/CormorantGaramond-LICENSE.txt",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/CormorantGaramond-LICENSE.txt",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+      "sourcePage": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+      "note": "Cormorant Garamond, Cyrillic; SIL Open Font License.",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+      "bytes": 4387
+    },
+    {
+      "file": "assets/sea-trail.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/wake/sea-trail.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/65",
+      "sourcePage": "https://t.me/vlasovsailfamily/65",
+      "note": "Настоящий кадр собственного ролика у Сириуса. Морская атмосфера; райдера на доске нет. Real video frame: sea, sailboats near the mountainous Sochi coast, foamy wake at bottom. NO wakeboarder, wakesurfer, water skis or jetski appears.",
+      "sha256": "bffa3ade4f90bbc46cb9f102fbe5fe32ef025c36050a058e17f04216b5cfb467",
+      "bytes": 25127
+    },
     {
       "file": "assets/2757ce5f29c7b788.jpg",
       "sourceFile": "recovery/taplink/site/assets/2757ce5f29c7b788.jpg",

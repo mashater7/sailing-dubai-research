@@ -9,6 +9,7 @@ export function validateEnquiry(data,{today=moscowToday(),maxGuests=99}={}){
 export function buildTelegramUrl(data){
  const lines=['Здравствуйте! Хочу обсудить выход в море в Сочи / Сириусе.'];
  for(const [key,label] of [['product','Формат'],['boat','Яхта'],['name','Имя'],['contact','Телефон'],['date','Желаемая дата'],['period','Время'],['guests','Гостей']])if(String(data[key]||'').trim())lines.push(`${label}: ${String(data[key]).trim().slice(0,180)}`);
+ if(String(data.message||'').trim())lines.push('Пожелания: '+String(data.message).trim().slice(0,500));
  lines.push('Подскажите, пожалуйста, наличие, полную стоимость, условия и место встречи.');
  return 'https://t.me/vlasovsail?text='+encodeURIComponent(lines.join('\n'));
 }

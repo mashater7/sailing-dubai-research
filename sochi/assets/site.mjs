@@ -1,8 +1,9 @@
-import {initFleetGalleries} from './fleet-gallery.mjs?v=20261206-bento';
+import {initFleetGalleries} from './fleet-gallery.mjs?v=20261207-editorial';
 import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
-import {initMotion} from './interface-motion.mjs?v=20261206-bento';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261206-bento';
-import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
+import {initMotion} from './interface-motion.mjs?v=20261207-editorial';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261207-editorial';
+import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs?v=20261207-editorial';
+import {initEditorial} from './editorial.mjs?v=20261207-pappas';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
@@ -28,3 +29,4 @@ const filters=document.querySelectorAll('[data-filter]');filters.forEach(button=
 initMotion();
 initFleetGalleries();
 initMediaGalleries();
+initEditorial();
