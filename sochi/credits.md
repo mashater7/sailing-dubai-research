@@ -2,13 +2,19 @@
 
 ## Current native interface
 
-[Place Card by ravikatiyar162](https://21st.dev/ravikatiyar162/card-22/default), component 7734, was actually retrieved through 21st.dev. The native catalogue adaptation retains the image/content/price/action hierarchy using real source records. Sample ratings, badges, tilt, carousel controls, React and Framer dependencies were not copied.
+[Place Card by ravikatiyar162](https://21st.dev/ravikatiyar162/card-22/default), component 7734, was retrieved earlier through 21st.dev. It informed the initial image/content/price/action hierarchy using real source records. The current vessel photo controls and native horizontal rail are a later adaptation of the Barnhouse reference below. Sample ratings, badges, tilt, React and Framer dependencies were not copied. No new 21st component was fetched for this revision.
 
-[Masonry Lightbox by ayushmxxn](https://21st.dev/ayushmxxn/masonry-lightbox/default), component 26223, was actually retrieved through 21st.dev. Tile hover, captions and focus treatment are adapted into the 15-item native mixed grid; the existing HTML dialog viewer continues. Reference photographs and React/Next/Framer packages were not imported.
+[Masonry Lightbox by ayushmxxn](https://21st.dev/ayushmxxn/masonry-lightbox/default), component 26223, was retrieved earlier through 21st.dev. It informed tile hover/focus treatment; the current 15-item wall uses native CSS columns, square photos and native-aspect videos. Visible captions, duration badges and item numbers have been removed. Accessible names and the existing HTML dialog viewer continue. Reference photographs and React/Next/Framer packages were not imported.
 
-[Design Spells: unique hover animations for different content types on Figma Community](https://designspells.com/spells/unique-hover-animations-for-different-content-types-on-figma-community) informed the principle of content-specific hover feedback. Native photo tiles zoom slightly; video tiles keep their image geometry and instead move/recolor the video badge. Reference source code was not cloned, and local implementation timings are not attributed to the reference.
+[Design Spells: unique hover animations for different content types on Figma Community](https://designspells.com/spells/unique-hover-animations-for-different-content-types-on-figma-community) informed content-specific hover feedback. Native photo tiles zoom slightly; video tiles keep their image geometry and instead move/recolor the play icon. Reference source code was not cloned, and local implementation timings are not attributed to the reference.
+
+[Barnhouse Zavidovo, house gallery](https://zavidovobarn.ru/#houses) was inspected read-only through the connected Tilda Barn project and a separate headless browser: project 6201152, page 96715126, house block 4902780601. It informed large photo-led vessel cards, independent photo arrows/count/fullscreen, two desktop slots and an 86%-width mobile rail with a next-card peek. The Sochi implementation is native HTML/CSS/JS using each vessel's own photos. Barnhouse photographs, house claims, branding and fonts were not imported; no Barnhouse content was changed or published. The two reference captures remain in the workspace evidence directory.
 
 Current buttons are native single-label controls, without duplicated labels or expanding-circle effects. The hero has no CTA; the three programme entrances are whole-card links without internal choose controls.
+
+## Reviews
+
+Three short quotations from [the own Yandex organisation reviews](https://yandex.ru/maps/org/vlasovsail/66003105146/reviews/) total 17 words. Public cards preserve the original authors, dates, ratings and verified individual review links. The 5.0 rating and 307 ratings are the checked 2026-12-06 snapshot, not a live counter; 307 is not the number of text reviews. Provenance, review IDs, hashes, exact links and audit-only summaries remain in `research_notes/Сайт Сочи 2026-12-06 мобильная галерея/reviews-source.json` at workspace root. Summaries are not rendered publicly, and no iframe is embedded.
 
 ## Media
 

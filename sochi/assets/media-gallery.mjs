@@ -1,4 +1,4 @@
-import {closeDialog} from './interface-motion.mjs?v=20261206-first-paint';
+import {closeDialog} from './interface-motion.mjs?v=20261206-collections';
 // Shared native viewer for the mixed album and existing yacht photo galleries.
 export function initMediaGalleries(){
  const dialog=document.querySelector('.lightbox');if(!dialog)return;
@@ -17,7 +17,7 @@ export function initMediaGalleries(){
  const step=n=>{if(items.length){index=(index+n+items.length)%items.length;render();}};
  document.querySelectorAll('[data-gallery]').forEach(gallery=>gallery.addEventListener('click',event=>{
   const a=event.target.closest('a[data-photo],a[data-media]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-  event.preventDefault();items=[...gallery.querySelectorAll('a[data-photo],a[data-media]')].sort((a,b)=>Number(a.dataset.mediaOrder||0)-Number(b.dataset.mediaOrder||0));index=items.indexOf(a);origin=a;dialog.setAttribute('aria-label','Фото и видео с наших прогулок');dialog.showModal();render();updatePreviews();
+  event.preventDefault();items=[...gallery.querySelectorAll('a[data-photo],a[data-media]')].sort((a,b)=>Number(a.dataset.mediaOrder||0)-Number(b.dataset.mediaOrder||0));index=items.indexOf(a);origin=gallery.dataset.viewerOrigin==='expand'?(gallery.querySelector('[data-boat-expand]')||a):a;delete gallery.dataset.viewerOrigin;dialog.setAttribute('aria-label','Фото и видео с наших прогулок');dialog.showModal();render();updatePreviews();
  }));
  dialog.querySelector('[data-prev]').setAttribute('aria-label','Предыдущий кадр');dialog.querySelector('[data-next]').setAttribute('aria-label','Следующий кадр');
  dialog.querySelector('[data-prev]').addEventListener('click',()=>step(-1));dialog.querySelector('[data-next]').addEventListener('click',()=>step(1));dialog.querySelector('.lightbox-close').addEventListener('click',e=>{video.pause();closeDialog(dialog,{instant:e.detail===0});});

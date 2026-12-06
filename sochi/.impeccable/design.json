@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T14:55:46.142Z",
+  "generatedAt": "2026-12-06T15:58:32.742Z",
   "title": "Design System: VLASOVSAIL — Sochi / Sirius",
   "extensions": {
     "colorMeta": {
@@ -137,11 +137,6 @@
     },
     "shadows": [
       {
-        "name": "card",
-        "value": "0 8px 24px #12304c0a",
-        "purpose": "Subtle resting catalogue depth."
-      },
-      {
         "name": "mobile-menu",
         "value": "0 16px 40px #12304c29",
         "purpose": "Expanded navigation only."
@@ -174,11 +169,6 @@
         "purpose": "Direct control press feedback."
       },
       {
-        "name": "catalogue-open",
-        "value": "220ms cubic-bezier(.23,1,.32,1)",
-        "purpose": "Progressive WAAPI after initialization. Optional native-details grid reveal."
-      },
-      {
         "name": "dialog-close",
         "value": "160ms cubic-bezier(.23,1,.32,1)",
         "purpose": "Progressive WAAPI after initialization. Pointer exit; keyboard interrupts and closes instantly."
@@ -187,6 +177,16 @@
         "name": "native-anchor",
         "value": "scroll-behavior:smooth under prefers-reduced-motion:no-preference",
         "purpose": "Native anchor navigation; keyboard and reduced motion use auto. No JS scroll timing."
+      },
+      {
+        "name": "vessel-photo",
+        "value": "240ms cubic-bezier(.23,1,.32,1)",
+        "purpose": "Independent source-specific photo strip; keyboard and reduced motion settle the current index immediately."
+      },
+      {
+        "name": "vessel-rail",
+        "value": "native scrollBy smooth for pointer; instant for keyboard/reduced motion",
+        "purpose": "All eight cards in one horizontal rail, two desktop slots and 86%-width phone cards with a next-card peek. Outer swiping belongs to vessel navigation."
       }
     ],
     "breakpoints": [
@@ -212,6 +212,29 @@
         "displayName": "Descriptive homepage heading",
         "purpose": "Visible user-authorized «Прогулки на яхтах»; two actual span[data-hero-line] elements."
       }
+    },
+    "currentSurface": {
+      "sourceFiles": [
+        "assets/experience.css",
+        "assets/collections.css",
+        "assets/mosaic-gallery.css",
+        "assets/fleet-gallery.mjs",
+        "assets/interface-motion.css",
+        "assets/interface-motion.mjs",
+        "build-home-experience.mjs",
+        "build-mixed-gallery.mjs",
+        "build-reviews.mjs"
+      ],
+      "fleetReference": "https://zavidovobarn.ru/#houses",
+      "fleetReferenceMode": "read-only; native adaptation using own Sochi media",
+      "homepageForm": false,
+      "catalogueDisclosure": false,
+      "visibleReviewSummaries": false,
+      "reviewSnapshot": "2026-12-06",
+      "reviewRating": 5,
+      "reviewRatingCount": 307,
+      "reviewQuotationWordCount": 17,
+      "new21stComponentsFetched": false
     }
   },
   "components": [
@@ -242,29 +265,32 @@
       "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:24px;color:var(--ink,#12304c);font:450 13px/1.65 Onest,Arial,sans-serif}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:12px 0;color:inherit;text-decoration:none}.ds-nav a:hover{color:inherit}.ds-nav a:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}"
     },
     {
-      "name": "Catalogue content hierarchy",
+      "name": "Vessel metadata link",
       "kind": "card",
       "refersTo": "catalogue-card",
-      "description": "Content portion below the real photo; source photos are deliberately not duplicated in this preview.",
-      "html": "<a class=\"ds-card\" href=\"arenda/alysia/\"><span>Парусная яхта</span><h3>АлисиА</h3><p>До10 гостей +2 экипаж</p><div><strong>16 000 ₽<small>/ час · весь борт</small></strong><span>Подробнее</span></div></a>",
-      "css": ".ds-card{display:flex;flex-direction:column;padding:18px;border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;box-shadow:0 8px 24px #12304c0a;transition:background 180ms ease-out}.ds-card>span{font-size:11px;color:var(--muted,#405e7d)}.ds-card h3{margin:7px 0 0;font-size:24px;line-height:1.2;font-weight:550}.ds-card p{margin:10px 0 20px;color:var(--muted,#405e7d);font-size:12px;line-height:1.5}.ds-card>div{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}.ds-card strong{font-size:18px;line-height:1.4;font-weight:600}.ds-card small{display:block;font-size:11px;font-weight:400}.ds-card div>span{font-size:11px;color:var(--action,#2354d8)}.ds-card:hover{background:#e6eff9}.ds-card:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:-4px}@media(prefers-reduced-motion:reduce){.ds-card{transition:none}}"
+      "description": "Stable content below an independent photo gallery. Each photo opens the native viewer; photo arrows/count/fullscreen are separate controls. This preview shows the metadata link only.",
+      "html": "<a class=\"ds-card\" href=\"arenda/alysia/\"><span>Парусная яхта</span><h3>АлисиА</h3><p>До 10 гостей + 2 экипаж</p><div><strong>16 000 ₽<small>/ час · весь борт</small></strong><span>О яхте</span></div></a>",
+      "css": ".ds-card{display:flex;flex-direction:column;padding:26px 28px 28px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;transition:background 180ms ease-out}.ds-card>span{font-size:12px;color:var(--muted,#405e7d)}.ds-card h3{margin:8px 0 0;font-size:29px;line-height:1.15;font-weight:500}.ds-card p{margin:14px 0 26px;color:var(--muted,#405e7d);font-size:14px;line-height:1.5}.ds-card>div{display:flex;justify-content:space-between;align-items:flex-end;gap:14px}.ds-card strong{font-size:23px;line-height:1.3;font-weight:500}.ds-card small{display:block;margin-top:6px;font-size:13px;line-height:1.5;font-weight:400}.ds-card div>span{font-size:14px;color:var(--action,#2354d8)}.ds-card:hover{background:#e7eff8}.ds-card:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:-4px}@media(prefers-reduced-motion:reduce){.ds-card{transition:none}}"
     },
     {
       "name": "Programme entrance content",
       "kind": "card",
-      "description": "Content portion beside the real intrinsic-ratio thumbnail. The entire native card opens the programme section; no nested choose action. Source photographs are not duplicated in this preview.",
-      "html": "<a class=\"ds-service\" href=\"rybalka/\"><h2>Рыбалка</h2><p>Выход в группе. Снасти на борту.</p><small>3 часа</small><strong>2 500 ₽ / чел.</strong></a>",
-      "css": ".ds-service{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid var(--line,#9db6d1);border-radius:16px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;transition:border-color 180ms ease-out,transform 100ms cubic-bezier(.23,1,.32,1)}.ds-service h2{margin:0;font:550 20px/1.25 Onest,Arial,sans-serif;letter-spacing:-.025em}.ds-service p{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted,#405e7d)}.ds-service small{margin-top:14px;font-size:12px;color:var(--muted,#405e7d)}.ds-service strong{margin-top:3px;font-size:14px;line-height:1.5;font-weight:550}.ds-service:hover{border-color:var(--action,#2354d8)}.ds-service:active{transform:scale(.985)}.ds-service:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-service{transition:none}.ds-service:active{transform:none}}"
+      "description": "Navy content body within a photo-led whole-card link. Desktop has three cards; mobile has a full-width lead card and two lower cards. The direct programme URL has no nested choose action. Source photographs are not duplicated in this preview.",
+      "html": "<a class=\"ds-service\" href=\"rybalka/\"><h2>Рыбалка</h2><p>Снасти на борту · 3 часа</p><strong>2 500 ₽ / чел.</strong></a>",
+      "css": ".ds-service{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:24px 26px 26px;background:var(--ink,#12304c);color:var(--action-on,#f3f7ff);font-family:Onest,Arial,sans-serif;text-decoration:none}.ds-service h2{margin:0;font:500 29px/1.16 Onest,Arial,sans-serif;letter-spacing:-.025em}.ds-service p{margin:0;font-size:14px;line-height:1.5;color:#c5d9ec}.ds-service strong{margin:0;font-size:16px;line-height:1.4;font-weight:450}.ds-service:hover{background:#153b5b;color:#f3f7ff}.ds-service:active{transform:scale(.99)}.ds-service:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-service{transition:none}.ds-service:active{transform:none}}",
+      "refersTo": "programme-card"
     }
   ],
   "narrative": {
     "northStar": "Clear sky, real sailing",
-    "overview": "Clear sky blue, marine ink and cobalt controls support genuine owned Sochi/Sirius photographs. The shared palette and Onest apply across routes. The homepage opens on a full-screen sea photograph with a brief heading and geography, then offers three programme entrances, a media gallery, a compact fleet and one contextual enquiry. This is an interface revision, not a logo redesign or invented brand promise.",
+    "overview": "Clear sky blue, marine ink and cobalt support genuine owned Sochi/Sirius photographs. The homepage has a full-viewport sea photograph, three photo-led direct programme links, a mixed media wall, a native vessel gallery and verified short reviews. Contextual enquiries remain on programme and vessel pages; there is no generic homepage form.",
     "keyCharacteristics": [
-      "Full-screen owned sea photography with concise type over free water.",
-      "16px cards and 12px controls on blue tonal surfaces.",
-      "Three whole-card programme links, a free media mosaic and native fleet disclosure.",
-      "Once-only marketing entrances, short control feedback and instant keyboard/reduced-motion behavior."
+      "Full-viewport owned sea photography in native orientation, with concise type over water.",
+      "Three photo-led programme links with navy content bodies; mobile bento composition.",
+      "15-item wall: nine square photos and six native-aspect videos, five desktop CSS columns and three phone columns; no visible text overlays.",
+      "Eight source vessel cards in one native horizontal rail, two desktop slots and 86%-width phone cards plus a peek; independent photo arrays and controls.",
+      "Three Yandex excerpts total17words, attributed individually;5.0/307 ratings is a2026-12-06 snapshot.",
+      "Once-only first-paint CSS and progressive WAAPI feedback; instant keyboard/reduced-motion interactions."
     ],
     "rules": [
       {

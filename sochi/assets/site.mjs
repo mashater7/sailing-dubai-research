@@ -1,6 +1,7 @@
-import {initProgrammePicker} from './programme-picker.mjs?v=20261206-first-paint';
-import {initMotion} from './interface-motion.mjs?v=20261206-first-paint';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261206-first-paint';
+import {initFleetGalleries} from './fleet-gallery.mjs?v=20261206-collections';
+import {initProgrammePicker} from './programme-picker.mjs?v=20261206-collections';
+import {initMotion} from './interface-motion.mjs?v=20261206-collections';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261206-collections';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
@@ -25,4 +26,5 @@ document.querySelectorAll('.enquiry-form').forEach(form=>{
 });
 const filters=document.querySelectorAll('[data-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('[data-boat-type]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.boatType!==button.dataset.filter;if(!card.hidden)count++;});document.querySelector('[data-filter-status]').textContent=`Показано карточек: ${count}.`;}));
 initMotion();
+initFleetGalleries();
 initMediaGalleries();
