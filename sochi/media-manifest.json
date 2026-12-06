@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-06T15:55:00.236Z",
+  "compiledAt": "2026-12-06T16:36:54.679Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -364,10 +364,10 @@
     },
     {
       "file": "assets/82b1e03599bf3a63.jpg",
-      "sourceFile": "recovery/taplink/site/assets/82b1e03599bf3a63.jpg",
+      "sourceFile": "recovery\\taplink\\site\\assets\\82b1e03599bf3a63.jpg",
       "sourceUrl": "https://taplink.st/p/8/2/5/0/66308641.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "",
+      "note": "Семья на рыбалке: взрослый слева, улыбающаяся женщина с удочкой и маленький ребёнок справа; море и горы. Поднятого паруса в кадре нет.",
       "sha256": "6bb8b0e1af61818355120eed2bd797a98f4f0f03354a6b2d14ecb8eb69dced81",
       "bytes": 150687
     },
@@ -433,6 +433,24 @@
       "note": "SIL Open Font License.",
       "sha256": "ff532f9e8789f09a9fdffc3c0954eedfb0a48be77b2e2eb90f5f82e4f347f50c",
       "bytes": 4394
+    },
+    {
+      "file": "assets/28da7d7e643eb505.jpg",
+      "sourceFile": "recovery\\taplink\\site\\assets\\28da7d7e643eb505.jpg",
+      "sourceUrl": "https://taplink.st/p/0/a/c/6/64964454.jpg?0",
+      "sourcePage": "https://vlasovsail.com/",
+      "note": "Яхта с раскрытым передним парусом; видны люди в кокпите, море и берег Сириуса. На корпусе читается надпись ALYSYA/АЛИСИЯ. Верх мачты уже за верхней границей исходника.",
+      "sha256": "197642f18f28f9ff2a7e2e984470f4975ae3e0f9f33ba284d210dcadd328d30b",
+      "bytes": 126556
+    },
+    {
+      "file": "assets/4d6972d9e2940964.jpg",
+      "sourceFile": "recovery\\taplink\\site\\assets\\4d6972d9e2940964.jpg",
+      "sourceUrl": "https://taplink.st/p/a/6/2/c/64971932.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/f2432d/",
+      "note": "Девушка в шляпе сидит на палубе с фотоаппаратом; за ней раскрытый парус, море и берег. Голова целиком в исходнике.",
+      "sha256": "925d9f8383553cea75bc721ba393997345f34396f82a2df48d92b04f7f74a0c8",
+      "bytes": 92955
     },
     {
       "file": "assets/sea-150.mp4",

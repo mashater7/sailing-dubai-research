@@ -10,7 +10,7 @@
 
 [Barnhouse Zavidovo, house gallery](https://zavidovobarn.ru/#houses) was inspected read-only through the connected Tilda Barn project and a separate headless browser: project 6201152, page 96715126, house block 4902780601. It informed large photo-led vessel cards, independent photo arrows/count/fullscreen, two desktop slots and an 86%-width mobile rail with a next-card peek. The Sochi implementation is native HTML/CSS/JS using each vessel's own photos. Barnhouse photographs, house claims, branding and fonts were not imported; no Barnhouse content was changed or published. The two reference captures remain in the workspace evidence directory.
 
-Current buttons are native single-label controls, without duplicated labels or expanding-circle effects. The hero has no CTA; the three programme entrances are whole-card links without internal choose controls.
+Current buttons are native single-label controls, without duplicated labels or expanding-circle effects. The hero has no CTA; the three complete programme choices are whole-card links without internal choose controls, arranged in one column on phones. The new three-step homepage booking guide uses native HTML/CSS, a direct manager link and telephone. A 21st booking-form search reached its quota; no newly searched component code was used.
 
 ## Reviews
 
@@ -18,7 +18,13 @@ Three short quotations from [the own Yandex organisation reviews](https://yandex
 
 ## Media
 
-Desktop hero: own group-programme photograph `20fb8857bc564bfb.jpg` (959×959), recovered from the [Taplink image](https://taplink.st/p/2/4/2/1/64971911.jpg?0) and the [own programme page](https://vlasovsail.com/p/f2432d/). The exact yacht identity is unproven; the sails in this frame are not raised. Mobile: own group-programme photograph `d8ce2ef145868bca.jpg` (640×640), recovered from the [Taplink image](https://taplink.st/p/3/7/c/e/64971907.jpg?0), with the right-hand sailboat and raised sails as the principal mobile subject. Both preserve native orientation and fill the viewport with cover; CSS enlargement may exceed native size. They are not 4K or high-resolution originals. Source URLs and hashes remain in `media-manifest.json`; further limits are recorded in `research_notes/Сайт Сочи 2026-12-06 полноэкранный/media-audit.json` at workspace root. No AI expansion or Dubai substitution.
+Desktop hero is unchanged: own group-programme photograph `20fb8857bc564bfb.jpg` (959×959), recovered from the [Taplink image](https://taplink.st/p/2/4/2/1/64971911.jpg?0) and the [own programme page](https://vlasovsail.com/p/f2432d/). The exact yacht identity is unproven; the sails in this frame are not raised.
+
+Mobile hero now uses `28da7d7e643eb505.jpg` (960×1280), the native portrait background recorded on the [own homepage](https://vlasovsail.com/) at `data.fields.0.section.bg.picture`, from the [original Taplink image](https://taplink.st/p/0/a/c/6/64964454.jpg?0). It shows a raised sail, cockpit guests and the Sirius shoreline. The 60%-center cover crop retains the visible heads, while portions of the hull remain outside the phone frame; the mast top was already cut in the source. No complete-vessel claim is made.
+
+The «Наши впечатления» wall starts with `4d6972d9e2940964.jpg`, the guest with a camera under sail ([original image](https://taplink.st/p/a/6/2/c/64971932.jpg?0), [own group-programme page](https://vlasovsail.com/p/f2432d/), `data.fields.0.items.4.options.list.9.p`). `82b1e03599bf3a63.jpg`, a family on a fishing trip, replaces the former d8ce wall photograph ([original image](https://taplink.st/p/8/2/5/0/66308641.jpg?0), [own fishing page](https://vlasovsail.com/p/f243aa/), `data.fields.0.items.2.options.list.3.p`). Both are genuine 960×960 originals, kept square. The existing sunset guests frame `3ecdbe6621a38a05.jpg` is tied to the [group-programme page](https://vlasovsail.com/p/f2432d/) and its [original image](https://taplink.st/p/7/c/2/a/64971919.jpg?0).
+
+Exact source pointers, live-byte matches, SHA256 values and crop limits are recorded in `research_notes/Сайт Сочи 2026-12-06 программы и запись/asset-selection.json` at workspace root. The portrait and wall sources were already saved locally; no duplicate media were downloaded. Sources preserve native orientation; CSS enlargement may exceed native size. They are not 4K or newly supplied high-resolution originals. Source URLs and hashes also remain in `media-manifest.json`; the earlier desktop limits remain in `research_notes/Сайт Сочи 2026-12-06 полноэкранный/media-audit.json`. No AI expansion or Dubai substitution.
 
 ## Fonts and guidance
 
