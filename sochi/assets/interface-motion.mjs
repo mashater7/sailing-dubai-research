@@ -53,7 +53,7 @@ export function initMotion(){
     document.querySelectorAll('.hero-copy > .eyebrow,.hero-copy > h1,.hero-copy > .hero-intro,.hero-copy > .hero-actions')
       .forEach((element,i)=>enter(element,{duration:550,delay:i*70,distance:16}));
   }
-  const choices=[...document.querySelectorAll('.programme-choice')];
+  const choices=[...document.querySelectorAll('.programme-choice,.programme-option-link')];
   const observer=new IntersectionObserver(entries=>{
     for(const {target,isIntersecting} of entries){
       if(!isIntersecting)continue;observer.unobserve(target);

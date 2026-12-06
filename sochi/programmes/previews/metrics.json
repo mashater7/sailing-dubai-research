@@ -22,11 +22,11 @@
   "impeccable": {
     "desktop": {
       "width": 1200,
-      "height": 1027
+      "height": 1075
     },
     "mobile": {
       "width": 390,
-      "height": 1578
+      "height": 1459
     }
   },
   "apple": {

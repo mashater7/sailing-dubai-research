@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T20:25:09.858Z",
+  "generatedAt": "2026-12-06T21:06:39.579Z",
   "title": "Design System: VLASOVSAIL — Sochi / Sirius",
   "extensions": {
     "colorMeta": {
@@ -140,11 +140,6 @@
         "name": "mobile-menu",
         "value": "0 16px 40px #12304c29",
         "purpose": "Expanded navigation only."
-      },
-      {
-        "name": "charter-programme-title",
-        "value": "0 2px 8px #06263380",
-        "purpose": "Programme title over the charter photo only; hero copy and resting cards remain without a shadow."
       }
     ],
     "motion": [
@@ -166,7 +161,7 @@
       {
         "name": "service-entry",
         "value": "400ms cubic-bezier(.23,1,.32,1); stagger55ms",
-        "purpose": "Progressive WAAPI after initialization. Once-per-intersection whole-card programme entrances."
+        "purpose": "Once-per-intersection progressive WAAPI for .programme-choice and .programme-option-link; instant keyboard/reduced motion."
       },
       {
         "name": "press",
@@ -192,6 +187,11 @@
         "name": "vessel-rail",
         "value": "native scrollBy smooth for pointer; instant for keyboard/reduced motion",
         "purpose": "All eight cards in one horizontal rail, two desktop slots and 86%-width phone cards with a next-card peek. Outer swiping belongs to vessel navigation."
+      },
+      {
+        "name": "bento-action",
+        "value": "180ms ease-out",
+        "purpose": "Colour/border feedback only, no photo zoom; disabled under reduced motion."
       }
     ],
     "breakpoints": [
@@ -230,7 +230,10 @@
         "build-air-hero.mjs",
         "build-home-experience.mjs",
         "build-mixed-gallery.mjs",
-        "build-reviews.mjs"
+        "build-reviews.mjs",
+        "build-programme-bento.mjs",
+        "programme-options/impeccable/markup.html",
+        "programme-options/impeccable/style.css"
       ],
       "fleetReference": "https://zavidovobarn.ru/#houses",
       "fleetReferenceMode": "read-only; native adaptation using own Sochi media",
@@ -253,7 +256,7 @@
         "limits": "Visible cockpit heads retained; complete hull does not fit, mast top already cut in source."
       },
       "desktopHero": "assets/20fb8857bc564bfb.jpg; unchanged",
-      "programmePhoneLayout": "Sequential at 760px and below: group photo above open text; fishing square-photo/title row in navy panel; charter title on photo and open body below",
+      "programmePhoneLayout": "Three sequential large photo stages: sailing 430–520px, charter 1.12, fishing square; descriptions below on sky.",
       "programmeIntro": "Мы организуем прогулки в группе, морскую рыбалку и выходы на яхте только для вашей компании.",
       "mediaHeading": "Наши впечатления",
       "firstWallPhoto": "assets/4d6972d9e2940964.jpg",
@@ -278,43 +281,53 @@
       },
       "assetSelectionAudit": "research_notes/Сайт Сочи 2026-12-06 программы и запись/asset-selection.json",
       "new21stBookingCodeUsed": false,
-      "programmeStyleScope": "#choose only; programmes.css loaded after incumbent styles on main and direction pages",
-      "programmeDesktopLayout": "Group full-width text-left/photo-right row, then independent-height fishing and charter columns",
+      "programmeStyleScope": "Shared Impeccable markup/CSS via build-programme-bento.mjs, body.air-page on main and body.variant--impeccable in preview, im-* internals.",
+      "programmeDesktopLayout": "Large-photo bento: sailing spans two left rows; full-photo charter top right, fishing bottom right; descriptions below, no inset or opaque footer.",
       "programmeCompositions": [
         {
-          "id": "group",
+          "id": "sailing",
           "image": "assets/3ecdbe6621a38a05.jpg",
           "nativeSize": [
             960,
             960
           ],
-          "desktop": "Open text left, photograph right at 1.7:1, center 70%",
-          "phone": "Photo above open text at 1.55:1",
+          "desktop": "Full-photo stage spans two rows, minimum 720px, source 90%70%; top-left title and lower-left facts/action",
+          "phone": "Large 430–520px stage; description below",
           "action": "О прогулке",
           "url": "progulki/"
         },
         {
-          "id": "fishing",
-          "image": "assets/19fda0a17f402092.jpg",
-          "layout": "Uncropped square photo and title side by side in navy panel; full-width description, facts and rate/action below",
-          "action": "О рыбалке",
-          "url": "rybalka/"
-        },
-        {
           "id": "charter",
           "image": "assets/22a2140eeff331dc.jpg",
-          "layout": "1.3:1 photo with title in free water at upper right; open body below",
-          "action": "Смотреть яхты",
+          "nativeSize": [
+            1024,
+            1024
+          ],
+          "desktop": "Full-photo 1.22 stage, center 40%; upper-right clear-water overlay",
+          "phone": "1.12 stage",
+          "action": "О яхтах",
           "url": "arenda/"
+        },
+        {
+          "id": "fishing",
+          "image": "assets/19fda0a17f402092.jpg",
+          "nativeSize": [
+            960,
+            960
+          ],
+          "desktop": "Full-photo 1.35, square at 761–1100px; top aligned, lower-left overlay",
+          "phone": "Square stage; description below",
+          "action": "О рыбалке",
+          "url": "rybalka/"
         }
       ],
-      "programmeAction": "44px-minimum visual spans within each whole native anchor; no nested interactive control",
-      "programmeCopyFactsPricesUrls": "Current homepage copy/facts/URLs unchanged; walk/fishing prices removed only from #choose; product/rental/detail tariffs remain.",
-      "programmeRevisionEvidence": "research_notes/Сайт Сочи 2026-12-06 варианты программ/",
+      "programmeAction": "44px-minimum spans inside whole native links; original descriptions below photographs",
+      "programmeCopyFactsPricesUrls": "Six fixed facts and factual descriptions; sailing→charter→fishing native URLs; no promo prices, product/rental/detail tariffs unchanged.",
+      "programmeRevisionEvidence": "research_notes/Сайт Сочи 2026-12-06 бенто Impeccable/",
       "new21stTemplateCodeUsed": false,
       "programmeComparison": {
         "route": "programmes/",
-        "status": "Six independent proposals; no winner selected or approved for the main #choose",
+        "status": "Owner-selected Impeccable basis active on main; six proposals retained; final visual approval not asserted",
         "variants": [
           {
             "id": "ux",
@@ -368,15 +381,15 @@
         "noJavaScript": "Six mobile JPEG previews and full-context links",
         "sourceDirectory": "github-publication/programme-options/{id}/",
         "readGuidance": "Actual skill sources and decisions recorded in each NOTES.md",
-        "integration": "programme-picker.mjs queries select[data-programme]; site.mjs imports with v=20261206-options",
+        "integration": "Shared Impeccable source via build-programme-bento.mjs; select[data-programme] picker with options cache; fleet/media/motion use 20261206-bento, one module instance.",
         "new21stCodeUsed": false,
         "title": "Варианты блока программ",
         "displayOrder": [
+          "impeccable",
           "hallmark",
           "astryx",
           "ux",
           "taste",
-          "impeccable",
           "apple"
         ],
         "numbering": {
@@ -426,8 +439,11 @@
           "topology": "Joined marine Card surface with three official Grid choices; consecutive full-width sections on phones",
           "provenanceFile": "github-publication/programme-options/astryx/provenance.json",
           "notesVerified": true
-        }
-      }
+        },
+        "activeMain": "impeccable"
+      },
+      "motionProgrammeSelector": ".programme-choice,.programme-option-link",
+      "motionModuleCache": "20261206-bento"
     }
   },
   "components": [
@@ -466,11 +482,11 @@
       "css": ".ds-card{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px;padding:20px 26px;background:var(--surface,#e0ebf6);color:var(--ink,#12304c);font-family:Onest,Arial,sans-serif;text-decoration:none;transition:background 180ms ease-out}.ds-card p{margin:0;font-size:14px;line-height:1.5;color:var(--muted,#405e7d)}.ds-card>span{font-size:14px;color:var(--action,#2354d8);white-space:nowrap}.ds-card:hover{background:#e7eff8}.ds-card:focus-visible{outline:3px solid var(--action,#2354d8);outline-offset:-4px}@media(max-width:760px){.ds-card{padding:18px 20px;min-height:100px;align-items:flex-start;flex-direction:column;gap:12px}.ds-card p,.ds-card>span{font-size:13px}.ds-card>span{align-self:flex-end}}@media(prefers-reduced-motion:reduce){.ds-card{transition:none}}"
     },
     {
-      "name": "Three programme compositions",
-      "kind": "card",
-      "description": "Actual current homepage #choose markup and scoped programmes.css overrides, not one of the six comparison proposals. Group uses an open text/photo row, fishing an uncropped square-photo/title navy panel, charter an image-overlay title and open text. Existing facts/URLs preserved; walk/fishing prices absent only in this promotion.",
-      "html": "<section class=\"programme-picker experience-entries programme-stories\" id=\"choose\" aria-label=\"Прогулки, рыбалка и аренда яхт\"><p class=\"programme-intro\">Мы организуем прогулки в группе, морскую рыбалку и выходы на яхте только для вашей компании.</p><div class=\"programme-stories-grid\"><a class=\"programme-choice\" href=\"progulki/\" aria-label=\"Прогулка в группе: программа и условия\" data-experience=\"0\"><div class=\"programme-image\"><img src=\"assets/3ecdbe6621a38a05.jpg\" alt=\"Гости на парусной яхте на закате\" width=\"960\" height=\"960\" loading=\"lazy\"></div><div class=\"programme-info\"><h2>Прогулка в группе</h2><p class=\"programme-description\">Место на парусной яхте с капитаном. Приходите одни, вдвоём или с семьёй.</p><ul class=\"programme-facts\"><li>90 минут</li><li>До 10 гостей</li></ul><div class=\"programme-entry\"><span class=\"programme-action\">О прогулке</span></div></div></a><a class=\"programme-choice\" href=\"rybalka/\" aria-label=\"Морская рыбалка: программа и условия\" data-experience=\"1\"><div class=\"programme-image\"><img src=\"assets/19fda0a17f402092.jpg\" alt=\"Гость с уловом на морской рыбалке\" width=\"960\" height=\"960\" loading=\"lazy\"></div><div class=\"programme-info\"><h2>Морская рыбалка</h2><p class=\"programme-description\">Попробуйте морскую рыбалку с капитаном. Снасти уже на борту — покажем, как с ними обращаться.</p><ul class=\"programme-facts\"><li>3 часа</li><li>Место в группе</li></ul><div class=\"programme-entry\"><span class=\"programme-action\">О рыбалке</span></div></div></a><a class=\"programme-choice\" href=\"arenda/\" aria-label=\"Аренда яхты: программа и условия\" data-experience=\"2\"><div class=\"programme-image\"><img src=\"assets/22a2140eeff331dc.jpg\" alt=\"Яхта с гостями под поднятыми парусами\" width=\"960\" height=\"960\" loading=\"lazy\"></div><div class=\"programme-info\"><h2>Аренда яхты</h2><p class=\"programme-description\">Весь борт только для вас и ваших близких. Выбирайте яхту и планируйте свой выход с капитаном.</p><ul class=\"programme-facts\"><li>Своя компания</li><li>Почасовая аренда</li></ul><div class=\"programme-entry\"><strong>Яхты и катера</strong><span class=\"programme-action\">Смотреть яхты</span></div></div></a></div></section>",
-      "css": "#choose{--ink:#12304c;--muted:#405e7d;--action:#2354d8;font-family:Onest,Arial,sans-serif}#choose .programme-info{display:flex;flex-direction:column}#choose .programme-facts{list-style:none;display:flex;flex-wrap:wrap}#choose .programme-intro{max-width:38ch;margin:0 0 36px;font-size:clamp(24px,2.6vw,36px);line-height:1.35;font-weight:450;letter-spacing:-.025em}@media(max-width:760px){#choose .programme-intro{font-size:23px;line-height:1.45;max-width:none;margin-bottom:26px}}\n/* Three programmes, three compositions. All overrides stay inside the programme section. */\n#choose .programme-stories-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:40px 36px}\n#choose .programme-choice{position:relative;display:grid;min-width:0;height:auto;padding:0;border:0;border-radius:0;overflow:visible;background:transparent;color:var(--ink);box-shadow:none;text-decoration:none;gap:0;transform:none;align-self:start}\n#choose .programme-choice:hover{background:transparent;color:var(--ink)}\n#choose .programme-choice:focus-visible{outline:3px solid var(--action);outline-offset:7px;border-radius:16px}\n#choose .programme-image{width:100%;min-width:0;min-height:0;overflow:hidden;border-radius:16px;background:#12304c}\n#choose .programme-image img{display:block;width:100%;height:100%;object-fit:cover;transform:none;border-radius:0}\n#choose .programme-info{min-width:0;height:auto;align-items:flex-start;justify-content:flex-start;padding:0;gap:18px}\n#choose .programme-choice h2{color:var(--ink);font-weight:450;line-height:1.13;letter-spacing:-.025em;min-height:0;margin:0;max-width:none}\n#choose .programme-description{font-size:16px;line-height:1.6;color:var(--ink);max-width:none;margin:0}\n#choose .programme-facts{color:var(--muted);font-size:14px;line-height:1.5;gap:6px 18px;margin:0;padding:0}\n#choose .programme-entry{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;width:100%;margin-top:8px;padding:0}\n#choose .programme-entry strong{font-size:16px;line-height:1.5;font-weight:450;color:var(--ink);margin:0}\n#choose .programme-entry>.programme-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--action);border-radius:12px;background:var(--action);color:#f3f7ff;font-size:14px;line-height:1.4;font-weight:500;text-decoration:none;white-space:nowrap;transition:background 160ms ease-out,border-color 160ms ease-out}\n#choose .programme-choice:hover .programme-action{background:#173fae;border-color:#173fae}\n/* Shared trip: the text opens directly onto the page, beside the group photograph. */\n#choose [data-experience=\"0\"]{grid-column:1/-1;grid-template-columns:.86fr 1.14fr;align-items:center;gap:44px;padding-bottom:12px}\n#choose [data-experience=\"0\"] .programme-image{grid-column:2;grid-row:1;aspect-ratio:1.7}\n#choose [data-experience=\"0\"] .programme-image img{object-position:center 70%}\n#choose [data-experience=\"0\"] .programme-info{grid-column:1;grid-row:1;display:flex;flex-direction:column}\n#choose [data-experience=\"0\"] h2{font-size:clamp(32px,3.2vw,44px);max-width:12ch}\n#choose [data-experience=\"0\"] .programme-description{max-width:30ch}\n/* Fishing: an uncropped square portrait and a title share the first row. Copy gets full width. */\n#choose [data-experience=\"1\"]{grid-template-columns:minmax(128px,180px) minmax(0,1fr);gap:22px;padding:28px;border-radius:16px;background:var(--ink);color:#f3f7ff}\n#choose [data-experience=\"1\"] .programme-info{display:contents}\n#choose [data-experience=\"1\"] .programme-image{grid-column:1;grid-row:1;aspect-ratio:1;border-radius:12px}\n#choose [data-experience=\"1\"] .programme-image img{object-fit:contain;object-position:center;transform:none}\n#choose [data-experience=\"1\"] h2{grid-column:2;grid-row:1;align-self:center;font-size:32px;color:#f3f7ff}\n#choose [data-experience=\"1\"] .programme-description{grid-column:1/-1;grid-row:2;color:#d3e3f1;font-size:16px}\n#choose [data-experience=\"1\"] .programme-facts{grid-column:1/-1;grid-row:3;color:#d3e3f1}\n#choose [data-experience=\"1\"] .programme-entry{grid-column:1/-1;grid-row:4;margin:0}\n#choose [data-experience=\"1\"] .programme-entry strong{color:#f3f7ff}\n#choose [data-experience=\"1\"] .programme-action{background:#edf4fb;border-color:#edf4fb;color:#12304c}\n#choose [data-experience=\"1\"]:hover{background:var(--ink)}\n#choose [data-experience=\"1\"]:hover .programme-action{background:#fff;border-color:#fff}\n/* Private charter: the name sits in clear water; conditions stay outside the photograph. */\n#choose [data-experience=\"2\"]{grid-template-columns:minmax(0,1fr);gap:18px}\n#choose [data-experience=\"2\"] .programme-info{display:contents}\n#choose [data-experience=\"2\"] .programme-image{grid-column:1;grid-row:1;aspect-ratio:1.3}\n#choose [data-experience=\"2\"] .programme-image img{object-position:center 40%}\n#choose [data-experience=\"2\"] h2{position:absolute;top:26px;right:26px;max-width:40%;font-size:clamp(28px,3vw,40px);color:#f3f7ff;text-align:right;text-shadow:0 2px 8px #06263380;z-index:1;pointer-events:none}\n#choose [data-experience=\"2\"] .programme-description{grid-column:1;grid-row:2;max-width:48ch}\n#choose [data-experience=\"2\"] .programme-facts{grid-column:1;grid-row:3}\n#choose [data-experience=\"2\"] .programme-entry{grid-column:1;grid-row:4;margin:0}\n@media(max-width:1100px) and (min-width:761px){#choose .programme-stories-grid{gap:32px 24px}#choose [data-experience=\"0\"]{gap:28px;grid-template-columns:1fr 1fr}#choose [data-experience=\"0\"] h2{font-size:34px}#choose [data-experience=\"0\"] .programme-description{font-size:15px}#choose [data-experience=\"1\"]{grid-template-columns:112px minmax(0,1fr);padding:22px;gap:20px}#choose [data-experience=\"1\"] h2{font-size:26px}#choose .programme-description,#choose [data-experience=\"1\"] .programme-description{font-size:15px}#choose .programme-facts{font-size:13px}#choose .programme-entry strong{font-size:14px}#choose .programme-action{padding-inline:14px}#choose [data-experience=\"2\"] h2{font-size:29px;right:20px;top:20px}}\n@media(max-width:760px){#choose .programme-stories-grid{grid-template-columns:1fr;gap:32px}#choose [data-experience=\"0\"]{grid-template-columns:minmax(0,1fr);gap:22px;padding-bottom:0}#choose [data-experience=\"0\"] .programme-image{grid-column:1;grid-row:1;aspect-ratio:1.55;min-height:0}#choose [data-experience=\"0\"] .programme-info{grid-column:1;grid-row:2;padding:0;gap:16px}#choose [data-experience=\"0\"] h2{font-size:30px;max-width:none}#choose [data-experience=\"0\"] .programme-description{max-width:none}#choose .programme-description,#choose [data-experience=\"1\"] .programme-description{font-size:15px;line-height:1.6}#choose .programme-facts{font-size:13px;gap:6px 18px}#choose .programme-entry{margin-top:4px}#choose .programme-entry strong{font-size:15px}#choose .programme-entry>.programme-action{font-size:14px;padding:10px 14px}#choose [data-experience=\"1\"]{grid-template-columns:128px minmax(0,1fr);padding:24px;gap:20px}#choose [data-experience=\"1\"] h2{font-size:28px}#choose [data-experience=\"1\"] .programme-image{aspect-ratio:1;min-height:0}#choose [data-experience=\"2\"]{gap:16px}#choose [data-experience=\"2\"] h2{font-size:32px;top:22px;right:22px;max-width:42%}#choose [data-experience=\"2\"] .programme-entry strong{font-size:14px}}\n@media(max-width:360px){#choose [data-experience=\"0\"] h2{font-size:28px}#choose [data-experience=\"1\"]{grid-template-columns:104px minmax(0,1fr);padding:20px;gap:18px}#choose [data-experience=\"1\"] h2{font-size:25px}#choose [data-experience=\"2\"] h2{font-size:29px;right:18px;top:18px}#choose .programme-entry>.programme-action{padding-inline:12px;font-size:13px}#choose [data-experience=\"1\"] .programme-entry strong{font-size:14px}}\n@media(prefers-reduced-motion:reduce){#choose .programme-entry>.programme-action{transition:none}}\r\n",
+      "name": "Programme photo bento",
+      "kind": "custom",
+      "description": "Owner-selected Impeccable basis: full photographic cells, safe overlays and original descriptions below; final approval not asserted.",
+      "html": "<!-- THESIS: The real photographs are the bento, with no thumbnail insets or opaque copy footers. OWN-WORLD: Onest, sky #d2e3f3, marine #12304c, cobalt #2354d8; 16px photographic cells and 12px actions. STORY: Shared sailing leads; charter and fishing remain independently readable entrances. FIRST VIEWPORT: A tall sunset fills the left across two rows; full-photo charter and fishing stack at right. Descriptions sit below the images. Phones stack all three large photographs in order. FORM: The explicit owner-selected Impeccable bento; local composition change, no concept roll. -->\n<section class=\"ds-im-programmes\" aria-label=\"Прогулка, аренда яхты и морская рыбалка\">\n  <div class=\"ds-im-composition\">\n    <a class=\"ds-programme-option-link ds-im-sailing\" data-programme=\"sailing\" href=\"progulki/\">\n      <div class=\"ds-im-stage\">\n        <img src=\"assets/3ecdbe6621a38a05.jpg\" alt=\"Гости на парусной яхте в закатном море\" width=\"960\" height=\"960\" fetchpriority=\"high\">\n        <h2>Прогулка<br>в группе</h2>\n        <div class=\"ds-im-stage-details\">\n          <ul class=\"ds-im-facts\"><li>90 минут</li><li>До 10 гостей</li></ul>\n          <span class=\"ds-im-action\">О прогулке <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></span>\n        </div>\n      </div>\n      <p class=\"ds-im-description\">Место на парусной яхте с капитаном. Можно прийти одному, вдвоём или с близкими.</p>\n    </a>\n    <a class=\"ds-programme-option-link ds-im-charter\" data-programme=\"charter\" href=\"arenda/\">\n      <div class=\"ds-im-stage\">\n        <img src=\"assets/22a2140eeff331dc.jpg\" alt=\"Яхта с гостями и поднятыми парусами, вид сверху\" width=\"1024\" height=\"1024\">\n        <div class=\"ds-im-charter-overlay\">\n          <h2>Аренда<br>яхты</h2>\n          <ul class=\"ds-im-facts\"><li>Своя компания</li><li>С капитаном</li></ul>\n          <span class=\"ds-im-action\">О яхтах</span>\n        </div>\n      </div>\n      <p class=\"ds-im-description\">Весь борт для вашей компании. Выход с капитаном — для семьи, друзей или личного события.</p>\n    </a>\n    <a class=\"ds-programme-option-link ds-im-fishing\" data-programme=\"fishing\" href=\"rybalka/\">\n      <div class=\"ds-im-stage\">\n        <img src=\"assets/19fda0a17f402092.jpg\" alt=\"Гость с удочкой и уловом на морской рыбалке\" width=\"960\" height=\"960\">\n        <div class=\"ds-im-fishing-overlay\">\n          <h2>Морская рыбалка</h2>\n          <ul class=\"ds-im-facts\"><li>3 часа</li><li>Снасти на борту</li></ul>\n          <span class=\"ds-im-action\">О рыбалке <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></span>\n        </div>\n      </div>\n      <p class=\"ds-im-description\">Выход в море с капитаном. Снасти на борту; покажем, как с ними обращаться.</p>\n    </a>\n  </div>\n</section>\r\n",
+      "css": "/* Selected photo bento: all imagery fills its cell; short descriptions stay on the page. */\n.ds-im-programmes,.ds-im-programmes *{box-sizing:border-box}\n.ds-im-programmes{width:min(1180px,calc(100% - 64px));margin:0 auto;padding:12px 0 56px;color:#12304c;font-family:Onest,Arial,sans-serif}\n.ds-im-composition{display:grid;grid-template-columns:1.08fr 1fr;grid-template-rows:auto auto;align-items:stretch;gap:24px}\n.ds-im-programmes .ds-programme-option-link{position:relative;display:flex;flex-direction:column;min-width:0;color:#12304c;text-decoration:none;border:0;border-radius:0;background:transparent;box-shadow:none;-webkit-tap-highlight-color:#2354d833}\n.ds-im-programmes .ds-programme-option-link:focus-visible{outline:3px solid #2354d8;outline-offset:6px;border-radius:16px}\n.ds-im-stage{position:relative;min-width:0;overflow:hidden;border-radius:16px;background:#12304c;color:#f3f7ff;isolation:isolate}\n.ds-im-stage>img{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;max-width:none;object-fit:cover;border:0;transform:none}\n.ds-im-stage::before{content:\"\";position:absolute;inset:0;z-index:-1;pointer-events:none}\n.ds-im-stage h2{font-family:inherit;font-size:clamp(30px,3.1vw,44px);font-weight:450;line-height:1.06;letter-spacing:-.035em;color:#f3f7ff;margin:0}\n.ds-im-description{font-family:inherit;font-size:15px;line-height:1.6;font-weight:400;color:#12304c;margin:14px 0 0;max-width:65ch}\n.ds-im-facts{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:0;color:#f3f7ff;font-size:13px;font-weight:450;line-height:1.5}\n.ds-im-facts li{padding:0;margin:0}\n.ds-im-action{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;width:max-content;max-width:100%;min-height:44px;padding:10px 16px;border:1px solid #2354d8;border-radius:12px;background:#2354d8;color:#f3f7ff;font-size:14px;font-weight:500;line-height:1.4;white-space:nowrap;transition:background 180ms ease-out,border-color 180ms ease-out}\n.ds-im-action svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}\n.ds-programme-option-link:hover .ds-im-action{background:#1945bf;border-color:#1945bf}\n/* The guests are in the middle-right; copy occupies the upper-left and lower-left water. */\n.ds-im-sailing{grid-column:1;grid-row:1/3}\n.ds-im-sailing .ds-im-stage{flex:1;min-height:720px}\n.ds-im-sailing .ds-im-stage>img{object-position:90% 70%}\n.ds-im-sailing .ds-im-stage::before{background:linear-gradient(180deg,#082b47a8 0%,transparent 29%,transparent 70%,#082b47bb 100%)}\n.ds-im-sailing h2{position:absolute;left:30px;right:30px;top:30px;font-size:clamp(44px,4.5vw,64px)}\n.ds-im-stage-details{position:absolute;left:30px;right:30px;bottom:28px;display:flex;align-items:flex-start;flex-direction:column;gap:14px}\n/* The whole native boat fits; clear upper-right water holds charter labels. */\n.ds-im-charter{grid-column:2;grid-row:1}\n.ds-im-charter .ds-im-stage{aspect-ratio:1.22}\n.ds-im-charter .ds-im-stage>img{object-position:center 40%}\n.ds-im-charter .ds-im-stage::before{background:linear-gradient(270deg,#082b4773 0%,transparent 52%)}\n.ds-im-charter-overlay{position:absolute;top:24px;right:22px;width:36%;display:flex;flex-direction:column;align-items:flex-start;gap:14px}\n.ds-im-charter h2{font-size:clamp(30px,3vw,42px)}\n.ds-im-charter .ds-im-facts{flex-direction:column;gap:3px}\n.ds-im-charter .ds-im-action{padding-inline:14px}\n/* The deep, top-aligned window retains the cap, face and catch. */\n.ds-im-fishing{grid-column:2;grid-row:2}\n.ds-im-fishing .ds-im-stage{aspect-ratio:1.35}\n.ds-im-fishing .ds-im-stage>img{object-position:center top}\n.ds-im-fishing .ds-im-stage::before{background:linear-gradient(180deg,transparent 33%,#082b471a 48%,#082b47d9 100%)}\n.ds-im-fishing-overlay{position:absolute;left:24px;right:24px;bottom:24px;display:flex;align-items:flex-start;flex-direction:column;gap:12px}\n.ds-im-fishing h2{font-size:clamp(28px,2.6vw,37px)}\n@media(min-width:761px) and (max-width:1100px){\n.ds-im-programmes{width:calc(100% - 40px)}\n.ds-im-composition{gap:20px}\n.ds-im-sailing h2{left:24px;right:24px;top:24px;font-size:44px}\n.ds-im-stage-details{left:24px;right:24px;bottom:24px}\n.ds-im-charter-overlay{top:18px;right:18px;width:37%;gap:10px}\n.ds-im-charter h2{font-size:30px}\n.ds-im-charter .ds-im-facts{font-size:12px}\n.ds-im-charter .ds-im-action{font-size:13px;padding-inline:12px}\n.ds-im-fishing-overlay{left:20px;right:20px;bottom:20px;gap:10px}\n.ds-im-fishing h2{font-size:28px}\n.ds-im-fishing .ds-im-stage{aspect-ratio:1}\n.ds-im-facts{font-size:12px}\n}\n@media(max-width:760px){\n.ds-im-programmes{width:calc(100% - 32px);padding:8px 0 40px}\n.ds-im-composition{grid-template-columns:minmax(0,1fr);gap:28px}\n.ds-im-sailing{grid-column:1;grid-row:1}\n.ds-im-sailing .ds-im-stage{flex:none;height:clamp(430px,115vw,520px);min-height:0}\n.ds-im-sailing h2{left:22px;right:22px;top:24px;font-size:44px}\n.ds-im-stage-details{left:22px;right:22px;bottom:22px;gap:12px}\n.ds-im-charter{grid-column:1;grid-row:2}\n.ds-im-charter .ds-im-stage{aspect-ratio:1.12}\n.ds-im-charter-overlay{top:20px;right:18px;width:36%;gap:12px}\n.ds-im-charter h2{font-size:32px}\n.ds-im-charter .ds-im-facts{font-size:12px}\n.ds-im-charter .ds-im-action{font-size:13px;padding-inline:13px}\n.ds-im-fishing{grid-column:1;grid-row:3}\n.ds-im-fishing .ds-im-stage{aspect-ratio:1}\n.ds-im-fishing-overlay{left:20px;right:20px;bottom:20px;gap:12px}\n.ds-im-fishing h2{font-size:32px}\n.ds-im-description{font-size:15px;margin-top:12px}\n}\n@media(max-width:360px){\n.ds-im-sailing h2{left:20px;right:20px;top:22px;font-size:40px}\n.ds-im-stage-details{left:20px;right:20px;bottom:20px}\n.ds-im-charter-overlay{top:16px;right:14px;width:37%;gap:10px}\n.ds-im-charter h2{font-size:28px}\n.ds-im-charter .ds-im-action{padding-inline:11px;font-size:12px}\n.ds-im-fishing-overlay{left:18px;right:18px;bottom:18px;gap:10px}\n.ds-im-fishing h2{font-size:28px}\n.ds-im-facts{font-size:12px}\n.ds-im-action{font-size:13px;padding-inline:14px;gap:18px}\n}\n@media(prefers-reduced-motion:reduce){.ds-im-action{transition:none}}\r\n",
       "refersTo": "programme-card"
     }
   ],
@@ -479,7 +495,7 @@
     "overview": "Clear sky blue, marine ink and cobalt support genuine owned Sochi/Sirius photographs. The homepage has a full-viewport sea photograph, an offer explanation, three complete programme choices, a mixed media wall, a native vessel gallery, a three-step booking guide and verified short reviews. Contextual forms remain on programme and vessel pages; the homepage has direct manager/phone links without a generic form.",
     "keyCharacteristics": [
       "Full-viewport owned sea photography in native orientation; unchanged square desktop source and native portrait phone source with copy at the top. Keep visible heads, without promising a complete hull or mast.",
-      "Current main programme compositions remain: open group row, compact navy fishing panel and photo-title charter. Two facts and 44px-minimum action spans per link; walk/fishing price text removed only from the promotion. Six independent unselected alternatives are available at programmes/.",
+      "Active owner-selected Impeccable large-photo bento: sailing spans two left rows; charter/fishing stack right. Six facts and 44px actions overlay full photos; descriptions below, no promo prices. All six comparisons retained; final visual approval not asserted.",
       "«Наши впечатления»: 15-item wall, nine square photos and six native-aspect videos, five desktop CSS columns and three phone columns; no tile text overlays.",
       "Eight source vessel cards in one native horizontal rail, two desktop slots and 86%-width phone cards plus a peek; independent photo arrays and controls. Type/name appear once on the photo; capacity/detail body has no homepage price.",
       "Three booking steps after the fleet and before reviews, with direct manager and phone links, without a homepage form.",
