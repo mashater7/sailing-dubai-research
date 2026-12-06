@@ -1,6 +1,8 @@
-import {initMotion} from './interface-motion.mjs?v=20261206-source';
-import {initMediaGalleries} from './media-gallery.mjs?v=20261206-source';
+import {initProgrammePicker} from './programme-picker.mjs?v=20261206-catalog';
+import {initMotion} from './interface-motion.mjs?v=20261206-catalog';
+import {initMediaGalleries} from './media-gallery.mjs?v=20261206-catalog';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';
+initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
 toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.toggleAttribute('data-open',open);});

@@ -1,4 +1,4 @@
-import {closeDialog} from './interface-motion.mjs?v=20261206-source';
+import {closeDialog} from './interface-motion.mjs?v=20261206-catalog';
 // Shared native viewer for the mixed album and existing yacht photo galleries.
 export function initMediaGalleries(){
  const dialog=document.querySelector('.lightbox');if(!dialog)return;
@@ -26,10 +26,10 @@ export function initMediaGalleries(){
  dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();});
  let touch=null;image.addEventListener('pointerdown',e=>{touch={x:e.clientX,y:e.clientY};});image.addEventListener('pointerup',e=>{if(touch&&Math.abs(e.clientX-touch.x)>60&&Math.abs(e.clientY-touch.y)<80)step(e.clientX<touch.x?1:-1);touch=null;});
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');const previews=[...document.querySelectorAll('[data-media-gallery] video')];
- const visible=new Set();function updatePreviews(){for(const v of previews){const canPlay=visible.has(v)&&!reduced.matches&&!document.hidden&&!dialog.open;if(canPlay){if(!v.getAttribute('src'))v.src=v.dataset.previewSrc;v.play().catch(()=>{});}else v.pause();}}
+ const visible=new Set();function updatePreviews(){const active=new Set([...visible].slice(0,2));for(const v of previews){const canPlay=active.has(v)&&!reduced.matches&&!document.hidden&&!dialog.open;if(canPlay){if(!v.getAttribute('src'))v.src=v.dataset.previewSrc;v.play().catch(()=>{});}else v.pause();}}
  const observer=new IntersectionObserver(entries=>{for(const {target,isIntersecting} of entries){if(isIntersecting)visible.add(target);else visible.delete(target);}updatePreviews();},{threshold:.25});previews.forEach(v=>observer.observe(v));reduced.addEventListener('change',updatePreviews);document.addEventListener('visibilitychange',updatePreviews);dialog.addEventListener('click',updatePreviews);
  document.querySelectorAll('[data-media-gallery]').forEach(gallery=>{
-  const section=gallery.closest('section');const prev=section.querySelector('[data-gallery-prev]');const next=section.querySelector('[data-gallery-next]');const state=()=>{prev.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2;};
+  const section=gallery.closest('section');const prev=section.querySelector('[data-gallery-prev]');const next=section.querySelector('[data-gallery-next]');if(!prev||!next)return;const state=()=>{prev.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2;};
   prev.addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.75,behavior:reduced.matches||document.documentElement.dataset.input==='keyboard'?'instant':'smooth'}));next.addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.75,behavior:reduced.matches||document.documentElement.dataset.input==='keyboard'?'instant':'smooth'}));gallery.addEventListener('scroll',state,{passive:true});new ResizeObserver(state).observe(gallery);state();
  });
 }

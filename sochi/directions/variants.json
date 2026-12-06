@@ -11,26 +11,10 @@
         "filename": "Onest.ttf",
         "style": "normal",
         "weight": "100 900"
-      },
-      {
-        "family": "Lora",
-        "googlePath": "ofl/lora/Lora[wght].ttf",
-        "filename": "Lora.ttf",
-        "style": "normal",
-        "weight": "400 700"
-      },
-      {
-        "family": "Lora",
-        "googlePath": "ofl/lora/Lora-Italic[wght].ttf",
-        "filename": "Lora-Italic.ttf",
-        "style": "italic",
-        "weight": "400 700"
       }
     ],
     "headline": [
-      "Клуб морских",
-      "путешествий",
-      "и активного отдыха"
+      "VLASOVSAIL"
     ],
     "italicLine": 1,
     "palette": {
@@ -58,19 +42,10 @@
         "filename": "Rubik-Variable.ttf",
         "style": "normal",
         "weight": "300 900"
-      },
-      {
-        "family": "Literata",
-        "googlePath": "ofl/literata/Literata-Italic[opsz,wght].ttf",
-        "filename": "Literata-Italic-Variable.ttf",
-        "style": "italic",
-        "weight": "200 900"
       }
     ],
     "headline": [
-      "Клуб морских",
-      "путешествий",
-      "и активного отдыха"
+      "VLASOVSAIL"
     ],
     "italicLine": 1,
     "palette": {
@@ -89,19 +64,10 @@
         "family": "Commissioner",
         "googlePath": "ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
         "filename": "Commissioner.ttf"
-      },
-      {
-        "family": "Marck Script",
-        "googlePath": "ofl/marckscript/MarckScript-Regular.ttf",
-        "filename": "MarckScript-Regular.ttf",
-        "style": "normal",
-        "weight": "400"
       }
     ],
     "headline": [
-      "Клуб морских",
-      "путешествий",
-      "и активного отдыха"
+      "VLASOVSAIL"
     ],
     "italicLine": 1,
     "palette": {

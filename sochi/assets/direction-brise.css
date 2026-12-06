@@ -1,6 +1,4 @@
 @font-face{font-family:"Onest";src:url('./direction-fonts/Onest.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:"Lora";src:url('./direction-fonts/Lora.ttf') format('truetype');font-style:normal;font-weight:400 700;font-display:swap}
-@font-face{font-family:"Lora";src:url('./direction-fonts/Lora-Italic.ttf') format('truetype');font-style:italic;font-weight:400 700;font-display:swap}
 /* Taste / Бриз: cool-water editorial. Motion is supplied by the shared Emil layer. */
 .variant-page[data-direction="brise"]{
   --sea:#a8d4d4;--surface:#c4e1dc;--surface-deep:#95c4c3;--ink:#123f43;--muted:#315f62;--line:#739f9f;

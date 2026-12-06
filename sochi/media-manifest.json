@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-06T11:38:44.862Z",
+  "compiledAt": "2026-12-06T12:25:08.522Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -379,6 +379,15 @@
       "note": "Предоставлено владельцем в проекте; визуально читается имя АлисиА.",
       "sha256": "665841642c07a220b07259dc07cbcddde10d57ba36659717e09f443562b87c0e",
       "bytes": 193796
+    },
+    {
+      "file": "assets/ec41d753d0ab2ea7.jpg",
+      "sourceFile": "recovery/taplink/site/assets/ec41d753d0ab2ea7.jpg",
+      "sourceUrl": "https://taplink.st/p/f/1/6/b/67037873.jpg?0",
+      "sourcePage": "https://vlasovsail.com/p/1000599/",
+      "note": "Фото из отдельной собственной карточки гидроцикла.",
+      "sha256": "bff2f6169ef2fc0b8a240f94945b3b9d5c84ae2218b0819289d4dd650144f19f",
+      "bytes": 144336
     },
     {
       "file": "assets/tg-8695d81eb9de4fad.mp4",
