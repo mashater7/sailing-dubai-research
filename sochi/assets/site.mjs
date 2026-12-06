@@ -1,5 +1,5 @@
 import {initFleetGalleries} from './fleet-gallery.mjs?v=20261206-collections';
-import {initProgrammePicker} from './programme-picker.mjs?v=20261206-collections';
+import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
 import {initMotion} from './interface-motion.mjs?v=20261206-collections';
 import {initMediaGalleries} from './media-gallery.mjs?v=20261206-collections';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs';

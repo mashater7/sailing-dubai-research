@@ -1,0 +1,42 @@
+{
+  "ux": {
+    "desktop": {
+      "width": 1200,
+      "height": 734
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1092
+    }
+  },
+  "taste": {
+    "desktop": {
+      "width": 1200,
+      "height": 1547
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1976
+    }
+  },
+  "impeccable": {
+    "desktop": {
+      "width": 1200,
+      "height": 1027
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1578
+    }
+  },
+  "apple": {
+    "desktop": {
+      "width": 1200,
+      "height": 681
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1407
+    }
+  }
+}

@@ -1,0 +1,164 @@
+/* Apple Design: calm photo navigation, immediate press feedback, native agency. */
+body.variant--apple .apple-deck {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 64px);
+  align-items: stretch;
+  width: min(1180px, calc(100% - 64px));
+  padding: 24px 0 36px;
+  margin: 0 auto;
+  color: #12304c;
+}
+body.variant--apple .apple-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  color: #12304c;
+  text-align: center;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+body.variant--apple .apple-aperture {
+  display: block;
+  flex: none;
+  width: min(100%, 300px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  isolation: isolate;
+  background: #bdd5e6;
+  margin-bottom: 26px;
+  transition: transform 180ms cubic-bezier(.2, .8, .2, 1);
+}
+body.variant--apple .apple-aperture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+  border-radius: 0;
+}
+body.variant--apple .apple-title {
+  width: 100%;
+  max-width: 15ch;
+  min-height: 2.24em;
+  margin: 0 0 14px;
+  color: #12304c;
+  font-family: inherit;
+  font-size: clamp(27px, 2.6vw, 34px);
+  font-weight: 500;
+  font-optical-sizing: auto;
+  letter-spacing: -.025em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+body.variant--apple .apple-facts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  padding: 0;
+  margin: 0 0 16px;
+  list-style: none;
+  color: #35536d;
+  font-size: 13px;
+  font-weight: 450;
+  letter-spacing: .005em;
+  line-height: 1.5;
+}
+body.variant--apple .apple-facts li { padding: 0; margin: 0; }
+body.variant--apple .apple-facts li + li::before {
+  content: "·";
+  margin-right: 12px;
+  color: #35536d;
+}
+body.variant--apple .apple-description {
+  width: 100%;
+  max-width: 31ch;
+  margin: 0 0 26px;
+  color: #12304c;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+body.variant--apple .apple-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-height: 48px;
+  min-width: 154px;
+  max-width: 100%;
+  padding: 12px 22px;
+  margin-top: auto;
+  border: 1px solid #2354d8;
+  border-radius: 999px;
+  background: #2354d8;
+  color: #f3f7ff;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -.005em;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+  transition: background 160ms ease-out, border-color 160ms ease-out;
+}
+body.variant--apple .apple-choice:hover { color: #12304c; }
+body.variant--apple .apple-choice:focus-visible {
+  outline: 3px solid #2354d8;
+  outline-offset: 8px;
+  border-radius: 20px;
+}
+body.variant--apple .apple-choice:active .apple-aperture {
+  transform: scale(.975);
+  transition-duration: 80ms;
+}
+body.variant--apple .apple-choice:active .apple-action {
+  background: #173fae;
+  border-color: #173fae;
+  transition-duration: 0ms;
+}
+@media (hover: hover) {
+  body.variant--apple .apple-choice:hover .apple-action {
+    background: #173fae;
+    border-color: #173fae;
+  }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  body.variant--apple .apple-deck { gap: 24px; }
+  body.variant--apple .apple-title { font-size: 28px; }
+  body.variant--apple .apple-description { font-size: 15px; }
+  body.variant--apple .apple-facts { gap: 6px 8px; font-size: 12px; }
+  body.variant--apple .apple-facts li + li::before { margin-right: 8px; }
+}
+@media (max-width: 760px) {
+  body.variant--apple .apple-deck { width: calc(100% - 32px); grid-template-columns: minmax(0, 1fr); gap: 46px; padding: 16px 0 30px; }
+  body.variant--apple .apple-aperture { width: 192px; max-width: 100%; margin-bottom: 22px; }
+  body.variant--apple .apple-title { min-height: 0; max-width: none; font-size: 28px; margin-bottom: 12px; }
+  body.variant--apple .apple-facts { margin-bottom: 14px; }
+  body.variant--apple .apple-description { max-width: 38ch; font-size: 15px; margin-bottom: 20px; }
+  body.variant--apple .apple-action { margin-top: 0; }
+}
+html[data-input="keyboard"] body.variant--apple .apple-choice:active .apple-aperture {
+  transform: none;
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  body.variant--apple .apple-aperture,
+  body.variant--apple .apple-action { transition: none; }
+  body.variant--apple .apple-choice:active .apple-aperture { transform: none; transition: none; }
+}
+@media (prefers-contrast: more) {
+  body.variant--apple .apple-facts { color: #12304c; }
+  body.variant--apple .apple-action { border-width: 2px; }
+}

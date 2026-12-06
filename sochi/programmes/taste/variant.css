@@ -1,0 +1,182 @@
+/* Editorial leisure: open photographic stories, one marine palette, no card containers. */
+body.variant--taste {
+  --taste-sea: #d2e3f3;
+  --taste-ink: #12304c;
+  --taste-action: #2354d8;
+  --taste-muted: #405e7d;
+  background: var(--taste-sea);
+  color: var(--taste-ink);
+  font-family: Onest, Arial, sans-serif;
+}
+body.variant--taste .taste-programmes,
+body.variant--taste .taste-programmes * { box-sizing: border-box; }
+body.variant--taste .taste-programmes {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 84px 48px;
+  width: min(1240px, calc(100% - 80px));
+  margin: 28px auto 100px;
+}
+body.variant--taste .programme-option-link {
+  display: block;
+  min-width: 0;
+  color: var(--taste-ink);
+  text-decoration: none;
+  -webkit-tap-highlight-color: #2354d81a;
+}
+body.variant--taste .programme-option-link:visited { color: var(--taste-ink); }
+body.variant--taste .programme-option-link:focus-visible {
+  outline: 3px solid var(--taste-action);
+  outline-offset: 10px;
+  border-radius: 3px;
+}
+body.variant--taste .taste-title {
+  margin: 0;
+  font-family: inherit;
+  font-size: clamp(42px, 5.3vw, 72px);
+  font-weight: 450;
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+body.variant--taste .taste-photo {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #bdd3eb;
+}
+body.variant--taste .taste-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: inherit;
+}
+body.variant--taste .taste-description {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  max-width: 35ch;
+  text-wrap: pretty;
+}
+body.variant--taste .taste-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  font-weight: 450;
+  line-height: 1.5;
+  color: var(--taste-muted);
+}
+body.variant--taste .taste-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 44px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--taste-action);
+  color: var(--taste-action);
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+body.variant--taste .taste-action > span { font-size: 23px; line-height: 1; }
+body.variant--taste .taste-sailing { grid-column: 1 / 8; }
+body.variant--taste .taste-sailing .taste-title { margin: 0 0 30px; }
+body.variant--taste .taste-sailing .taste-caption {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px 30px;
+  padding-top: 24px;
+}
+body.variant--taste .taste-sailing .taste-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+body.variant--taste .taste-sailing .taste-facts { flex-direction: column; gap: 4px; }
+body.variant--taste .taste-charter { grid-column: 9 / 13; padding-top: 136px; }
+body.variant--taste .taste-charter .taste-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 26px;
+}
+body.variant--taste .taste-charter .taste-title {
+  font-size: clamp(34px, 3.5vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+body.variant--taste .taste-charter .taste-description { font-size: 15px; }
+body.variant--taste .taste-fishing {
+  grid-column: 3 / 12;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+  padding-top: 4px;
+}
+body.variant--taste .taste-fishing .taste-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+body.variant--taste .taste-fishing .taste-title { font-size: clamp(42px, 4.4vw, 60px); }
+@media (min-width: 761px) and (max-width: 1100px) {
+  body.variant--taste .taste-programmes { width: calc(100% - 64px); gap: 64px 28px; }
+  body.variant--taste .taste-charter { grid-column: 8 / 13; padding-top: 110px; }
+  body.variant--taste .taste-sailing { grid-column: 1 / 7; }
+  body.variant--taste .taste-sailing .taste-caption { grid-template-columns: 1fr; }
+  body.variant--taste .taste-sailing .taste-details { width: 100%; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
+  body.variant--taste .taste-sailing .taste-facts { flex-direction: column; }
+  body.variant--taste .taste-fishing { grid-column: 2 / 13; gap: 32px; }
+}
+@media (max-width: 760px) {
+  body.variant--taste .taste-programmes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+    width: calc(100% - 40px);
+    margin: 22px auto 64px;
+  }
+  body.variant--taste .taste-sailing,
+  body.variant--taste .taste-charter,
+  body.variant--taste .taste-fishing { grid-column: 1; padding: 0; }
+  body.variant--taste .taste-title { font-size: clamp(40px, 11vw, 60px); }
+  body.variant--taste .taste-sailing .taste-title { margin-bottom: 22px; }
+  body.variant--taste .taste-sailing .taste-caption { display: flex; flex-direction: column; gap: 18px; padding-top: 20px; }
+  body.variant--taste .taste-sailing .taste-details { gap: 16px; align-items: flex-start; }
+  body.variant--taste .taste-sailing .taste-facts { flex-direction: row; gap: 8px 20px; }
+  body.variant--taste .taste-description { font-size: 15px; line-height: 1.65; max-width: 38ch; }
+  body.variant--taste .taste-charter { width: 88%; margin-left: auto; }
+  body.variant--taste .taste-charter .taste-title { font-size: clamp(34px, 9vw, 46px); }
+  body.variant--taste .taste-charter .taste-caption { padding-top: 22px; gap: 18px; }
+  body.variant--taste .taste-fishing { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  body.variant--taste .taste-fishing .taste-photo { grid-row: 1; width: 84%; }
+  body.variant--taste .taste-fishing .taste-caption { grid-row: 2; padding-left: 8%; gap: 18px; }
+  body.variant--taste .taste-fishing .taste-title { font-size: clamp(38px, 10vw, 52px); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body.variant--taste .taste-action > span { transition: transform 180ms cubic-bezier(.23,1,.32,1); }
+  body.variant--taste .programme-option-link:hover .taste-action > span { transform: translate(3px, -3px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body.variant--taste .taste-action { transition: color 160ms ease-out, border-color 160ms ease-out; }
+  body.variant--taste .programme-option-link:active .taste-action { color: #12304c; border-color: #12304c; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.variant--taste .taste-programmes * { transition: none; animation: none; scroll-behavior: auto; }
+}
