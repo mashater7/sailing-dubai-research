@@ -1,3 +1,4 @@
+import {initFleetSelector} from './fleet-selector.mjs?v=20261207-choice';
 import {initFleetGalleries} from './fleet-gallery.mjs?v=20261207-scroll';
 import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
 import {initMotion} from './interface-motion.mjs?v=20261207-scroll';
@@ -32,3 +33,4 @@ initFleetGalleries();
 initMediaGalleries();
 initEditorial();
 initScrollCollections();
+initFleetSelector();
