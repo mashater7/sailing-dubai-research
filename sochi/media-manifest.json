@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-07T12:19:53.744Z",
+  "compiledAt": "2026-12-07T13:26:54.457Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -667,6 +667,60 @@
       "note": "Кадр с рыболовом и уловом,4.5секунды.",
       "sha256": "91f0f98c2c3d6d13ee4ba47ec18c8d57151d3a552dfdec2f0cd4f3b58d0800c2",
       "bytes": 46299
+    },
+    {
+      "file": "assets/01-otzyv-gostey-DIB1xq4TRxl.mp4",
+      "sourceFile": "Видеоотзывы Instagram/01-otzyv-gostey-DIB1xq4TRxl.mp4",
+      "sourceUrl": "https://www.instagram.com/reel/DIB1xq4TRxl/",
+      "sourcePage": "https://www.instagram.com/reel/DIB1xq4TRxl/",
+      "note": "Публичная публикация гостей в Instagram, выбрана владельцем для видеоотзывов. Полный исходный ролик со звуком.",
+      "sha256": "000723cbca3c56a968fc012903de24de72225c3bbdadf8651d44480e40328607",
+      "bytes": 3485017
+    },
+    {
+      "file": "assets/01-otzyv-gostey-DIB1xq4TRxl.jpg",
+      "sourceFile": "Видеоотзывы Instagram/01-otzyv-gostey-DIB1xq4TRxl.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DIB1xq4TRxl/",
+      "sourcePage": "https://www.instagram.com/reel/DIB1xq4TRxl/",
+      "note": "Кадр соответствующего видеоотзыва, без подмены фотографии.",
+      "sha256": "6f06224bde51d1a2e21c853655c9972991d5d77631b4f06309e25f6e274dd490",
+      "bytes": 31583
+    },
+    {
+      "file": "assets/02-fotografy-DXSL1eLCPcT.mp4",
+      "sourceFile": "Видеоотзывы Instagram/02-fotografy-DXSL1eLCPcT.mp4",
+      "sourceUrl": "https://www.instagram.com/reel/DXSL1eLCPcT/",
+      "sourcePage": "https://www.instagram.com/reel/DXSL1eLCPcT/",
+      "note": "Публичная публикация гостей в Instagram, выбрана владельцем для видеоотзывов. Полный исходный ролик со звуком.",
+      "sha256": "2b9e676833ef3ad8d50de1810b9454178dfce68f22b2c74540d2dd6cba9f0f32",
+      "bytes": 9708483
+    },
+    {
+      "file": "assets/02-fotografy-DXSL1eLCPcT.jpg",
+      "sourceFile": "Видеоотзывы Instagram/02-fotografy-DXSL1eLCPcT.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DXSL1eLCPcT/",
+      "sourcePage": "https://www.instagram.com/reel/DXSL1eLCPcT/",
+      "note": "Кадр соответствующего видеоотзыва, без подмены фотографии.",
+      "sha256": "515fa08d398aecf14473889a7b174481be18d7905322444bdfb4fa3bab550d6b",
+      "bytes": 34200
+    },
+    {
+      "file": "assets/03-delfiny-DExKd_Us0NU.mp4",
+      "sourceFile": "Видеоотзывы Instagram/03-delfiny-DExKd_Us0NU.mp4",
+      "sourceUrl": "https://www.instagram.com/reel/DExKd_Us0NU/",
+      "sourcePage": "https://www.instagram.com/reel/DExKd_Us0NU/",
+      "note": "Публичная публикация гостей в Instagram, выбрана владельцем для видеоотзывов. Полный исходный ролик со звуком.",
+      "sha256": "d6134c782334907ef9e8f8d3625d1a4c633ed551604815a43ba5b55ec1a19e9c",
+      "bytes": 4941631
+    },
+    {
+      "file": "assets/03-delfiny-DExKd_Us0NU.jpg",
+      "sourceFile": "Видеоотзывы Instagram/03-delfiny-DExKd_Us0NU.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DExKd_Us0NU/",
+      "sourcePage": "https://www.instagram.com/reel/DExKd_Us0NU/",
+      "note": "Кадр соответствующего видеоотзыва, без подмены фотографии.",
+      "sha256": "51571ae2841d29d264d3d7abdde17ce1fdf983af189bb80a049c8c4b7152c9b2",
+      "bytes": 40977
     }
   ]
 }
