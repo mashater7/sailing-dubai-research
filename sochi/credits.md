@@ -52,3 +52,5 @@ The owner also requested the original decorative sailboat from the Pappas Legacy
 
 
 Current reviews use the official [Yandex widget](https://yandex.ru/maps-reviews-widget/66003105146?comments), with visible links to [Yandex organisation reviews](https://yandex.ru/maps/org/vlasovsail/66003105146/reviews/), [Sputnik profile 364014](https://www.sputnik8.com/ru/guides/364014-aleksandr-v-organizuyu-luchshie-morskie-progulki) and [Tripster Adler experience 35989](https://experience.tripster.ru/experience/35989/). Their own platforms manage displayed content; the site does not copy selected ratings/quotes or use the mixed-Dubai Tripster guide 770433.
+
+December 7 owner corrections: a Sochi wakesurf illustration from [Meduza Surf](https://meduzasurf.ru/) replaces the sea-only wake placeholder. The source and SHA256 are recorded in media-manifest.json; it does not depict VLASOVSAIL equipment or guests. The booking background is the owner's existing AlysiA photograph. The 21st review references were consulted as metadata only; no component code was adopted. Booking-guide decoration now uses the existing Pappas sailboat SVG instead of the compass.

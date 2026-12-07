@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-07T07:18:07.157Z",
+  "compiledAt": "2026-12-07T12:19:53.744Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -93,13 +93,13 @@
       "bytes": 4387
     },
     {
-      "file": "assets/sea-trail.jpg",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 редакционная версия/wake/sea-trail.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/65",
-      "sourcePage": "https://t.me/vlasovsailfamily/65",
-      "note": "Настоящий кадр собственного ролика у Сириуса. Морская атмосфера; райдера на доске нет. Real video frame: sea, sailboats near the mountainous Sochi coast, foamy wake at bottom. NO wakeboarder, wakesurfer, water skis or jetski appears.",
-      "sha256": "bffa3ade4f90bbc46cb9f102fbe5fe32ef025c36050a058e17f04216b5cfb467",
-      "bytes": 25127
+      "file": "assets/wake-sochi-meduzasurf.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 правки владельца/wake-sochi-meduzasurf.jpg",
+      "sourceUrl": "https://thb.tildacdn.com/tild3531-6530-4164-b939-653938653763/-/resize/960x/2004-min.jpg",
+      "sourcePage": "https://meduzasurf.ru/",
+      "note": "Вейксерфинг, фото сочинской школы Meduza Surf, иллюстрация направления по запросу владельца. Не собственные гости или оборудование VLASOVSAIL.",
+      "sha256": "b17067df9d9ae8b6a8d3573f1f0e5a8c19c0f02c749eba8797562e1ef1bcb2d4",
+      "bytes": 58675
     },
     {
       "file": "assets/2757ce5f29c7b788.jpg",
