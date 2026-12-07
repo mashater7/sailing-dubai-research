@@ -54,6 +54,9 @@ body.air-page .editorial-experiences{width:min(1320px,calc(100% - 80px));margin:
 .air-page .booking-steps>li::before{color:var(--ink);border-color:#6d8ba6;background:var(--sea)}
 .air-page .booking-steps h3{font-size:20px}
 .air-page .booking-guide-actions{display:none}
+body.air-page .section.booking-guide{position:relative;isolation:isolate;overflow:clip}
+body.air-page .booking-guide::before{content:'';position:absolute;top:-120px;left:-180px;width:850px;height:850px;background:url('./pappas-compass.svg') left center/auto 100% no-repeat;pointer-events:none;z-index:-1}
+@media(max-width:760px){body.air-page .booking-guide::before{top:-40px;left:-150px;width:750px;height:760px}}
 .editorial-wake{width:min(1180px,calc(100% - 64px));margin:auto;padding:55px 0}
 .editorial-wake h1{font-family:var(--editorial-font);font-size:clamp(56px,7vw,90px);font-weight:500;line-height:1;margin:20px 0}
 .editorial-wake-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}

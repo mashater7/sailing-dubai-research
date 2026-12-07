@@ -659,9 +659,24 @@
       "effectiveOpacity": 0.05,
       "ariaHidden": true,
       "pointerEvents": "none",
-      "mobileWidth": 260,
-      "desktopWidth": 480,
-      "wideWidth": 560
+      "mobileWidth": 420,
+      "desktopWidth": 760,
+      "wideWidth": 850
+    },
+    "bookingDecoration": {
+      "asset": "assets/pappas-compass.svg",
+      "placement": "#booking::before, left of the three-step guide",
+      "pointerEvents": "none",
+      "stacking": "behind text, clipped to section",
+      "intrinsicOpacity": 0.05,
+      "desktop": [
+        850,
+        850
+      ],
+      "mobile": [
+        750,
+        760
+      ]
     }
   },
   "components": [
