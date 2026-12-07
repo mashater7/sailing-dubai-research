@@ -1,0 +1,106 @@
+/* The action belongs to its invitation. Load after owner-booking.css. */
+.editorial-booking .editorial-booking-intro {
+  width: 100%;
+  padding-right: 0;
+}
+
+.editorial-booking .editorial-booking-lead {
+  margin-bottom: 0;
+}
+
+.editorial-booking .editorial-booking-trigger {
+  position: static;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 56px;
+  aspect-ratio: auto;
+  margin: 28px 0 0;
+  padding: 16px 23px;
+  border: 1px solid #ffffff;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #102d49;
+  box-shadow: 0 2px 3px #03141d0a, 0 8px 24px #03141d14;
+  font: 500 16px/1.35 Onest, Arial, sans-serif;
+  letter-spacing: -.015em;
+  text-align: left;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 160ms ease-out, box-shadow 160ms ease-out, transform 160ms ease-out;
+}
+
+.editorial-booking .editorial-booking-trigger > span {
+  max-width: none;
+  text-align: left;
+}
+
+.editorial-booking .editorial-booking-trigger svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  transform: none;
+  transition: none;
+}
+
+.editorial-booking .editorial-booking-trigger:hover,
+.editorial-booking .editorial-booking-details[open] > .editorial-booking-trigger {
+  border-color: #ffffff;
+  background: #f2f5f7;
+  color: #102d49;
+}
+
+.editorial-booking .editorial-booking-trigger:hover svg {
+  transform: none;
+}
+
+.editorial-booking .editorial-booking-details[open] > .editorial-booking-trigger svg {
+  transform: rotate(90deg);
+}
+
+.editorial-booking .editorial-booking-trigger:active {
+  background: #e4ebf0;
+  box-shadow: 0 1px 2px #03141d0a;
+  transform: scale(.98);
+  transition-duration: 60ms;
+}
+
+.editorial-booking .editorial-booking-trigger:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+.editorial-booking .editorial-booking-contacts {
+  margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .editorial-booking .editorial-booking-trigger {
+    min-height: 54px;
+    gap: 18px;
+    margin-top: 24px;
+    padding: 15px 21px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editorial-booking .editorial-booking-trigger {
+    transition: none;
+  }
+
+  .editorial-booking .editorial-booking-trigger:active {
+    transform: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .editorial-booking .editorial-booking-trigger {
+    border: 2px solid #ffffff;
+    box-shadow: none;
+  }
+}

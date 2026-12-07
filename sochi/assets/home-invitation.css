@@ -1,0 +1,14 @@
+.hero-invitation-action{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px;max-width:100%;margin-top:28px;padding:15px 23px;border:1px solid #fff;border-radius:999px;background:#fff;color:#142733;text-decoration:none;font:500 16px/1.5 Onest,Arial,sans-serif;box-sizing:border-box;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.hero-invitation-action svg{flex:none;width:22px;height:22px}
+.hero-invitation-action:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.hero-invitation-action:active{background:#e4ebf0}
+body.air-page .scroll-collection-intro .collection-intro-copy{max-width:33ch}
+body.air-page .programmes-mobile-heading p{max-width:44ch}
+body.air-page .mosaic-section h2{font-family:Onest,Arial,sans-serif;font-weight:450;font-size:clamp(38px,4.4vw,64px);line-height:1.08;letter-spacing:-.035em}
+.media-mosaic{--media-gap:8px}
+.media-row{justify-content:flex-start}
+.media-mosaic .album-item{border-radius:6px}
+@media(hover:hover){.hero-invitation-action:hover{background:#f0f4f7;color:#142733}}
+@media(prefers-reduced-motion:no-preference){.hero-invitation-action{transition:background-color 120ms ease-out,scale 120ms ease-out}.hero-invitation-action:active{scale:.98}}
+@media(prefers-reduced-motion:reduce){.hero-invitation-action{transition:none}}
+@media(max-width:760px){.hero-invitation-action{margin-top:22px;min-height:54px;padding:14px 21px;font-size:15px}.air-copy{bottom:max(22px,2.5svh,env(safe-area-inset-bottom))}.media-mosaic{--media-gap:6px}}
