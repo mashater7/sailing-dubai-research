@@ -14,13 +14,13 @@ nav?.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle?.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});
 document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
 matchMedia('(min-width:1025px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
-document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const target=document.querySelector(a.getAttribute('href'));if(target?.tagName==='DETAILS')target.open=true;}));
+document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const url=new URL(a.href,location.href);if(url.pathname!==location.pathname||url.origin!==location.origin)return;const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));if(target?.tagName==='DETAILS')target.open=true;}));
 document.querySelectorAll('.enquiry-form').forEach(form=>{
  const date=form.elements.namedItem('date');if(date)date.min=moscowToday();
  form.addEventListener('input',()=>{form.querySelector('.enquiry-result').hidden=true;form.querySelector('.form-error').textContent='';for(const input of form.querySelectorAll('[aria-invalid]'))input.removeAttribute('aria-invalid');});
  form.addEventListener('submit',event=>{
   event.preventDefault();const data=Object.fromEntries(new FormData(form));const errorBox=form.querySelector('.form-error');const errors=validateEnquiry(data,{maxGuests:Number(form.dataset.maxGuests)||99});
-  if(errors.length){errorBox.textContent=errors.map(e=>e.message).join(' ');for(const e of errors)form.elements.namedItem(e.field)?.setAttribute('aria-invalid','true');form.elements.namedItem(errors[0].field)?.focus();return;}
+  if(errors.length){errorBox.textContent=errors.map(e=>e.message).join(' ');for(const e of errors)form.elements.namedItem(e.field)?.setAttribute('aria-invalid','true');const firstInvalid=form.elements.namedItem(errors[0].field);const extra=firstInvalid?.closest('.editorial-booking-extra');if(extra)extra.open=true;firstInvalid?.focus();return;}
   errorBox.textContent='';const href=buildTelegramUrl(data);const result=form.querySelector('.enquiry-result');result.hidden=false;const message=new URL(href).searchParams.get('text');result.querySelector('pre').textContent=message;result.querySelector('[data-telegram]').href=href;result.querySelector('[role=status]').textContent='Сообщение готово. Откройте чат и отправьте его менеджеру в Telegram.';result.querySelector('[data-telegram]').focus();
  });
  form.querySelector('.copy-message').addEventListener('click',async()=>{const status=form.querySelector('.enquiry-result [role=status]');try{await navigator.clipboard.writeText(form.querySelector('pre').textContent);status.textContent='Текст скопирован. Отправьте его менеджеру @vlasovsail.';}catch{status.textContent='Выделите и скопируйте текст сообщения ниже.';}});
