@@ -179,7 +179,7 @@ Editorial service photographs have restrained 5px corners; their action arrows a
 
 
 ## Revision evidence
-Current working scope: 14 primary pages and 73 media assets, including five sourced captain portraits. The atmospheric wake photo contains no rider; no equipment or tariff claims follow from it. Evidence directory: research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/. Fresh verification evidence is supplied separately; these design records do not establish publication or final passing checks.
+Current working scope: 14 primary pages and 74 media assets, including five sourced captain portraits. The atmospheric wake photo contains no rider; no equipment or tariff claims follow from it. Evidence directory: research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/. Fresh verification evidence is supplied separately; these design records do not establish publication or final passing checks.
 
 The 15-tile wall now has eight square photos and seven native-aspect videos (six 9:16 and the 540×676 photoshoot). Owned fishing video [Telegram /134](https://t.me/vlasovsailfamily/134), 5.32 seconds, 540×960 H.264 with original AAC sound, replaces the repeated 19fda0a17f402092.jpg wall tile; its service-card use is unchanged. Provenance: research_notes/Сайт Сочи 2026-12-07 видео рыбалки/.
 
@@ -191,3 +191,7 @@ The 15-tile wall now has eight square photos and seven native-aspect videos (six
 
 
 **Fleet entry geometry and keyboard preview:** The enhanced desktop section itself owns a two-column grid: the heading is in the right first row, the menu in the right second row, and the left sticky preview spans rows 1/3; .fleet-selector-layout uses display:contents. At desktop viewport heights ≤800px the section uses 48px block padding so its entry geometry fits. Each native vessel-detail link is followed by a desktop-only button.fleet-preview-jump[data-fleet-preview], visually hidden until keyboard focus but present in the tab/accessibility order. Focusing it selects that vessel instantly; activation moves focus into the active photo link or available panel control. Enter on the original vessel link still follows its native detail route. No scroll-based selection is added.
+
+## Paired nautical backgrounds
+
+The original Pappas `.split_svg` sailboat from its Legacy section appears on the right of #moments, opposite the unchanged left compass in #choose. The path-only SVG has 0.1 internal opacity; its noninteractive, aria-hidden background layer uses 0.5 opacity for an effective 5%, matching the compass. Full-width clipped white section contains the original 1180px media wall in .moments-inner. Desktop drawing is480px (560px above1600); mobile260px. Media counts, proportions and viewer remain unchanged. Source: build-mixed-gallery.mjs, assets/mosaic-gallery.css and assets/pappas-sailboat.svg.

@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-07T06:20:02.389Z",
+  "compiledAt": "2026-12-07T06:52:46.558Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -550,6 +550,15 @@
       "note": "Девушка в шляпе сидит на палубе с фотоаппаратом; за ней раскрытый парус, море и берег. Голова целиком в исходнике.",
       "sha256": "925d9f8383553cea75bc721ba393997345f34396f82a2df48d92b04f7f74a0c8",
       "bytes": 92955
+    },
+    {
+      "file": "assets/pappas-sailboat.svg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-07 парусник/pappas-sailboat.svg",
+      "sourceUrl": "https://www.pappasbros.gr/",
+      "sourcePage": "https://www.pappasbros.gr/",
+      "note": "Оригинальный контурный парусник .split_svg из блока Legacy. Декоративный фон справа, по прямому запросу владельца; прозрачность согласована с компасом.",
+      "sha256": "be8e04a955a2aadda3948bc8331d901c16dae82702ab98253cdac56ab1623542",
+      "bytes": 141447
     },
     {
       "file": "assets/sea-150.mp4",

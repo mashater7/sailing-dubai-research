@@ -649,6 +649,19 @@
           "detailLink": "native Enter navigation remains unchanged"
         }
       }
+    },
+    "momentsDecoration": {
+      "asset": "assets/pappas-sailboat.svg",
+      "source": "https://www.pappasbros.gr/ .split_wrap .split_svg — Legacy of Excellence",
+      "placement": "Right side of #moments, opposite the left compass in #choose",
+      "sourceOpacity": 0.1,
+      "cssOpacity": 0.5,
+      "effectiveOpacity": 0.05,
+      "ariaHidden": true,
+      "pointerEvents": "none",
+      "mobileWidth": 260,
+      "desktopWidth": 480,
+      "wideWidth": 560
     }
   },
   "components": [

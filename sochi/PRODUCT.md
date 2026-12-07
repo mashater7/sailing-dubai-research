@@ -32,7 +32,7 @@ The desktop hero remains the own group-programme photograph 20fb8857bc564bfb.jpg
 
 
 ## Current revision scope
-14 primary pages and 73 media assets, including five sourced captain portraits. The owned wake image is an atmospheric sea/wake frame without a rider; it does not substantiate equipment or tariffs. Local Oranienbaum supplies editorial display type; Onest remains body/hero type. Preserve both font licences. Current evidence directory: research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/. Verification evidence is supplied separately; this document does not claim publication or final passing checks.
+14 primary pages and 74 media assets, including five sourced captain portraits. The owned wake image is an atmospheric sea/wake frame without a rider; it does not substantiate equipment or tariffs. Local Oranienbaum supplies editorial display type; Onest remains body/hero type. Preserve both font licences. Current evidence directory: research_notes/Сайт Сочи 2026-12-07 прокрутка Pappas/. Verification evidence is supplied separately; this document does not claim publication or final passing checks.
 
 The media wall replaces the duplicate fishing photo 19fda0a17f402092.jpg with the owned [Telegram /134 video](https://t.me/vlasovsailfamily/134): fishing-134.mp4 and fishing-134.jpg poster, 5.32 seconds, 540×960, original H.264/AAC audio. Provenance: research_notes/Сайт Сочи 2026-12-07 видео рыбалки/. The service-card photograph remains unchanged.
 

@@ -4,3 +4,9 @@
 @media(max-width:760px){.section.mosaic-section{width:calc(100% - 32px);padding-top:18px}.media-mosaic{columns:3;column-gap:8px}.media-mosaic .album-item{margin-bottom:8px;border-radius:10px}.media-play{width:24px;height:24px;left:6px;bottom:6px;border-radius:7px}.media-play svg{width:10px;height:10px}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.media-mosaic .album-item[data-media="photo"]:hover img{transform:scale(1.035)}.media-mosaic [data-media="video"]:hover .media-play{transform:translateY(-2px);background:#2354d8}}
 @media(prefers-reduced-motion:reduce){.media-mosaic .album-item img,.media-mosaic .album-item video,.media-play{transition:none}}
+/* The faint starboard drawing answers the compass on the previous section. */
+body.air-page .section.mosaic-section{position:relative;isolation:isolate;overflow:clip;width:100%;max-width:none;margin:0;padding:64px 0 56px}
+.moments-inner{position:relative;z-index:1;width:min(1180px,calc(100% - 64px));margin-inline:auto}
+.moments-sailboat{position:absolute;top:8px;right:-130px;width:480px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.5;pointer-events:none;z-index:0}
+@media(min-width:1600px){.moments-sailboat{width:560px;right:-80px}}
+@media(max-width:760px){body.air-page .section.mosaic-section{padding:40px 0 32px}.moments-inner{width:calc(100% - 32px)}.moments-sailboat{top:0;right:-72px;width:260px}}
