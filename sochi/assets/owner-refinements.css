@@ -1,6 +1,5 @@
 /* Owner's December 7 corrections; same photographs, type and native controls. */
 .site-header .header-call{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:7px 20px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;font-size:14px;line-height:1.3;white-space:nowrap}
-.header-call-number{font-size:11px;line-height:1.3;font-variant-numeric:tabular-nums}
 .site-header .main-nav{margin-left:auto}
 .site-header .main-nav a:last-child{padding:12px 0;background:transparent;color:inherit;border-radius:0}
 .site-header .header-inner{gap:30px}
@@ -16,7 +15,6 @@ body.air-page .booking-guide::before{background-image:url('./pappas-sailboat.svg
 @media(max-width:760px){
  .site-header .header-inner{gap:12px}
  .site-header .header-call{font-size:13px;padding:7px 14px}
- .header-call-number{display:none}
  body.air-page .fleet-choice-heading h2{font-size:42px}
  body.air-page .booking-guide::before{top:10px;right:-110px;left:auto;width:320px;height:520px;opacity:.3}
 }
