@@ -1,0 +1,17 @@
+/* Keep the approved editorial type and explain the host behind the sailing trip. */
+.service-progulki .hero.hero-product h1{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1.04}
+.service-progulki .sailing-team-note{display:grid;grid-template-columns:156px minmax(0,1fr);gap:32px;align-items:center;padding:28px 0;margin:0 0 40px;border-block:1px solid var(--line)}
+.service-progulki .sailing-team-note img{display:block;width:156px;height:118px;object-fit:cover;border-radius:4px}
+.service-progulki .sailing-team-note h3{font:400 30px/1.15 Oranienbaum,Georgia,serif;margin:0 0 12px;letter-spacing:-.02em}
+.service-progulki .sailing-team-note p{max-width:76ch;margin:0 0 10px;font:400 16px/1.65 Onest,Arial,sans-serif;color:var(--muted)}
+.service-progulki .sailing-team-note a{display:inline-flex;gap:16px;align-items:center;min-height:44px;font-size:14px;font-weight:500;text-underline-offset:5px}
+.service-progulki .sailing-team-note a:focus-visible{outline:3px solid var(--action);outline-offset:4px}
+@media(max-width:760px){
+ .service-progulki .hero.hero-product .hero-intro,.service-progulki .intro-split p{font-size:16px;line-height:1.65}
+ .service-progulki .sailing-team-note{grid-template-columns:88px minmax(0,1fr);gap:16px;padding-block:24px;margin-bottom:28px;align-items:start}
+ .service-progulki .sailing-team-note img{width:88px;height:88px;object-position:35% center}
+ .service-progulki .sailing-team-note>div{display:contents}
+ .service-progulki .sailing-team-note h3{grid-column:2;grid-row:1;font-size:26px;margin:0;align-self:center}
+ .service-progulki .sailing-team-note p{grid-column:1/-1;font-size:15px;line-height:1.6;margin:0}
+ .service-progulki .sailing-team-note a{grid-column:1/-1;font-size:14px}
+}
