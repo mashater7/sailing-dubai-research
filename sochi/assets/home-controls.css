@@ -1,0 +1,79 @@
+/* UI/UX Pro Max: one source for every home-page action, icon control and disclosure.
+   The controls layer deliberately outranks legacy section styles without !important. */
+body.air-page{
+ --ui-control-height:48px;--ui-control-radius:999px;--ui-control-gap:12px;
+ --ui-control-padding:20px;--ui-control-icon:20px;--ui-control-font:500 15px/24px Onest,Arial,sans-serif;
+ --ui-field-height:44px;--ui-field-radius:8px;--ui-focus-width:3px;--ui-state-duration:160ms;
+ --ui-fill:#142733;--ui-on-fill:#fff;--ui-hover:#294654;--ui-focus:#2354d8;--ui-edge:#ced8df;
+}
+.air-hero,.photo-enquiry,.lightbox{--ui-fill:#fff;--ui-on-fill:#142733;--ui-hover:#e8f0f5;--ui-focus:#fff}
+html[data-header-theme="photo"] .site-header{--ui-fill:#fff;--ui-on-fill:#142733;--ui-hover:#e8f0f5;--ui-focus:#fff}
+.ui-control,.ui-keyboard-action:focus-visible{
+ box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-direction:row;flex-shrink:0;
+ width:fit-content;max-width:100%;height:var(--ui-control-height);min-height:var(--ui-control-height);min-width:var(--ui-control-height);
+ gap:var(--ui-control-gap);padding:11px var(--ui-control-padding);border:1px solid var(--ui-fill);border-radius:var(--ui-control-radius);
+ background:var(--ui-fill);color:var(--ui-on-fill);font:var(--ui-control-font);letter-spacing:0;text-decoration:none;text-transform:none;
+ box-shadow:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+ transition:background-color var(--ui-state-duration) ease-out,color var(--ui-state-duration) ease-out,transform var(--ui-state-duration) ease-out;
+}
+.ui-control--icon{width:var(--ui-control-height);padding:0}
+.ui-control svg{display:block;flex:none;width:var(--ui-control-icon);height:var(--ui-control-icon);fill:none;stroke:currentColor;stroke-width:1.5;transform:none}
+.ui-control--play svg{fill:currentColor;stroke:none}
+.ui-control::after,.ui-control::before{content:none;display:none}
+.ui-control:focus-visible,.ui-keyboard-action:focus-visible{outline:var(--ui-focus-width) solid var(--ui-focus);outline-offset:4px}
+.ui-control:active{transform:scale(.98);scale:1}
+.ui-control:is(:disabled,[aria-disabled="true"]){opacity:.4;cursor:default;transform:none;scale:1}
+@media(hover:hover){.ui-control:not(:disabled):not([aria-disabled="true"]):hover{background:var(--ui-hover);border-color:var(--ui-hover);color:var(--ui-on-fill)}}
+.site-header .header-call{display:inline-flex;padding-inline:var(--ui-control-padding);color:var(--ui-on-fill)}
+.menu-toggle.ui-control{display:none}
+.collection-card-action.ui-control{margin:0 0 20px}
+.editorial-service:hover .collection-card-action{color:var(--ui-on-fill)}
+.catalog-detail.ui-control{margin:0}
+.catalog-body{gap:16px}
+.catalog-capacity{min-width:0;flex:1}
+.catalog-photo .ui-control,.media-play.ui-control,.video-review-play.ui-control{--ui-fill:#fff;--ui-on-fill:#142733;--ui-hover:#e8f0f5;--ui-focus:#fff}
+.media-play.ui-control{left:12px;bottom:12px}
+.video-review-play.ui-control svg{transform:none}
+.reviews-platforms{display:flex;flex-wrap:wrap;gap:12px}
+.reviews-platforms .ui-control{gap:var(--ui-control-gap);padding:11px var(--ui-control-padding);font:var(--ui-control-font)}
+.lightbox-close.ui-control{position:absolute;top:10px;right:12px}
+.lightbox-controls{gap:16px}
+.lightbox-controls .ui-control{color:var(--ui-on-fill);font:var(--ui-control-font)}
+.ui-disclosure{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;margin:0;padding:8px 0;list-style:none;color:var(--ink);font:450 16px/24px Onest,Arial,sans-serif;cursor:pointer;touch-action:manipulation}
+.ui-disclosure::after,.ui-disclosure::before{content:none;display:none}
+.ui-disclosure::-webkit-details-marker{display:none}
+.ui-disclosure>.ui-icon{box-sizing:border-box;flex:none;width:48px;height:48px;padding:13px;border:1px solid var(--ui-edge);border-radius:var(--ui-control-radius);fill:none;stroke:currentColor;stroke-width:1.5;transition:transform var(--ui-state-duration) ease-out}
+details[open]>.ui-disclosure>.ui-icon{transform:rotate(180deg)}
+.ui-disclosure:focus-visible{outline:3px solid var(--ui-focus);outline-offset:4px}
+.faq-list details{padding:0}
+.faq-list details>p{margin:0;padding:0 64px 24px 0}
+.main-nav a,.footer-nav a{display:inline-flex;align-items:center;min-height:44px;padding-block:10px;font:450 15px/24px Onest,Arial,sans-serif}
+.footer-nav{gap:4px}
+.main-nav a:focus-visible,.footer-nav a:focus-visible{outline:3px solid var(--ui-focus);outline-offset:4px}
+.main-nav{--ui-focus:#2354d8}
+/* One compact contact row: name, phone, action share the same baseline. */
+.photo-enquiry .editorial-booking-inner{grid-template-columns:minmax(0,1fr) minmax(0,510px);gap:48px}
+.photo-enquiry .enquiry-form{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:0;align-items:end}
+.photo-enquiry-copy{grid-column:1/-1;margin:0 0 16px}
+.photo-enquiry .form-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px}
+.photo-enquiry .enquiry-form label{font:450 13px/20px Onest,Arial,sans-serif;color:#fff}
+.photo-enquiry .enquiry-form input{box-sizing:border-box;width:100%;height:44px;min-height:44px;margin:6px 0 0;padding:9px 12px;border:1px solid #fff;border-radius:8px;background:#fffffff5;color:#142733;color-scheme:light;font:400 16px/24px Onest,Arial,sans-serif}
+.photo-enquiry .enquiry-form input::placeholder{color:#526571}
+.photo-enquiry .enquiry-form input:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.photo-enquiry .enquiry-form .ui-control{margin:0;height:48px;align-self:end}
+.photo-enquiry .form-note,.photo-enquiry .form-error,.photo-enquiry noscript{grid-column:1/-1}
+.photo-enquiry .form-note{margin:12px 0 0}
+.photo-enquiry .form-error:not(:empty){margin:12px 0;grid-row:3}
+.photo-enquiry .enquiry-form [aria-invalid="true"]{border:2px solid #c32f44}
+@media(max-width:1100px){.photo-enquiry .editorial-booking-inner{grid-template-columns:1fr;gap:96px}.photo-enquiry .enquiry-form{max-width:510px;justify-self:end;width:100%}}
+@media(max-width:1024px){.menu-toggle.ui-control{display:inline-flex}}
+@media(max-width:760px){
+ .photo-enquiry .editorial-booking-inner{gap:112px}
+ .photo-enquiry .enquiry-form{display:block;max-width:360px;justify-self:start}
+ .photo-enquiry .form-grid{grid-template-columns:1fr;gap:12px}
+ .photo-enquiry .enquiry-form .ui-control{margin:16px 0 0}
+ .main-nav a{width:100%;justify-content:flex-start}
+ .catalog-body{flex-wrap:wrap}
+ .catalog-bottom{margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){.ui-control,.ui-disclosure>.ui-icon{transition:none;transform:none;scale:1}}

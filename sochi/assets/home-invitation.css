@@ -1,14 +1,53 @@
-.hero-invitation-action{position:absolute;left:max(32px,calc((100vw - 1280px)/2));bottom:max(48px,6svh);z-index:2;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px;max-width:100%;margin-top:0;padding:15px 23px;border:1px solid #fff;border-radius:999px;background:#fff;color:#142733;text-decoration:none;font:500 16px/1.5 Onest,Arial,sans-serif;box-sizing:border-box;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.hero-invitation-action svg{flex:none;width:22px;height:22px}
-.hero-invitation-action:focus-visible{outline:3px solid #fff;outline-offset:6px}
-.hero-invitation-action:active{background:#e4ebf0}
+.hero-invitation-action{position:absolute;left:max(32px,calc((100vw - 1280px)/2));bottom:max(48px,6svh);z-index:2;margin-top:0;-webkit-tap-highlight-color:transparent}
+.air-copy .air-location{max-width:36ch;line-height:1.4;text-wrap:pretty}
 body.air-page .scroll-collection-intro .collection-intro-copy{max-width:33ch}
 body.air-page .programmes-mobile-heading p{max-width:44ch}
 body.air-page .mosaic-section h2{font-family:Onest,Arial,sans-serif;font-weight:450;font-size:clamp(38px,4.4vw,64px);line-height:1.08;letter-spacing:-.035em}
 .media-mosaic{--media-gap:8px}
 .media-row{justify-content:flex-start}
 .media-mosaic .album-item{border-radius:6px}
-@media(hover:hover){.hero-invitation-action:hover{background:#f0f4f7;color:#142733}}
-@media(prefers-reduced-motion:no-preference){.hero-invitation-action{transition:background-color 120ms ease-out,scale 120ms ease-out}.hero-invitation-action:active{scale:.98}}
-@media(prefers-reduced-motion:reduce){.hero-invitation-action{transition:none}}
-@media(max-width:760px){.hero-invitation-action{left:24px;bottom:max(24px,env(safe-area-inset-bottom));margin-top:0;min-height:54px;padding:14px 21px;font-size:15px}.air-copy{bottom:max(22px,2.5svh,env(safe-area-inset-bottom))}.media-mosaic{--media-gap:6px}}
+@media(max-width:760px){.hero-invitation-action{left:24px;bottom:max(24px,env(safe-area-inset-bottom))}.air-copy{bottom:max(22px,2.5svh,env(safe-area-inset-bottom))}.air-copy .air-location{max-width:32ch}.media-mosaic{--media-gap:6px}}
+
+/* One text axis; the gallery itself reaches both viewport edges. */
+body.air-page{--home-inset:max(32px,calc((100vw - 1280px)/2));--ui-control-height:48px;--ui-control-radius:999px;--ui-control-gap:12px;--ui-control-padding:20px;--ui-control-font:500 15px/24px Onest,Arial,sans-serif;--ui-control-icon:20px;--ui-field-height:44px;--ui-field-radius:8px;--ui-focus-width:3px;--ui-state-duration:160ms}
+body.air-page #choose{--collection-gutter:var(--home-inset)}
+body.air-page #choose .scroll-collection-intro h2,
+body.air-page #choose .programmes-mobile-heading h2{font-family:Onest,Arial,sans-serif;font-weight:450;font-size:clamp(38px,4.4vw,64px);line-height:1.08;letter-spacing:-.035em}
+body.air-page #moments .moments-inner{width:100%;max-width:none}
+body.air-page #moments .section-head{width:calc(100% - var(--home-inset)*2);margin-inline:auto}
+@media(min-width:761px){
+ body.air-page #moments .media-rows{display:flex;flex-direction:column;width:100%;min-width:0}
+ body.air-page #moments .media-row{width:100%;height:auto}
+ body.air-page #moments .album-item{flex:var(--media-width-ratio,1) 1 0%;width:auto;height:auto}
+ body.air-page #moments .media-gallery-controls{display:none}
+}
+@media(max-width:1100px){
+ body.air-page #choose .programmes-mobile-heading{width:calc(100% - var(--home-inset)*2);margin-inline:auto;padding-inline:0}
+}
+@media(max-width:760px){body.air-page{--home-inset:24px}}
+
+/* The photograph is the entire surface; two fields stay visible over the sea. */
+.editorial-booking.photo-enquiry{min-height:560px;padding:56px 0;display:flex;align-items:center}
+.editorial-booking.photo-enquiry>.editorial-booking-image{opacity:1;object-position:center 65%}
+.editorial-booking.photo-enquiry::before{background:linear-gradient(90deg,#031d2d38 0%,#031d2d08 40%,#031d2d9c 72%,#031d2db8 100%),linear-gradient(180deg,#031d2d66,transparent 45%)}
+.editorial-booking.photo-enquiry .editorial-booking-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);align-items:start;gap:64px;width:calc(100% - var(--home-inset)*2)}
+.editorial-booking.photo-enquiry .editorial-booking-intro{width:100%;padding:0}
+.editorial-booking.photo-enquiry h2{font:450 clamp(36px,3.4vw,48px)/1.1 Onest,Arial,sans-serif;letter-spacing:-.035em;text-shadow:0 2px 24px #03141d60}
+.photo-enquiry-copy{font-size:16px;line-height:1.5;max-width:32ch;margin:0 0 16px}
+.editorial-booking.photo-enquiry .form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.editorial-booking.photo-enquiry .enquiry-form label{color:#fff;font-size:13px;line-height:20px;font-weight:450}
+.editorial-booking.photo-enquiry .enquiry-form input{color:#142733;color-scheme:light;background:#fffffff5;border:1px solid #fff;border-radius:var(--ui-field-radius);padding:9px 12px;height:var(--ui-field-height);min-height:var(--ui-field-height);margin-top:6px;font:400 16px/24px Onest,Arial,sans-serif}
+.editorial-booking.photo-enquiry .enquiry-form input::placeholder{color:#526571}
+.editorial-booking.photo-enquiry .enquiry-form .button{width:fit-content;margin-top:16px}
+.editorial-booking.photo-enquiry .enquiry-form .form-note{color:#fff;font-size:12px;line-height:1.5;max-width:42ch;margin-top:12px}
+.editorial-booking.photo-enquiry .enquiry-form .form-error{background:#fff;color:#9a1630;border-radius:4px;padding:8px 12px}
+.editorial-booking.photo-enquiry .enquiry-form .form-error:empty{display:none}
+.editorial-booking.photo-enquiry .enquiry-form [aria-invalid=true]{border:2px solid #c32f44}
+.editorial-booking.photo-enquiry :is(input,button):focus-visible{outline:3px solid #fff;outline-offset:5px}
+@media(max-width:760px){
+ .editorial-booking.photo-enquiry{min-height:600px;padding:40px 0}
+ .editorial-booking.photo-enquiry>.editorial-booking-image{object-position:38% center}
+ .editorial-booking.photo-enquiry::before{background:linear-gradient(180deg,#031d2d80,transparent 30%,#031d2d66 48%,#031d2dd9 100%)}
+ .editorial-booking.photo-enquiry .editorial-booking-inner{grid-template-columns:1fr;gap:112px}
+ .editorial-booking.photo-enquiry .form-grid{grid-template-columns:1fr;gap:12px}
+}

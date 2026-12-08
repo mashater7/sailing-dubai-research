@@ -16,6 +16,17 @@ document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))close
 matchMedia('(min-width:1025px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
 document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const url=new URL(a.href,location.href);if(url.pathname!==location.pathname||url.origin!==location.origin)return;const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));if(target?.tagName==='DETAILS')target.open=true;}));
 document.querySelectorAll('.enquiry-form').forEach(form=>{
+ if(form.hasAttribute('data-simple-enquiry')){
+  const errorBox=form.querySelector('.form-error');
+  form.addEventListener('input',()=>{errorBox.textContent='';for(const input of form.querySelectorAll('[aria-invalid]'))input.removeAttribute('aria-invalid');});
+  form.addEventListener('submit',event=>{
+   event.preventDefault();const data=Object.fromEntries(new FormData(form));const errors=validateEnquiry(data);
+   if(!String(data.name||'').trim())errors.unshift({field:'name',message:'Укажите имя.'});
+   if(errors.length){errorBox.textContent=errors.map(e=>e.message).join(' ');for(const error of errors)form.elements.namedItem(error.field)?.setAttribute('aria-invalid','true');form.elements.namedItem(errors[0].field)?.focus();return;}
+   window.open(buildTelegramUrl(data),'_blank','noopener,noreferrer');
+  });
+  form.querySelector('[type=submit]').disabled=false;return;
+ }
  const date=form.elements.namedItem('date');if(date)date.min=moscowToday();
  form.addEventListener('input',()=>{form.querySelector('.enquiry-result').hidden=true;form.querySelector('.form-error').textContent='';for(const input of form.querySelectorAll('[aria-invalid]'))input.removeAttribute('aria-invalid');});
  form.addEventListener('submit',event=>{
