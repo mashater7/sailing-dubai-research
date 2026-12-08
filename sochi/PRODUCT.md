@@ -40,3 +40,10 @@ The fixed navigation is 88px on desktop and 80px on phones, transparent over her
 
 
 The two independent navy invitations keep «Проведём этот день в море.» and now use «Подскажем свободное время и поможем выбрать прогулку.» without repeated locality. Their native summary is «Узнать свободные даты»: desktop keeps the circle, phone uses a full-width 56px pill. Initially each form shows only format, date and required phone. Name, guest count and 500-character message stay inside native details «Добавить детали (необязательно)» in the same form; FormData, validation and guest-sent Telegram draft behavior are unchanged. Header «Узнать даты» links to ./#reserve-form with data-open-booking; safe URL handling opens the same-page native disclosure on the first click. Neither delivery nor reservation is automatic. Existing unique reserve/reserve-form/home-reserve-form and reserve-repeat/reserve-repeat-form/home-reserve-repeat-form chains and layout positions remain.
+
+
+## Главная — правки 8 декабря 2026
+
+Эта редакция заменяет прежние описания главной ниже: единый Onest для всех её заголовков и названий яхт; карточки направлений целиком кликабельны, без вложенных плашек «О рыбалке» и аналогов. Фотографии впечатлений и видеоотзывы сохранены. Между фотоблоком записи и заголовком флота — 112px на компьютере и 72px на телефоне. Три шага записи раскрываются нативно, доступны с клавиатуры и без JS; действия ведут к форме, звонку и контактам. Ссылки на площадки отзывов текстовые, без обводок. После FAQ — контакты и карта Яндекса организации 66003105146. Адрес сверён с карточкой организации 8 декабря: Голубая улица, 1А, Сириус. Номер причала не обещается из-за расхождения источников; точку согласует менеджер.
+
+SEO главной: описательный title и description, один H1, сохранены ссылки на пять услуг и страницы флота. Это прежнее предпросмотровое размещение: noindex/nofollow и Disallow остаются до коммерческого запуска. Заявка по-прежнему только подготавливает Telegram-сообщение. Свежая проверка: node github-publication/scripts/homepage-revision-check.mjs; размеры 1440/768/390/320, клавиатура, форма, галереи, FAQ, отсутствие горизонтального переполнения.

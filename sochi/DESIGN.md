@@ -200,3 +200,10 @@ The #booking guide repeats the original 5% compass behind its heading and three 
 
 
 **Official review widget:** The section heading is «Отзывы». The actual official Yandex iframe loads lazily from https://yandex.ru/maps-reviews-widget/66003105146?comments at 560px high; Yandex controls its contents. No locally curated three-quote selection or copied aggregate rating remains. Visible native external links lead to the own Yandex organisation 66003105146, Sputnik profile 364014 and Tripster Adler experience 35989, plus a Yandex fallback below the frame. Tripster guide 770433 mixes Dubai and is not used as the review destination. Source: build-reviews.mjs and assets/reviews-widget.css. Its CSS is assets/reviews-widget.css; frame max-width760px and height560px. The visible external fallback remains available without relying on iframe contents.
+
+
+## Главная — правки 8 декабря 2026
+
+Эта редакция заменяет прежние описания главной ниже: единый Onest для всех её заголовков и названий яхт; карточки направлений целиком кликабельны, без вложенных плашек «О рыбалке» и аналогов. Фотографии впечатлений и видеоотзывы сохранены. Между фотоблоком записи и заголовком флота — 112px на компьютере и 72px на телефоне. Три шага записи раскрываются нативно, доступны с клавиатуры и без JS; действия ведут к форме, звонку и контактам. Ссылки на площадки отзывов текстовые, без обводок. После FAQ — контакты и карта Яндекса организации 66003105146. Адрес сверён с карточкой организации 8 декабря: Голубая улица, 1А, Сириус. Номер причала не обещается из-за расхождения источников; точку согласует менеджер.
+
+SEO главной: описательный title и description, один H1, сохранены ссылки на пять услуг и страницы флота. Это прежнее предпросмотровое размещение: noindex/nofollow и Disallow остаются до коммерческого запуска. Заявка по-прежнему только подготавливает Telegram-сообщение. Свежая проверка: node github-publication/scripts/homepage-revision-check.mjs; размеры 1440/768/390/320, клавиатура, форма, галереи, FAQ, отсутствие горизонтального переполнения.
