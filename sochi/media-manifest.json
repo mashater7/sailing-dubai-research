@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-07T15:07:10.496Z",
+  "compiledAt": "2026-12-09T11:42:45.307Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -400,10 +400,10 @@
     },
     {
       "file": "assets/d8ce2ef145868bca.jpg",
-      "sourceFile": "recovery/taplink/site/assets/d8ce2ef145868bca.jpg",
-      "sourceUrl": "https://taplink.st/p/3/7/c/e/64971907.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\d8ce2ef145868bca.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f2432d/",
       "sourcePage": "https://vlasovsail.com/p/f2432d/",
-      "note": "",
+      "note": "Две яхты под парусами",
       "sha256": "bf87d37ee7a5bde836b43defc2df2ad487acac8c1b8996bab38ce690c99a93ec",
       "bytes": 53048
     },
@@ -418,10 +418,10 @@
     },
     {
       "file": "assets/3ecdbe6621a38a05.jpg",
-      "sourceFile": "recovery/taplink/site/assets/3ecdbe6621a38a05.jpg",
-      "sourceUrl": "https://taplink.st/p/7/c/2/a/64971919.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\3ecdbe6621a38a05.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f2432d/",
       "sourcePage": "https://vlasovsail.com/p/f2432d/",
-      "note": "",
+      "note": "Вечер на палубе",
       "sha256": "b9930aaf45206165ffc960d854d9c80b97733290e009fdd64344b1f8e7e27348",
       "bytes": 114800
     },
@@ -436,19 +436,19 @@
     },
     {
       "file": "assets/19fda0a17f402092.jpg",
-      "sourceFile": "recovery/taplink/site/assets/19fda0a17f402092.jpg",
-      "sourceUrl": "https://taplink.st/p/c/1/1/2/66308626.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\19fda0a17f402092.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "",
+      "note": "Гость с уловом на морской рыбалке",
       "sha256": "217ee75ec4725cc5e3b45c97110c7ffe336dd8606a4cc754ff95adeff4780fa3",
       "bytes": 102059
     },
     {
       "file": "assets/3aec0b24e927364b.jpg",
-      "sourceFile": "recovery/taplink/site/assets/3aec0b24e927364b.jpg",
-      "sourceUrl": "https://taplink.st/p/1/4/7/3/66308631.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\3aec0b24e927364b.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "",
+      "note": "Поднимаем снасть с рыбой",
       "sha256": "915641bf6758424b71c863fa21318844280fb9d048606914b6128f3df8ae58e7",
       "bytes": 36591
     },
@@ -463,19 +463,19 @@
     },
     {
       "file": "assets/82b1e03599bf3a63.jpg",
-      "sourceFile": "recovery\\taplink\\site\\assets\\82b1e03599bf3a63.jpg",
-      "sourceUrl": "https://taplink.st/p/8/2/5/0/66308641.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\82b1e03599bf3a63.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "Семья на рыбалке: взрослый слева, улыбающаяся женщина с удочкой и маленький ребёнок справа; море и горы. Поднятого паруса в кадре нет.",
+      "note": "Морская рыбалка с близкими",
       "sha256": "6bb8b0e1af61818355120eed2bd797a98f4f0f03354a6b2d14ecb8eb69dced81",
       "bytes": 150687
     },
     {
       "file": "assets/e9c1e4e423f47f31.jpg",
-      "sourceFile": "recovery/taplink/site/assets/e9c1e4e423f47f31.jpg",
-      "sourceUrl": "https://taplink.st/p/3/9/6/1/64965676.jpg?0",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\e9c1e4e423f47f31.jpg",
+      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "",
+      "note": "Пойманная рыба крупным планом",
       "sha256": "4f21cd2c9dabd2da66f86b4d5d0036de0428e2bd21972d582568f8db24bee5c7",
       "bytes": 64654
     },
@@ -550,6 +550,105 @@
       "note": "Девушка в шляпе сидит на палубе с фотоаппаратом; за ней раскрытый парус, море и берег. Голова целиком в исходнике.",
       "sha256": "925d9f8383553cea75bc721ba393997345f34396f82a2df48d92b04f7f74a0c8",
       "bytes": 92955
+    },
+    {
+      "file": "assets/walk-sunset-178.mp4",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-sunset-178.mp4",
+      "sourceUrl": "https://t.me/vlasovsailfamily/178",
+      "sourcePage": "https://t.me/vlasovsailfamily/178",
+      "note": "Закат с палубы парусной яхты",
+      "sha256": "aeef5ef40491974b714f4f4085e5dda721bb7a52030357df2793d7a48bbf5502",
+      "bytes": 4949505
+    },
+    {
+      "file": "assets/walk-sunset-178.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-sunset-178.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/178",
+      "sourcePage": "https://t.me/vlasovsailfamily/178",
+      "note": "Закат с палубы парусной яхты",
+      "sha256": "670867685b5da5b85ed0ab1fee7bd6b58b914239e6d1cf9bb6835071027320bb",
+      "bytes": 93384
+    },
+    {
+      "file": "assets/walk-dolphins-179.mp4",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-179.mp4",
+      "sourceUrl": "https://t.me/vlasovsailfamily/179",
+      "sourcePage": "https://t.me/vlasovsailfamily/179",
+      "note": "Афалины рядом с бортом",
+      "sha256": "9d4e8b733ab8cf052a96e585cbd712c37c7be2bd0e1b57de7dbba82b9543242d",
+      "bytes": 4901519
+    },
+    {
+      "file": "assets/walk-dolphins-179.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-179.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/179",
+      "sourcePage": "https://t.me/vlasovsailfamily/179",
+      "note": "Афалины рядом с бортом",
+      "sha256": "d9f555efbcc8576fc3afe62c32b8e89ccfe9f7b2acc81f6f1d588c5fa92a1508",
+      "bytes": 51279
+    },
+    {
+      "file": "assets/walk-dolphins-146.mp4",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-146.mp4",
+      "sourceUrl": "https://t.me/vlasovsailfamily/146",
+      "sourcePage": "https://t.me/vlasovsailfamily/146",
+      "note": "Дельфины, гости и вечернее море",
+      "sha256": "9ab867d44136325d3b81812bc6c0c5deadaee450757b5c7ef69dbe66e0d944b6",
+      "bytes": 12351979
+    },
+    {
+      "file": "assets/walk-dolphins-146.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-146.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/146",
+      "sourcePage": "https://t.me/vlasovsailfamily/146",
+      "note": "Дельфины, гости и вечернее море",
+      "sha256": "b22162a0d42030692e457e84ca3b2f4747c722787ebf127ce21e07b4c9f34ebd",
+      "bytes": 99981
+    },
+    {
+      "file": "assets/walk-photo-102.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-photo-102.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/102",
+      "sourcePage": "https://t.me/vlasovsailfamily/102",
+      "note": "Парусные яхты в мягком вечернем свете",
+      "sha256": "9c24a71e72e30da88a16b2b32dc507d4bf66a94a327d0f9db79176d08eb936f7",
+      "bytes": 72298
+    },
+    {
+      "file": "assets/fishing-93-a.mp4",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-a.mp4",
+      "sourceUrl": "https://t.me/vlasovsailfamily/93",
+      "sourcePage": "https://t.me/vlasovsailfamily/93",
+      "note": "На рыбалке: удочки, гости и свежий улов",
+      "sha256": "d0b1d5defe2f3f6aa3ecda1e8c39fc319067354a77bd07fd3de1387f080f2dec",
+      "bytes": 2430001
+    },
+    {
+      "file": "assets/fishing-93-a.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-a.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/93",
+      "sourcePage": "https://t.me/vlasovsailfamily/93",
+      "note": "На рыбалке: удочки, гости и свежий улов",
+      "sha256": "0d86604878ff4b02cd5accee1b6c329ad68ddbf305fde9d7aad81911b96ebd26",
+      "bytes": 27438
+    },
+    {
+      "file": "assets/fishing-93-b.mp4",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-b.mp4",
+      "sourceUrl": "https://t.me/vlasovsailfamily/93",
+      "sourcePage": "https://t.me/vlasovsailfamily/93",
+      "note": "Рыба на поднятой снасти",
+      "sha256": "116a4ad4b0dd9d11aed37b6894896aa8ead5b66687c9ec4f70106c01d7e8673a",
+      "bytes": 1980491
+    },
+    {
+      "file": "assets/fishing-93-b.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-b.jpg",
+      "sourceUrl": "https://t.me/vlasovsailfamily/93",
+      "sourcePage": "https://t.me/vlasovsailfamily/93",
+      "note": "Рыба на поднятой снасти",
+      "sha256": "360ec04d10b0642367b0de1f2e5ff0c561a6a1617c60f2ad27416fc757db2a06",
+      "bytes": 100277
     },
     {
       "file": "assets/pappas-sailboat.svg",

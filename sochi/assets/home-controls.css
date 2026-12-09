@@ -136,3 +136,10 @@ body.air-page{--home-heading:400 clamp(44px,4.4vw,66px)/1.05 Oranienbaum,Georgia
  .home-contacts-map,.home-contacts-map iframe{min-height:360px;height:360px}
 }
 @media(max-width:360px){.air-page #choose h3{font-size:36px}}
+
+/* External review destinations: one native link, a readable action and arrow. */
+.air-page .reviews-platforms{gap:16px}
+.air-page .reviews-platforms a.review-platform{display:flex;flex:1 1 220px;align-items:center;justify-content:space-between;gap:24px;min-height:88px;padding:18px 22px;border:1px solid var(--ui-edge);border-radius:8px;background:#fff;font:500 18px/1.4 Onest,Arial,sans-serif;text-decoration:none}
+.air-page .reviews-platforms a.review-platform:hover{border-color:var(--action);background:#f5f7fc}
+.air-page .editorial-booking.photo-enquiry h2{font:var(--home-heading)}
+@media(max-width:760px){.air-page .reviews-platforms a.review-platform{flex-basis:100%;min-height:76px;padding:14px 18px;font-size:17px}}

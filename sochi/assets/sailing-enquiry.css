@@ -1,46 +1,38 @@
-/* Only the two visible enquiry sections on the sailing-walk page. */
-.sailing-enquiry{--sailing-ink:#142733;--sailing-paper:#fff;--sailing-soft:#d8e2e7;--sailing-line:#8b9da8;--sailing-error:#ffcbc5;position:relative;isolation:isolate;width:100%;max-width:none;margin:0;padding:64px 0;background:var(--sailing-ink);color:var(--sailing-paper);font-family:Onest,Arial,sans-serif;scroll-margin-top:100px}
+/* Full photograph, two fields: shared only by the walk and fishing invitations. */
+.sailing-enquiry{--sailing-ink:#142733;--sailing-white:#fff;position:relative;isolation:isolate;display:flex;align-items:center;width:100%;max-width:none;min-height:540px;margin:0;padding:56px 0;background:#176b72;color:var(--sailing-white);font-family:Onest,Arial,sans-serif;scroll-margin-top:100px}
 .sailing-enquiry *{box-sizing:border-box}
-.sailing-enquiry .sailing-enquiry-media{position:absolute;z-index:-1;inset:0 50% 0 0;overflow:hidden}
-.sailing-enquiry .sailing-enquiry-media:after{content:"";position:absolute;inset:0;background:rgba(5,23,32,.62)}
-.sailing-enquiry .sailing-enquiry-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:37% 66%}
-.sailing-enquiry--late .sailing-enquiry-media img{object-position:50% 64%}
-.sailing-enquiry--late .sailing-enquiry-media:after{background:rgba(5,23,32,.62)}
-.sailing-enquiry .sailing-enquiry-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(48px,7.5vw,120px);width:min(1320px,calc(100% - 80px));margin-inline:auto;min-width:0}
-.sailing-enquiry .sailing-enquiry-intro{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start;padding-block:8px;min-width:0}
-.sailing-enquiry .sailing-enquiry-kicker{margin:0 0 26px;font:400 12px/1.5 Onest,Arial,sans-serif;letter-spacing:.075em;text-transform:uppercase;color:var(--sailing-paper)}
-.sailing-enquiry h2{margin:0;font:400 clamp(48px,5.3vw,82px)/.98 Oranienbaum,Georgia,serif;letter-spacing:-.025em;color:var(--sailing-paper);text-wrap:balance}
-.sailing-enquiry .sailing-enquiry-lead{max-width:32ch;margin:auto 0 0;padding-top:40px;color:var(--sailing-paper);font:400 16px/1.65 Onest,Arial,sans-serif}
-.sailing-enquiry .sailing-enquiry-form{min-width:0;margin:0;padding:0;border:0;background:none;box-shadow:none;color:var(--sailing-paper)}
-.sailing-enquiry .sailing-enquiry-required{margin:0 0 22px;color:var(--sailing-soft);font-size:12px;line-height:1.6}
-.sailing-enquiry .sailing-enquiry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}
+.sailing-enquiry .sailing-enquiry-media{position:absolute;z-index:-2;inset:0;overflow:hidden}
+.sailing-enquiry .sailing-enquiry-media img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 63%}
+.sailing-enquiry:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,25,34,.48) 0% 35%,rgba(4,25,34,.12) 46% 54%,rgba(4,25,34,.64) 68% 100%),linear-gradient(180deg,rgba(4,25,34,.16),transparent 46%,rgba(4,25,34,.2))}
+.sailing-enquiry--late .sailing-enquiry-media img{object-position:50% 57%}
+.sailing-enquiry--fishing .sailing-enquiry-media img{object-position:50% 12%}
+.sailing-enquiry--fishing.sailing-enquiry--late .sailing-enquiry-media img{object-position:50% 45%}
+.sailing-enquiry .sailing-enquiry-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);align-items:start;gap:64px;width:min(1320px,calc(100% - 80px));min-width:0;margin-inline:auto;min-height:360px}
+.sailing-enquiry h2{margin:0;max-width:12ch;color:var(--sailing-white);font:400 clamp(54px,5.6vw,86px)/.98 Oranienbaum,Georgia,serif;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 2px 22px #03192355}
+.sailing-enquiry .sailing-enquiry-form{align-self:end;min-width:0;margin:0;padding:0;border:0;background:none;box-shadow:none;color:var(--sailing-white)}
+.sailing-enquiry .sailing-enquiry-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .sailing-enquiry .sailing-enquiry-field{min-width:0}
-.sailing-enquiry .sailing-enquiry-field label{display:block;margin:0 0 8px;color:var(--sailing-paper);font:400 13px/1.5 Onest,Arial,sans-serif}
-.sailing-enquiry .sailing-enquiry-field label span{margin-left:5px;color:var(--sailing-soft);font-size:11px}
-.sailing-enquiry .sailing-enquiry-field :is(input,select){display:block;width:100%;max-width:100%;min-width:0;min-height:52px;padding:12px 13px;border:1px solid var(--sailing-line);border-radius:3px;background:#1b3341;color:var(--sailing-paper);font:400 16px/1.5 Onest,Arial,sans-serif;box-shadow:none;color-scheme:dark;letter-spacing:0;transition:border-color .18s,background-color .18s}
-.sailing-enquiry .sailing-enquiry-field select{cursor:pointer}
-.sailing-enquiry .sailing-enquiry-field input::placeholder{color:#bdcbd3;opacity:1}
-.sailing-enquiry .sailing-enquiry-field :is(input,select):hover{border-color:#d8e2e7}
-.sailing-enquiry .sailing-enquiry-field :is(input,select):focus{border-color:#fff;background:#234252}
-.sailing-enquiry .sailing-enquiry-field [aria-invalid=true]{border-color:var(--sailing-error)}
-.sailing-enquiry .sailing-enquiry-error{margin:7px 0 0;color:var(--sailing-error);font-size:12px;line-height:1.5}
+.sailing-enquiry .sailing-enquiry-field label{display:block;margin:0 0 7px;color:var(--sailing-white);font:500 14px/1.5 Onest,Arial,sans-serif;text-shadow:0 1px 8px #031923b3}
+.sailing-enquiry .sailing-enquiry-field input{display:block;width:100%;max-width:100%;min-width:0;height:52px;min-height:52px;padding:12px 14px;border:1px solid #fff;border-radius:5px;background:#fffffff5;color:var(--sailing-ink);font:400 16px/1.5 Onest,Arial,sans-serif;box-shadow:none;color-scheme:light;letter-spacing:0;transition:background-color .18s,border-color .18s}
+.sailing-enquiry .sailing-enquiry-field input::placeholder{color:#526571;opacity:1}
+.sailing-enquiry .sailing-enquiry-field input:hover{background:#fff;border-color:#c1dce4}
+.sailing-enquiry .sailing-enquiry-field input:focus{background:#fff;border-color:var(--sailing-ink)}
+.sailing-enquiry .sailing-enquiry-field [aria-invalid=true]{border:2px solid #a11d2f;padding:11px 13px}
+.sailing-enquiry .sailing-enquiry-error{margin:6px 0 0;padding:6px 9px;background:#fff;color:#8e1d2d;border-radius:3px;font:400 12px/1.5 Onest,Arial,sans-serif}
 .sailing-enquiry .sailing-enquiry-error:empty,.sailing-enquiry .sailing-enquiry-feedback:empty{display:none}
-.sailing-enquiry .sailing-enquiry-feedback{margin:18px 0 0;color:var(--sailing-paper);font-size:13px;line-height:1.6}
-.sailing-enquiry .sailing-enquiry-submit,.sailing-enquiry .sailing-enquiry-open{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;max-width:100%;min-height:56px;padding:15px 23px;border:1px solid var(--sailing-paper);border-radius:999px;margin:28px 0 0;background:var(--sailing-paper);color:var(--sailing-ink);font:500 15px/1.45 Onest,Arial,sans-serif;text-align:left;text-decoration:none;cursor:pointer;box-shadow:none;transition:background-color .18s,color .18s;touch-action:manipulation}
+.sailing-enquiry .sailing-enquiry-submit{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;max-width:100%;min-height:54px;padding:14px 21px;margin:24px 0 0;border:1px solid var(--sailing-white);border-radius:999px;background:var(--sailing-white);color:var(--sailing-ink);font:500 15px/1.45 Onest,Arial,sans-serif;text-align:left;cursor:pointer;box-shadow:none;transition:background-color .18s,color .18s;touch-action:manipulation}
 .sailing-enquiry .sailing-enquiry-submit svg{flex:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5}
-.sailing-enquiry .sailing-enquiry-submit:hover,.sailing-enquiry .sailing-enquiry-open:hover{background:#dce8ee;border-color:#dce8ee;color:var(--sailing-ink)}
-.sailing-enquiry .sailing-enquiry-submit:active,.sailing-enquiry .sailing-enquiry-open:active{background:#c2d6e1}
+.sailing-enquiry .sailing-enquiry-submit:hover{background:#dcebf0;border-color:#dcebf0;color:var(--sailing-ink)}
+.sailing-enquiry .sailing-enquiry-submit:active{background:#bed9e3}
 .sailing-enquiry .sailing-enquiry-submit:disabled{opacity:.6;cursor:default}
-.sailing-enquiry .sailing-enquiry-note{margin:17px 0 0;font:400 12px/1.7 Onest,Arial,sans-serif;color:var(--sailing-soft);max-width:58ch}
-.sailing-enquiry .sailing-enquiry-result{margin-top:25px;padding-top:20px;border-top:1px solid var(--sailing-line)}
-.sailing-enquiry .sailing-enquiry-result[hidden]{display:none}
-.sailing-enquiry .sailing-enquiry-result>p{margin:0;font-size:13px;line-height:1.5;color:var(--sailing-soft)}
-.sailing-enquiry .sailing-enquiry-result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.65 Onest,Arial,sans-serif;margin:14px 0 0;color:var(--sailing-paper)}
-.sailing-enquiry .sailing-enquiry-open{margin-top:18px;border-color:var(--sailing-line);background:transparent;color:var(--sailing-paper);font-size:13px;min-height:48px}
-.sailing-enquiry .sailing-enquiry-fallback{margin:20px 0 0;font-size:14px;line-height:1.7}
-.sailing-enquiry .sailing-enquiry-fallback a{color:inherit;text-decoration:underline;text-underline-offset:4px}
-.sailing-enquiry :is(a,button,input,select):focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media(max-width:1050px){.sailing-enquiry .sailing-enquiry-inner{width:calc(100% - 64px);gap:64px}.sailing-enquiry .sailing-enquiry-grid{gap:20px 16px}.sailing-enquiry h2{font-size:clamp(48px,6vw,68px)}}
-@media(max-width:760px){.sailing-enquiry{padding:0 0 36px;scroll-margin-top:88px}.sailing-enquiry .sailing-enquiry-inner{display:block;width:calc(100% - 40px)}.sailing-enquiry .sailing-enquiry-media{inset:0 0 auto;height:300px}.sailing-enquiry .sailing-enquiry-media img{object-position:38% 63%}.sailing-enquiry--late .sailing-enquiry-media img{object-position:50% 55%}.sailing-enquiry .sailing-enquiry-intro{min-height:300px;display:block;padding:30px 0 28px}.sailing-enquiry .sailing-enquiry-kicker{font-size:11px;margin-bottom:20px}.sailing-enquiry h2{font-size:48px}.sailing-enquiry .sailing-enquiry-lead{margin:0;padding-top:20px;max-width:36ch;font-size:14px;line-height:1.6}.sailing-enquiry .sailing-enquiry-form{padding-top:30px}.sailing-enquiry .sailing-enquiry-required{margin-bottom:20px}.sailing-enquiry .sailing-enquiry-grid{gap:20px}.sailing-enquiry .sailing-enquiry-field :is(input,select){min-height:52px}.sailing-enquiry .sailing-enquiry-submit{padding:15px 20px;margin-top:24px}.sailing-enquiry .sailing-enquiry-note{font-size:12px}.sailing-enquiry .sailing-enquiry-open{padding-inline:18px}}
-@media(max-width:480px){.sailing-enquiry .sailing-enquiry-grid{grid-template-columns:minmax(0,1fr)}.sailing-enquiry .sailing-enquiry-inner{width:calc(100% - 36px)}.sailing-enquiry h2{font-size:46px}.sailing-enquiry .sailing-enquiry-intro{padding-block:28px 24px}.sailing-enquiry .sailing-enquiry-media,.sailing-enquiry .sailing-enquiry-intro{min-height:300px}.sailing-enquiry .sailing-enquiry-submit{font-size:14px;gap:12px;padding-inline:18px}}
+.sailing-enquiry .sailing-enquiry-note{margin:12px 0 0;font:400 12px/1.5 Onest,Arial,sans-serif;color:var(--sailing-white);text-shadow:0 1px 8px #031923b3}
+.sailing-enquiry .sailing-enquiry-feedback{margin:14px 0 0;font:400 13px/1.55 Onest,Arial,sans-serif;color:#fff;text-shadow:0 1px 8px #031923b3}
+.sailing-enquiry .sailing-enquiry-reopen{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:#fff;font:500 13px/1.5 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;text-shadow:0 1px 8px #031923b3}
+.sailing-enquiry .sailing-enquiry-reopen[hidden]{display:none}
+.sailing-enquiry .sailing-enquiry-fallback{margin:16px 0 0;color:#fff;font-size:14px;line-height:1.7}
+.sailing-enquiry .sailing-enquiry-fallback a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:4px;text-shadow:0 1px 8px #031923b3}
+.sailing-enquiry :is(a,button,input):focus-visible{outline:3px solid #fff;outline-offset:4px;box-shadow:0 0 0 6px #142733}
+@media(max-width:1050px){.sailing-enquiry .sailing-enquiry-inner{width:calc(100% - 64px);grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:40px}.sailing-enquiry h2{font-size:clamp(50px,6vw,68px)}}
+@media(max-width:760px){.sailing-enquiry{min-height:640px;padding:32px 0;scroll-margin-top:88px}.sailing-enquiry .sailing-enquiry-inner{display:flex;flex-direction:column;justify-content:space-between;gap:140px;min-height:576px;width:calc(100% - 40px)}.sailing-enquiry h2{font-size:54px;max-width:12ch}.sailing-enquiry .sailing-enquiry-form{align-self:stretch;width:100%;max-width:420px;margin-left:auto}.sailing-enquiry .sailing-enquiry-media img{object-position:88% 60%}.sailing-enquiry--late .sailing-enquiry-media img{object-position:43% 55%}.sailing-enquiry--fishing .sailing-enquiry-media img{object-position:38% 37%}.sailing-enquiry--fishing.sailing-enquiry--late .sailing-enquiry-media img{object-position:40% 48%}.sailing-enquiry:before{background:linear-gradient(180deg,rgba(4,25,34,.48) 0% 24%,rgba(4,25,34,.12) 32% 40%,rgba(4,25,34,.62) 52% 100%)}.sailing-enquiry .sailing-enquiry-grid{gap:16px}.sailing-enquiry .sailing-enquiry-submit{margin-top:22px}}
+@media(max-width:380px){.sailing-enquiry .sailing-enquiry-inner{width:calc(100% - 36px)}.sailing-enquiry h2{font-size:48px}.sailing-enquiry .sailing-enquiry-submit{padding-inline:18px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){.sailing-enquiry *{transition:none!important;scroll-behavior:auto}}
