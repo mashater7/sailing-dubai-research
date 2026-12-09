@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-09T22:50:31.249Z",
+  "compiledAt": "2026-12-09T23:03:42.558Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -1015,8 +1015,26 @@
       "sourceUrl": null,
       "sourcePage": null,
       "note": "Декоративный линейный рисунок тунца, создан для второго блока страницы рыбалки по запросу владельца; не фотография улова.",
-      "sha256": "4fa37e369b2166fce293bd20477bc282525663dff0e2e9bf2db1acdf2e919225",
+      "sha256": "f2cb56ebf6f81e9289b5edc750e0faa1c6c5f512b0d984de35ece8d73bc8e691",
       "bytes": 1627
+    },
+    {
+      "file": "assets/service-sailboat.svg",
+      "sourceFile": "github-publication/repository/sochi/assets/service-sailboat.svg",
+      "sourceUrl": null,
+      "sourcePage": "https://www.pappasbros.gr/",
+      "note": "Линейная яхта из существующей Pappas-иллюстрации; для блока прогулок усилены контуры по образцу компаса, исходная галерейная иллюстрация сохранена отдельно.",
+      "sha256": "31c88cd63f0c4d8c3a7652c490d73a82e1425df8c03a5ca73753e227eda8332b",
+      "bytes": 141520
+    },
+    {
+      "file": "assets/home-hero-restored.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 чёткость и линии/home-hero-restored.jpg",
+      "sourceUrl": null,
+      "sourcePage": "https://taplink.st/p/2/4/2/1/64971911.jpg?0",
+      "note": "По запросу владельца повышена чёткость главного фото через ImageGen. Источник 959×959, композиция сохранена; это обработанная версия, не найденный камерный оригинал.",
+      "sha256": "f357556570b06ff9f13afc6d46501ac3a4f883a83348629fd6d47eb77b6f7b8b",
+      "bytes": 482360
     },
     {
       "file": "assets/pappas-sailboat.svg",
