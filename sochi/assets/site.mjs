@@ -5,7 +5,7 @@ import {initMotion} from './interface-motion.mjs?v=20261207-scroll';
 import {initMediaGalleries} from './media-gallery.mjs?v=20261207-owner-videos';
 import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs?v=20261209-booking';
 import {initEditorial} from './editorial.mjs?v=20261207-layout';
-import {initScrollCollections} from './scroll-collections.mjs?v=20261207-scroll';
+import {initScrollCollections} from './scroll-collections.mjs?v=20261210-shared-hero';
 initProgrammePicker();
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
 const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
