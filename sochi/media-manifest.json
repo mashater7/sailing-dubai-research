@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-09T11:42:45.307Z",
+  "compiledAt": "2026-12-09T20:49:32.993Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -400,10 +400,10 @@
     },
     {
       "file": "assets/d8ce2ef145868bca.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\d8ce2ef145868bca.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f2432d/",
+      "sourceFile": "recovery/taplink/site/assets/d8ce2ef145868bca.jpg",
+      "sourceUrl": "https://taplink.st/p/3/7/c/e/64971907.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f2432d/",
-      "note": "Две яхты под парусами",
+      "note": "",
       "sha256": "bf87d37ee7a5bde836b43defc2df2ad487acac8c1b8996bab38ce690c99a93ec",
       "bytes": 53048
     },
@@ -418,10 +418,10 @@
     },
     {
       "file": "assets/3ecdbe6621a38a05.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\3ecdbe6621a38a05.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f2432d/",
+      "sourceFile": "recovery/taplink/site/assets/3ecdbe6621a38a05.jpg",
+      "sourceUrl": "https://taplink.st/p/7/c/2/a/64971919.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f2432d/",
-      "note": "Вечер на палубе",
+      "note": "",
       "sha256": "b9930aaf45206165ffc960d854d9c80b97733290e009fdd64344b1f8e7e27348",
       "bytes": 114800
     },
@@ -489,13 +489,174 @@
       "bytes": 193796
     },
     {
-      "file": "assets/ec41d753d0ab2ea7.jpg",
-      "sourceFile": "recovery/taplink/site/assets/ec41d753d0ab2ea7.jpg",
-      "sourceUrl": "https://taplink.st/p/f/1/6/b/67037873.jpg?0",
+      "file": "assets/alysia-0O4A7656.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/alysia-0O4A7656.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "10136b5053e7677be9bc52ea4578fc4ef99eb2b627925d631b9ba0378db638b6",
+      "bytes": 304512
+    },
+    {
+      "file": "assets/alysia-0O4A7658.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\alysia-0O4A7658.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "Летняя прогулка на Алисии",
+      "sha256": "60e687fcd60d9f094bb735343e708fa4f737de03ea04e0b9b9d25d66fdb07c27",
+      "bytes": 276758
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-30.jpg",
+      "sourceFile": "Алисиа/photo_2026-11-13_12-23-30.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "53c8ebf97aeb54ccd6881a81262204d26d8e8af8f0db17c3b0e102431b28f93b",
+      "bytes": 140850
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-31.jpg",
+      "sourceFile": "Алисиа/photo_2026-11-13_12-23-31.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "9716f3afafbbd0a11532c60f22f3092061f71d8fa5888d48a0ef223bf6e02ed0",
+      "bytes": 151705
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-33.jpg",
+      "sourceFile": "Алисиа/photo_2026-11-13_12-23-33.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "819d9886b5211d635617e774c5f9014d12a56f09fa9c9b5b170660fa75ebb6f0",
+      "bytes": 140068
+    },
+    {
+      "file": "assets/arabella-0O4A0915.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/arabella-0O4A0915.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "d6bcacb6fbb81ca24ec94c6982c76f28140130c69cac4bdb6f2a0530bad43c36",
+      "bytes": 260626
+    },
+    {
+      "file": "assets/arabella-0O4A0922.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\arabella-0O4A0922.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "Вдвоём на Арабелле",
+      "sha256": "f6d3f62d764fef7445e665895f38d43c3b10a997d9b1fd480082c4d0649b031e",
+      "bytes": 282033
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-27.jpg",
+      "sourceFile": "Шэдоу/photo_2026-11-13_12-23-27.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "37629e9d1867941969b0c76e38936f89983e2d13e5fdf85bb4fbaba5fc8985d1",
+      "bytes": 140874
+    },
+    {
+      "file": "assets/shadow-0O4A0796.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/shadow-0O4A0796.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "8889b9b799dbc26abe6bde19575bf33985e8045b6d8bec0c70eea96340ff6a85",
+      "bytes": 318559
+    },
+    {
+      "file": "assets/shadow-0O4A0828.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/shadow-0O4A0828.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "6342d7d470204838af20d72b0e1c49661aa915b648bdaac03e799aa02592d2a2",
+      "bytes": 248233
+    },
+    {
+      "file": "assets/photo_2026-08-01_00-22-43.jpg",
+      "sourceFile": "DragonFly/photo_2026-08-01_00-22-43.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "f12c129c9298403cb0b28128a080fdce8be2fe0c615fc666fc98d3477f7122ff",
+      "bytes": 114818
+    },
+    {
+      "file": "assets/photo_2026-08-01_00-25-47.jpg",
+      "sourceFile": "DragonFly/photo_2026-08-01_00-25-47.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "6baede149254b79f876248d23aa30a7bc273b8d3e72cf06224ec1076da17c438",
+      "bytes": 146240
+    },
+    {
+      "file": "assets/grandezza-0O4A7801.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/grandezza-0O4A7801.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "9279ce31b68a2659826cd8b074679abf96d42f9cfe3d6814b77eae64c161f136",
+      "bytes": 302527
+    },
+    {
+      "file": "assets/grandezza-0O4A7785.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/grandezza-0O4A7785.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "8123face9c789d4e666c16ea8d921c70f8f48f3dc2420f459d1a5acb515ea2d1",
+      "bytes": 264911
+    },
+    {
+      "file": "assets/kaisa-0O4A0727.jpg",
+      "sourceFile": "github-publication\\repository\\sochi\\assets\\kaisa-0O4A0727.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "Каиса под парусом",
+      "sha256": "dd8743f8db019b89e8788f914b48a25cb9a11e1c592b8ae1a679f9884447225f",
+      "bytes": 341906
+    },
+    {
+      "file": "assets/kaisa-0O4A9203.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/kaisa-0O4A9203.jpg",
+      "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
+      "note": "",
+      "sha256": "a698a477e33534f0fed315ad159019b9e5930f78b6c961766cf608c04b465059",
+      "bytes": 317423
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-29.jpg",
+      "sourceFile": "Каиса/photo_2026-11-13_12-23-29.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "a9e7523f1bc6a252549f50f430c5233f430beeac2a3f7ce1d9a54aa945b24765",
+      "bytes": 131003
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-23-40.jpg",
+      "sourceFile": "Каиса/photo_2026-11-13_12-23-40.jpg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "",
+      "sha256": "10728d8ac75a62dc4440fb9cc31e11f3f190cf7d51f0a2ff747d028c9f476dfc",
+      "bytes": 114780
+    },
+    {
+      "file": "assets/photo_2026-11-13_12-25-39.jpg",
+      "sourceFile": "гидроцикл/photo_2026-11-13_12-25-39.jpg",
       "sourcePage": "https://vlasovsail.com/p/1000599/",
       "note": "Фото из отдельной собственной карточки гидроцикла.",
-      "sha256": "bff2f6169ef2fc0b8a240f94945b3b9d5c84ae2218b0819289d4dd650144f19f",
-      "bytes": 144336
+      "sha256": "dd991f92b6fd6a85d2a204997808bb1ec2c89031d9a6b5fa105830c5376018b7",
+      "bytes": 160614
     },
     {
       "file": "assets/tg-8695d81eb9de4fad.mp4",
@@ -604,15 +765,6 @@
       "note": "Дельфины, гости и вечернее море",
       "sha256": "b22162a0d42030692e457e84ca3b2f4747c722787ebf127ce21e07b4c9f34ebd",
       "bytes": 99981
-    },
-    {
-      "file": "assets/walk-photo-102.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-photo-102.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/102",
-      "sourcePage": "https://t.me/vlasovsailfamily/102",
-      "note": "Парусные яхты в мягком вечернем свете",
-      "sha256": "9c24a71e72e30da88a16b2b32dc507d4bf66a94a327d0f9db79176d08eb936f7",
-      "bytes": 72298
     },
     {
       "file": "assets/fishing-93-a.mp4",

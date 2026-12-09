@@ -1,6 +1,9 @@
 /* December 9: the owner's corrections, shared with the home visual language. */
 .air-page #fleet{position:relative;isolation:isolate}
 .air-page #fleet::before{content:"";position:absolute;inset:0 -24px;z-index:-1;background:url('./pappas-compass.svg') right top/680px auto no-repeat;pointer-events:none;opacity:.8}
+.home-contacts-copy{position:relative;isolation:isolate;overflow:clip}
+.home-contacts-copy> :not(.home-contacts-sailboat){position:relative;z-index:1}
+.home-contacts-sailboat{position:absolute;pointer-events:none;right:-40px;bottom:-100px;width:320px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.5}
 .reviews-platforms{display:flex;flex-wrap:wrap;gap:16px}
 .reviews-platforms .review-platform{display:flex;flex:1 1 220px;align-items:center;justify-content:space-between;gap:28px;min-height:88px;padding:18px 22px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font:500 18px/1.4 Onest,Arial,sans-serif;transition:background-color 160ms,border-color 160ms}
 .review-platform-copy{display:flex;flex-direction:column;gap:5px}
@@ -9,9 +12,6 @@
 .reviews-platforms .review-platform:hover{border-color:var(--action);background:#f5f7fc}
 .reviews-platforms .review-platform:focus-visible{outline:3px solid var(--action);outline-offset:4px}
 .service-page .reviews-platforms .review-platform{flex-basis:100%}
-.catalog-card--placeholder .catalog-photo-title{color:var(--ink);text-shadow:none}
-.catalog-card--placeholder .catalog-photo-title:before{display:none}
-.catalog-card--placeholder .catalog-frame img{object-fit:cover}
 .service-page .hero.hero-product{min-height:650px;display:flex;align-items:center;padding:60px max(32px,calc((100vw - 1280px)/2));margin:0;width:100%;border-radius:0}
 .service-page .hero.hero-product .hero-copy{position:relative;inset:auto;max-width:1120px;width:100%;padding:0}
 .service-page .hero.hero-product h1{font:400 clamp(58px,6vw,88px)/1.02 Oranienbaum,Georgia,serif;letter-spacing:-.025em;max-width:16ch;margin:0 0 24px}
