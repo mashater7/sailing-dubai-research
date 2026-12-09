@@ -10,9 +10,8 @@
 .service-moments .media-gallery-controls button:disabled{opacity:.4}
 .service-moments .media-play{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--ink)}
 .service-moments .media-play svg{width:20px;height:20px}
-.service-progulki .service-hero{background:#0b657d}
-.service-progulki .service-hero .air-scene picture{left:auto;right:0;width:min(100vw,150svh);-webkit-mask-image:linear-gradient(90deg,transparent,#000 19%);mask-image:linear-gradient(90deg,transparent,#000 19%)}
-.service-progulki .service-hero .air-photo{object-fit:contain;object-position:right center}
+.service-progulki .service-hero::before{background:none}
+.service-progulki .service-hero .air-photo{object-position:65% bottom}
 @media(max-width:760px){
  .service-page .service-moments{padding-block:16px 48px}
  .service-moments .media-mosaic{--media-gap:6px;--media-row-height:190px}
