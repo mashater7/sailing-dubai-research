@@ -12,6 +12,8 @@ html[data-header-theme="photo"] .has-air-hero .menu-toggle{background:#fff;color
 .has-air-hero .main-nav[data-open]{background:#fff;color:var(--ink)}
 .service-hero .air-copy h1{font-family:Onest,Arial,sans-serif;font-weight:450;max-width:calc(100vw - max(32px,calc((100vw - 1280px)/2))*2)}
 .service-hero .air-location{max-width:44ch}
+.service-rybalka .service-hero .air-photo{object-position:50% 40%}
+.service-rybalka .service-hero .air-location{max-width:30ch}
 .service-hero .hero-invitation-action{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;gap:12px;height:48px;min-height:48px;max-width:calc(100% - 48px);padding:11px 20px;border:1px solid #fff;border-radius:999px;background:#fff;color:#142733;font:500 15px/24px Onest,Arial,sans-serif;text-decoration:none;white-space:nowrap;transition:background-color 160ms ease-out,transform 160ms ease-out}
 .service-hero .hero-invitation-action svg{width:20px;height:20px;flex:none}
 .service-hero .hero-invitation-action:hover{background:#e8f0f5;border-color:#e8f0f5}
@@ -33,6 +35,8 @@ html[data-header-theme="photo"] .has-air-hero .menu-toggle{background:#fff;color
  body.has-air-hero .site-header{height:80px;padding:8px 0}
  .service-hero .air-copy h1{max-width:100%}
  .service-hero .air-location{font-size:16px;line-height:1.5;max-width:36ch}
+ .service-rybalka .service-hero .air-photo{object-position:48% center}
+ .service-rybalka .service-hero .air-location{max-width:24ch}
  .service-page .section.service-summary{padding-top:40px}
  .service-summary .service-essentials{gap:28px 20px;padding-block:24px}
  .has-air-hero .service-story{padding-top:32px}
