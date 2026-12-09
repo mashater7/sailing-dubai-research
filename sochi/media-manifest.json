@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-09T21:51:28.130Z",
+  "compiledAt": "2026-12-09T22:50:31.249Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -884,31 +884,139 @@
       "bytes": 57587
     },
     {
-      "file": "assets/fishing-still-IMG_3698.jpg",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_3698.jpg",
+      "file": "assets/fishing-owner-video_2026-12-10_01-06-52.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-video_2026-12-10_01-06-52.mp4",
       "sourceUrl": null,
-      "sourcePage": "видео с рыбалки/IMG_3698.MOV",
-      "note": "Натуральный кадр видео владельца, секунда 5",
-      "sha256": "2f97a321671f9b0fae1367efbe7b6b027d9f0fdb7afd68bdb75a0f88385f24cc",
-      "bytes": 121684
+      "sourcePage": "видео с рыбалки/video_2026-12-10_01-06-52.mp4",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "885d0e8863d7f26bc2c7d394176e324a23f2bcca73db99fb477d33ea0fe3a84f",
+      "bytes": 1758046
     },
     {
-      "file": "assets/fishing-still-IMG_3735.jpg",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_3735.jpg",
+      "file": "assets/fishing-owner-video_2026-12-10_01-06-52.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-video_2026-12-10_01-06-52.jpg",
       "sourceUrl": null,
-      "sourcePage": "видео с рыбалки/IMG_3735.MOV",
-      "note": "Натуральный кадр видео владельца, секунда 8.5",
-      "sha256": "39d7dab46041a4c7fe18ad65046375bb9f593fe31cdb16f621e82ae5b267deb2",
-      "bytes": 100264
+      "sourcePage": "видео с рыбалки/video_2026-12-10_01-06-52.mp4",
+      "note": "Постер этого же ролика, секунда 1",
+      "sha256": "a9e93bbf5d798744ba909acdd664ff0c23f1a5651956dad294cc1512804abb83",
+      "bytes": 49134
     },
     {
-      "file": "assets/fishing-still-IMG_5534.jpg",
-      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_5534.jpg",
+      "file": "assets/owner-sailing-sailboat-clouds.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-sailboat-clouds.webp",
       "sourceUrl": null,
-      "sourcePage": "видео с рыбалки/IMG_5534.MOV",
-      "note": "Натуральный кадр видео владельца, секунда 19.3",
-      "sha256": "442c0d4999281c09a1c002f3668e3f1a3afc0379e5467eee442fb19455da6e1a",
-      "bytes": 79100
+      "sourcePage": "видео групповые/050d3a98-af94-4927-a21e-29f9879719fb.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "ad6f099185051f76f9164fca1d1f88f486c42c1533a03048dc960bd46a34b093",
+      "bytes": 241494
+    },
+    {
+      "file": "assets/owner-sailing-alysia-under-sail.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-alysia-under-sail.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/554ae07d-0612-4996-9004-d3b7ff7df7d5.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "63dbdf13f7cb6b47e4a430b94dd48f3a1f86b4b116c18172ebaa19c7716f877b",
+      "bytes": 206412
+    },
+    {
+      "file": "assets/owner-sailing-alysia-evening.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-alysia-evening.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/8436bad3-383a-49f3-a930-57899564f669.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "25e9580fe934db1fd1796f9c4bdabaee4d7e1bbdb4afa88102c2268791d0c3a2",
+      "bytes": 154300
+    },
+    {
+      "file": "assets/owner-sailing-swimming-stop.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-swimming-stop.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/caee154b-6527-4ddb-aece-1d9beaf92f7b.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "5b2c1558d7526b24c20f8432da126e54fe640532f8463fe27e3a126c07f8373a",
+      "bytes": 183746
+    },
+    {
+      "file": "assets/owner-sailing-family-on-deck.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-family-on-deck.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/d5014f9e-40f3-4b84-b92d-ce16bdcb590c.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "3cc1c0161b9e5ca74b9e7da58690035c55c9ed5d3a7e932c6b4f36d8ddb53bee",
+      "bytes": 276472
+    },
+    {
+      "file": "assets/owner-sailing-sailing-from-above.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-sailing-from-above.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/e3233f66-d5e0-4fea-ad68-1db49c869f22.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "76980778a33a2033f490adb530f0c8fde148ba8e8ee1af9a47fab7987f9ddc7b",
+      "bytes": 288496
+    },
+    {
+      "file": "assets/owner-sailing-feet-over-sea.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-feet-over-sea.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/e3b4668d-c94c-46ae-bfe8-8cc4996845ff.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "5b9430eae16cd7a36cd129cbd6e0df92372582de241c2ed86e4eff207c6097b1",
+      "bytes": 258712
+    },
+    {
+      "file": "assets/owner-sailing-sunset-aboard.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-sunset-aboard.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/e92d0443-feb6-472c-872c-f215ca5f6429.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "1f087204d76a267b4c4cf80f01219403906505d2d872416a0f697611d289ea53",
+      "bytes": 182256
+    },
+    {
+      "file": "assets/owner-sailing-swimming-with-friends.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-swimming-with-friends.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/ed2bb748-f676-4707-895a-1201e995e0d3.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "57741066d96a62840bb4e6d3268971a98b8bafb45e293e384141fc95b6a46ea8",
+      "bytes": 264378
+    },
+    {
+      "file": "assets/owner-arabella-under-sail.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-arabella-under-sail.webp",
+      "sourceUrl": null,
+      "sourcePage": "Арабелла/297c519f-0b7f-4258-8d81-4ffbedb3bec9.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "4f6137ab45982cae37eb79f1e4eec8a94d8a41ed298ab7232d5c885639b3181e",
+      "bytes": 139882
+    },
+    {
+      "file": "assets/owner-fishing-catch.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-fishing-catch.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/5abd7a22-f3d7-4194-8ada-9895d6636bb3.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "f23bae36214a8aaab4a0abf2cceea3641b94d788053c289ef3f1014e1e915480",
+      "bytes": 241382
+    },
+    {
+      "file": "assets/owner-fishing-cooked.webp",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-fishing-cooked.webp",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/загруженное.webp",
+      "note": "Фотография владельца; исходный WebP без повторного сжатия.",
+      "sha256": "768fe5fd3af7ab1384d91c1ab629b8cfa65272a15f86c12a93d5effb513bdecd",
+      "bytes": 144160
+    },
+    {
+      "file": "assets/service-tuna.svg",
+      "sourceFile": "github-publication/repository/sochi/assets/service-tuna.svg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "Декоративный линейный рисунок тунца, создан для второго блока страницы рыбалки по запросу владельца; не фотография улова.",
+      "sha256": "4fa37e369b2166fce293bd20477bc282525663dff0e2e9bf2db1acdf2e919225",
+      "bytes": 1627
     },
     {
       "file": "assets/pappas-sailboat.svg",
