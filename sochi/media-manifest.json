@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-09T21:12:23.442Z",
+  "compiledAt": "2026-12-09T21:51:28.130Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -436,19 +436,19 @@
     },
     {
       "file": "assets/19fda0a17f402092.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\19fda0a17f402092.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
+      "sourceFile": "recovery/taplink/site/assets/19fda0a17f402092.jpg",
+      "sourceUrl": "https://taplink.st/p/c/1/1/2/66308626.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "Гость с уловом на морской рыбалке",
+      "note": "",
       "sha256": "217ee75ec4725cc5e3b45c97110c7ffe336dd8606a4cc754ff95adeff4780fa3",
       "bytes": 102059
     },
     {
       "file": "assets/3aec0b24e927364b.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\3aec0b24e927364b.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
+      "sourceFile": "recovery/taplink/site/assets/3aec0b24e927364b.jpg",
+      "sourceUrl": "https://taplink.st/p/1/4/7/3/66308631.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "Поднимаем снасть с рыбой",
+      "note": "",
       "sha256": "915641bf6758424b71c863fa21318844280fb9d048606914b6128f3df8ae58e7",
       "bytes": 36591
     },
@@ -463,19 +463,19 @@
     },
     {
       "file": "assets/82b1e03599bf3a63.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\82b1e03599bf3a63.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
+      "sourceFile": "recovery\\taplink\\site\\assets\\82b1e03599bf3a63.jpg",
+      "sourceUrl": "https://taplink.st/p/8/2/5/0/66308641.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "Морская рыбалка с близкими",
+      "note": "Семья на рыбалке: взрослый слева, улыбающаяся женщина с удочкой и маленький ребёнок справа; море и горы. Поднятого паруса в кадре нет.",
       "sha256": "6bb8b0e1af61818355120eed2bd797a98f4f0f03354a6b2d14ecb8eb69dced81",
       "bytes": 150687
     },
     {
       "file": "assets/e9c1e4e423f47f31.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\e9c1e4e423f47f31.jpg",
-      "sourceUrl": "https://vlasovsail.com/p/f243aa/",
+      "sourceFile": "recovery/taplink/site/assets/e9c1e4e423f47f31.jpg",
+      "sourceUrl": "https://taplink.st/p/3/9/6/1/64965676.jpg?0",
       "sourcePage": "https://vlasovsail.com/p/f243aa/",
-      "note": "Пойманная рыба крупным планом",
+      "note": "",
       "sha256": "4f21cd2c9dabd2da66f86b4d5d0036de0428e2bd21972d582568f8db24bee5c7",
       "bytes": 64654
     },
@@ -499,10 +499,10 @@
     },
     {
       "file": "assets/alysia-0O4A7658.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\alysia-0O4A7658.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/alysia-0O4A7658.jpg",
       "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
       "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
-      "note": "Летняя прогулка на Алисии",
+      "note": "",
       "sha256": "60e687fcd60d9f094bb735343e708fa4f737de03ea04e0b9b9d25d66fdb07c27",
       "bytes": 276758
     },
@@ -544,10 +544,10 @@
     },
     {
       "file": "assets/arabella-0O4A0922.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\arabella-0O4A0922.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/arabella-0O4A0922.jpg",
       "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
       "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
-      "note": "Вдвоём на Арабелле",
+      "note": "",
       "sha256": "f6d3f62d764fef7445e665895f38d43c3b10a997d9b1fd480082c4d0649b031e",
       "bytes": 282033
     },
@@ -616,10 +616,10 @@
     },
     {
       "file": "assets/kaisa-0O4A0727.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\kaisa-0O4A0727.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-09 фотографии владельца/web/kaisa-0O4A0727.jpg",
       "sourceUrl": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
       "sourcePage": "https://disk.yandex.ru/d/COQjsmdgWtZfOg",
-      "note": "Каиса под парусом",
+      "note": "",
       "sha256": "dd8743f8db019b89e8788f914b48a25cb9a11e1c592b8ae1a679f9884447225f",
       "bytes": 341906
     },
@@ -713,94 +713,202 @@
       "bytes": 92955
     },
     {
-      "file": "assets/walk-sunset-178.mp4",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-sunset-178.mp4",
-      "sourceUrl": "https://t.me/vlasovsailfamily/178",
-      "sourcePage": "https://t.me/vlasovsailfamily/178",
-      "note": "Закат с палубы парусной яхты",
-      "sha256": "aeef5ef40491974b714f4f4085e5dda721bb7a52030357df2793d7a48bbf5502",
-      "bytes": 4949505
+      "file": "assets/owner-sailing-hero.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-hero.jpg",
+      "sourceUrl": null,
+      "sourcePage": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/sailing-hero-enhanced.png",
+      "note": "По просьбе владельца: увеличение чёткости ImageGen исходного снимка 1280×853; сохранены три яхты и композиция. Результат 1536×1024, не заявление о нативном 4K.",
+      "sha256": "84f999e00c18ef18ad1c98c482085977aff320ae0a8cd8c2f8723cbc972999fb",
+      "bytes": 1121784
     },
     {
-      "file": "assets/walk-sunset-178.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-sunset-178.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/178",
-      "sourcePage": "https://t.me/vlasovsailfamily/178",
-      "note": "Закат с палубы парусной яхты",
-      "sha256": "670867685b5da5b85ed0ab1fee7bd6b58b914239e6d1cf9bb6835071027320bb",
-      "bytes": 93384
+      "file": "assets/owner-sailing-sunset.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-sailing-sunset.jpg",
+      "sourceUrl": null,
+      "sourcePage": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/originals/sailing-sunset-owner.png",
+      "note": "Фотография владельца; без изменения сцены.",
+      "sha256": "cc485a96fa68e1127ea5f707a8ff60cde16ce62a9cc4d1f917e5c6f68763c435",
+      "bytes": 224401
     },
     {
-      "file": "assets/walk-dolphins-179.mp4",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-179.mp4",
-      "sourceUrl": "https://t.me/vlasovsailfamily/179",
-      "sourcePage": "https://t.me/vlasovsailfamily/179",
-      "note": "Афалины рядом с бортом",
-      "sha256": "9d4e8b733ab8cf052a96e585cbd712c37c7be2bd0e1b57de7dbba82b9543242d",
-      "bytes": 4901519
+      "file": "assets/owner-arabella-deck.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-arabella-deck.jpg",
+      "sourceUrl": null,
+      "sourcePage": "Арабелла/photo_2026-06-18_23-04-49.jpg",
+      "note": "Фотография владельца; без изменения сцены.",
+      "sha256": "47c1f15c88220bb5cebe41447799c206f74199584a63b8a403c4f8a84f5069d6",
+      "bytes": 163946
     },
     {
-      "file": "assets/walk-dolphins-179.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-179.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/179",
-      "sourcePage": "https://t.me/vlasovsailfamily/179",
-      "note": "Афалины рядом с бортом",
-      "sha256": "d9f555efbcc8576fc3afe62c32b8e89ccfe9f7b2acc81f6f1d588c5fa92a1508",
-      "bytes": 51279
+      "file": "assets/owner-shadow-deck.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-shadow-deck.jpg",
+      "sourceUrl": null,
+      "sourcePage": "Шэдоу/photo_2026-06-18_23-04-50.jpg",
+      "note": "Фотография владельца; без изменения сцены.",
+      "sha256": "3be5427b93e8f68b91a9331a599afa612b65946378222480e6106f033f6060d7",
+      "bytes": 173783
     },
     {
-      "file": "assets/walk-dolphins-146.mp4",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-146.mp4",
-      "sourceUrl": "https://t.me/vlasovsailfamily/146",
-      "sourcePage": "https://t.me/vlasovsailfamily/146",
-      "note": "Дельфины, гости и вечернее море",
-      "sha256": "9ab867d44136325d3b81812bc6c0c5deadaee450757b5c7ef69dbe66e0d944b6",
-      "bytes": 12351979
+      "file": "assets/owner-kaisa-deck.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/owner-kaisa-deck.jpg",
+      "sourceUrl": null,
+      "sourcePage": "Каиса/photo_2026-06-18_23-04-51.jpg",
+      "note": "Фотография владельца; без изменения сцены.",
+      "sha256": "5751c6bc6acce4f19059538f66706c2ae3dd37f421da4725f3d234026030b935",
+      "bytes": 154631
     },
     {
-      "file": "assets/walk-dolphins-146.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\walk-dolphins-146.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/146",
-      "sourcePage": "https://t.me/vlasovsailfamily/146",
-      "note": "Дельфины, гости и вечернее море",
-      "sha256": "b22162a0d42030692e457e84ca3b2f4747c722787ebf127ce21e07b4c9f34ebd",
-      "bytes": 99981
+      "file": "assets/sailing-owner-IMG_1746.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_1746.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_1746.MP4",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "11da460994d9e904a19236fe884a886118746f7acd6c2376a9bf278e0e7289c5",
+      "bytes": 5214390
     },
     {
-      "file": "assets/fishing-93-a.mp4",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-a.mp4",
-      "sourceUrl": "https://t.me/vlasovsailfamily/93",
-      "sourcePage": "https://t.me/vlasovsailfamily/93",
-      "note": "На рыбалке: удочки, гости и свежий улов",
-      "sha256": "d0b1d5defe2f3f6aa3ecda1e8c39fc319067354a77bd07fd3de1387f080f2dec",
-      "bytes": 2430001
+      "file": "assets/sailing-owner-IMG_1746.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_1746.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_1746.MP4",
+      "note": "Постер этого же ролика, секунда 1",
+      "sha256": "bc36f5b6234311705dd99f3b3815cb3e21a5418a7f68c6f1f575a2d5bef9174f",
+      "bytes": 88065
     },
     {
-      "file": "assets/fishing-93-a.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-a.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/93",
-      "sourcePage": "https://t.me/vlasovsailfamily/93",
-      "note": "На рыбалке: удочки, гости и свежий улов",
-      "sha256": "0d86604878ff4b02cd5accee1b6c329ad68ddbf305fde9d7aad81911b96ebd26",
-      "bytes": 27438
+      "file": "assets/sailing-owner-IMG_2695.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_2695.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_2695.MOV",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "841f6999da929c9ee22060ca8b56e1d4e56ae7afbc5f33886ef6ede40bedbe36",
+      "bytes": 3528405
     },
     {
-      "file": "assets/fishing-93-b.mp4",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-b.mp4",
-      "sourceUrl": "https://t.me/vlasovsailfamily/93",
-      "sourcePage": "https://t.me/vlasovsailfamily/93",
-      "note": "Рыба на поднятой снасти",
-      "sha256": "116a4ad4b0dd9d11aed37b6894896aa8ead5b66687c9ec4f70106c01d7e8673a",
-      "bytes": 1980491
+      "file": "assets/sailing-owner-IMG_2695.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_2695.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_2695.MOV",
+      "note": "Постер этого же ролика, секунда 4.5",
+      "sha256": "07bb4ac7699871e2e42ac64ea43961ac8e55799681b1b071c0e4b9cccdd6a560",
+      "bytes": 97784
     },
     {
-      "file": "assets/fishing-93-b.jpg",
-      "sourceFile": "github-publication\\repository\\sochi\\assets\\fishing-93-b.jpg",
-      "sourceUrl": "https://t.me/vlasovsailfamily/93",
-      "sourcePage": "https://t.me/vlasovsailfamily/93",
-      "note": "Рыба на поднятой снасти",
-      "sha256": "360ec04d10b0642367b0de1f2e5ff0c561a6a1617c60f2ad27416fc757db2a06",
-      "bytes": 100277
+      "file": "assets/sailing-owner-IMG_6543.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_6543.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_6543.MOV",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "36cd7d11d88e1ae1006f71a253884c10eadae313fb8b6f04ad2336920afbe741",
+      "bytes": 4193880
+    },
+    {
+      "file": "assets/sailing-owner-IMG_6543.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/sailing-owner-IMG_6543.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео групповые/IMG_6543.MOV",
+      "note": "Постер этого же ролика, секунда 5.45",
+      "sha256": "8d391c110f0b44e10cc2b7b5ed4386247928c710fcc12cf83b9d18725918029e",
+      "bytes": 101327
+    },
+    {
+      "file": "assets/fishing-owner-IMG_3698.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_3698.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3698.MOV",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "d5a483386e4b9765746f095f1ddfb082f3af28b8bc1fb40745470aaba27f4b88",
+      "bytes": 2390257
+    },
+    {
+      "file": "assets/fishing-owner-IMG_3698.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_3698.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3698.MOV",
+      "note": "Постер этого же ролика, секунда 1",
+      "sha256": "a09999630d6916ef3debf3ad7cf0c275c286257620e5557e6650fc76cacce797",
+      "bytes": 131830
+    },
+    {
+      "file": "assets/fishing-owner-IMG_3735.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_3735.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3735.MOV",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "0ccd0e7703616cf60b722ea685b18c6bb0355a7164df7c2286ec4c5460e111ae",
+      "bytes": 3915771
+    },
+    {
+      "file": "assets/fishing-owner-IMG_3735.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_3735.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3735.MOV",
+      "note": "Постер этого же ролика, секунда 1",
+      "sha256": "3ef6297bb3820bd10c757b194386fea9c2608e14afeccf480e94a57e8fdca47e",
+      "bytes": 123438
+    },
+    {
+      "file": "assets/fishing-owner-IMG_5534.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_5534.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_5534.MOV",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "f63aa52c1c689df0154231a0c991bb298dc8126f28eb60a2d610e31474587bc4",
+      "bytes": 7836160
+    },
+    {
+      "file": "assets/fishing-owner-IMG_5534.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-IMG_5534.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_5534.MOV",
+      "note": "Постер этого же ролика, секунда 10.3",
+      "sha256": "a9b4463a004d05a530118a0b6f411298a0cbc8733f05bafde8e84ed681a26b4d",
+      "bytes": 88642
+    },
+    {
+      "file": "assets/fishing-owner-video_2026-12-10_00-27-00.mp4",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-video_2026-12-10_00-27-00.mp4",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/video_2026-12-10_00-27-00.mp4",
+      "note": "Полный исходный ролик владельца, H.264/AAC без перекодирования; звук сохранён.",
+      "sha256": "7c746f783c72d30835766fa58c03558624671646795d6c6ee55ea49e3707f2c3",
+      "bytes": 1007361
+    },
+    {
+      "file": "assets/fishing-owner-video_2026-12-10_00-27-00.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-owner-video_2026-12-10_00-27-00.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/video_2026-12-10_00-27-00.mp4",
+      "note": "Постер этого же ролика, секунда 1",
+      "sha256": "5bb2325d6cb307c1e14570cf1af5af92003a1af5172c12e910eace1e3fdf6d95",
+      "bytes": 57587
+    },
+    {
+      "file": "assets/fishing-still-IMG_3698.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_3698.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3698.MOV",
+      "note": "Натуральный кадр видео владельца, секунда 5",
+      "sha256": "2f97a321671f9b0fae1367efbe7b6b027d9f0fdb7afd68bdb75a0f88385f24cc",
+      "bytes": 121684
+    },
+    {
+      "file": "assets/fishing-still-IMG_3735.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_3735.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_3735.MOV",
+      "note": "Натуральный кадр видео владельца, секунда 8.5",
+      "sha256": "39d7dab46041a4c7fe18ad65046375bb9f593fe31cdb16f621e82ae5b267deb2",
+      "bytes": 100264
+    },
+    {
+      "file": "assets/fishing-still-IMG_5534.jpg",
+      "sourceFile": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/web/fishing-still-IMG_5534.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/IMG_5534.MOV",
+      "note": "Натуральный кадр видео владельца, секунда 19.3",
+      "sha256": "442c0d4999281c09a1c002f3668e3f1a3afc0379e5467eee442fb19455da6e1a",
+      "bytes": 79100
     },
     {
       "file": "assets/pappas-sailboat.svg",
