@@ -1,5 +1,5 @@
 {
-  "compiledAt": "2026-12-09T23:52:34.628Z",
+  "compiledAt": "2026-12-09T23:57:52.304Z",
   "market": "Сочи / Сириус",
   "files": [
     {
@@ -1134,6 +1134,24 @@
       "note": "По запросу владельца повышена чёткость главного фото через ImageGen. Источник 959×959, композиция сохранена; это обработанная версия, не найденный камерный оригинал.",
       "sha256": "f357556570b06ff9f13afc6d46501ac3a4f883a83348629fd6d47eb77b6f7b8b",
       "bytes": 482360
+    },
+    {
+      "file": "assets/owner-fishing-woman-restored.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/owner-fishing-woman-restored.jpg",
+      "sourceUrl": null,
+      "sourcePage": "видео с рыбалки/photo_2026-12-10_01-31-18.jpg",
+      "note": "Повышена чёткость через ImageGen по прямому указанию владельца. Та же девушка, катер, удочка и композиция; исходник 960×1280, результат 1086×1448.",
+      "sha256": "a60d04609f247951f49a85f1cc92e1c8cb407e4d359fa7f741187b0b74db4f00",
+      "bytes": 735658
+    },
+    {
+      "file": "assets/owner-sailing-hero-wide.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/owner-sailing-hero-wide.jpg",
+      "sourceUrl": null,
+      "sourcePage": "research_notes/Сайт Сочи 2026-12-10 обновлённые галереи/sailing-hero-enhanced.png",
+      "note": "Расширено только море слева через ImageGen для широкого экрана; без тёмной подложки, три яхты сохранены.",
+      "sha256": "966f64cc98e88d79ff5cf03d940333d4c77d4566d3f8c9938328c92a4649b736",
+      "bytes": 1097863
     },
     {
       "file": "assets/pappas-sailboat.svg",

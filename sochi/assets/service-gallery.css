@@ -12,6 +12,7 @@
 .service-moments .media-play svg{width:20px;height:20px}
 .service-progulki .service-hero::before{background:none}
 .service-progulki .service-hero .air-photo{object-position:65% bottom}
+@media(min-width:1025px){.service-progulki .service-hero .air-copy h1{font-size:clamp(46px,4.3vw,72px)}}
 @media(max-width:760px){
  .service-page .service-moments{padding-block:16px 48px}
  .service-moments .media-mosaic{--media-gap:6px;--media-row-height:190px}
