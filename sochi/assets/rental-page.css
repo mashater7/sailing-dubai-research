@@ -50,3 +50,14 @@
 @media(max-width:360px){.rental-story-rail{margin-right:-16px;padding-right:16px}.service-arenda .service-hero .air-copy{top:108px}.service-arenda .rental-stories-heading h2{font-size:44px}.service-arenda .rental-memory h3{font-size:30px}.rental-story-index{gap:0 12px}.rental-story-index a{font-size:12px}}
 @media(min-width:761px) and (max-height:600px){.service-arenda .service-hero .air-copy{top:96px}.service-arenda .service-hero .air-copy h1{font-size:clamp(30px,7.5svh,44px)}}
 @media(prefers-reduced-motion:reduce){.rental-stories :is(a,button){transition:none}.rental-story-controls button:not(:disabled):active{transform:none}}
+.rental-memory-gallery{position:relative;width:100%;aspect-ratio:1;flex:none;min-width:0}
+.rental-memory-gallery .rental-memory-photo{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.rental-memory-gallery .rental-memory-photo::-webkit-scrollbar{display:none}
+.rental-memory-photo>a{display:block;flex:0 0 100%;width:100%;height:100%;min-width:0;scroll-snap-align:start}
+.rental-memory-photo a:not(:first-child) img{object-position:center}
+.rental-memory-photo-controls:not([hidden]){position:absolute;inset:auto 10px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none}
+.rental-memory-photo-controls button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ced8df;border-radius:50%;background:#fff;color:#142733;font:400 20px/1 Onest,Arial,sans-serif;cursor:pointer;pointer-events:auto;touch-action:manipulation}
+.rental-memory-photo-controls button:disabled{color:#a0adb4;cursor:default}
+.rental-memory-photo-controls span{padding:6px 12px;background:#fff;border-radius:18px;color:#142733;font:400 12px/1.5 Onest,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.rental-memory-photo[data-photo-dragging]{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.rental-memory-photo[data-photo-dragging] a{cursor:grabbing}
