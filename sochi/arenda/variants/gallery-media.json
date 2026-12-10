@@ -1,0 +1,314 @@
+{
+  "preparedAt": "2026-12-10T11:39:34.026Z",
+  "quality": "Original social JPEG bytes preserved; owner originals reduced only, WebP94. Thumbnails320px WebP90. No generated images or upscaling.",
+  "media": [
+    {
+      "key": "shoot-owner",
+      "src": "gallery-media/shoot-owner.webp",
+      "thumb": "gallery-media/shoot-owner-thumb.webp",
+      "width": 2560,
+      "height": 1440,
+      "originalWidth": 6830,
+      "originalHeight": 3842,
+      "alt": "Фотосессия двух девушек у штурвала Алисии",
+      "source": "Оригинал владельца: Алисиа/summer-0O4A7658.jpg",
+      "bytes": 515104,
+      "sha256": "75b4149aa70d9f0a0da5d5fe71b44de309a1b5b66b388d7a06987c9fd688ac0d"
+    },
+    {
+      "key": "shoot-portrait",
+      "code": "DYB_NLsiNzB",
+      "src": "gallery-media/shoot-portrait.jpg",
+      "thumb": "gallery-media/shoot-portrait-thumb.webp",
+      "width": 1440,
+      "height": 1920,
+      "originalWidth": 1440,
+      "originalHeight": 1920,
+      "alt": "Портретная съёмка на палубе",
+      "source": "https://www.instagram.com/p/DYB_NLsiNzB/",
+      "sourceUrl": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/688916262_18177090067392136_2796901646155465365_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mzg5MTY2NjY3ODAxODc1OTg4OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CMSJ9&_nc_ohc=11lx5zP9J2sQ7kNvwG8bPwJ&_nc_oc=AdrNAPsjn-6r18uKSNqY8jiNWzL5pv424rJHSb09UkAPnsdyk3QrIuoq12a9CKjtzm4&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=gOl0iIg4O2n_cZ0Et3Mx6g&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQW0sVa3aP5F9dBaxR3Ipy40L3YPILCc8IPUvhpi1VUyQQ&oe=6B206639",
+      "bytes": 336469,
+      "sha256": "f5e87c54b778e377c191c429482f6f3c9fd503ed9e297b6898824e753de9dcd0"
+    },
+    {
+      "key": "shoot-lifebuoy",
+      "code": "DBCZ6xqII_9",
+      "src": "gallery-media/shoot-lifebuoy.jpg",
+      "thumb": "gallery-media/shoot-lifebuoy-thumb.webp",
+      "width": 1440,
+      "height": 1800,
+      "originalWidth": 1440,
+      "originalHeight": 1800,
+      "alt": "Фотосессия на яхте через спасательный круг",
+      "source": "https://www.instagram.com/p/DBCZ6xqII_9/",
+      "sourceUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/620192077_17970807407842866_6994123398462436836_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzQ3NzQ1NTg1MjQ5NTk5ODk3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5DSiJ9&_nc_ohc=WN7MS0jkoo0Q7kNvwFn1_cM&_nc_oc=AdpZUl9RsXmH6J84ddUgIgDIciYLyzOzNhP8VEzUbqJCHWLBIHrxbJOEo-sBZsSwiQs&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=24FctY1fCh8Xab3PXHf8Xg&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXazi8YtCU6M24k5Dr_ZALYBGtFfzS4UbRB2k9hdLPgeA&oe=6B205903",
+      "author": "@alisa_budilova",
+      "bytes": 273654,
+      "sha256": "e23ebddea7cce8eae61342eeaaaf1f28e096ed4101dbf1140f287826fade3b39"
+    },
+    {
+      "key": "shoot-family",
+      "code": "DCL8vvQO-DG",
+      "src": "gallery-media/shoot-family.jpg",
+      "thumb": "gallery-media/shoot-family-thumb.webp",
+      "width": 1440,
+      "height": 1800,
+      "originalWidth": 1440,
+      "originalHeight": 1800,
+      "alt": "Семейная съёмка с ребёнком на яхте",
+      "source": "https://www.instagram.com/p/DCL8vvQO-DG/",
+      "sourceUrl": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/619395344_17910805077289662_4544259995170320432_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzQ5ODE1NjY5ODkyNzYyMDI5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5DSiJ9&_nc_ohc=KMxU_kvHP6kQ7kNvwHy2o7x&_nc_oc=Adow2NOwB0qaoq6Q5yj-UOWHqYNdq7VDSmEPm0ljamkLMu9BdUyFbBcBaqxFoPFt2Rw&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=qzfiO9EXPuFuQmG-GA-tzg&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXMQGDEzdMyklrJG3_keDHQS526T4FrmaMOkR7ZELMMjQ&oe=6B206F65",
+      "author": "@alisa_budilova",
+      "bytes": 293638,
+      "sha256": "0a1d0c1f81602296cdc21a9cbbfa96cef81bf269854a4c8df101f2ab1e5dba76"
+    },
+    {
+      "key": "shoot-stern",
+      "code": "C0HtPPEoErV",
+      "src": "gallery-media/shoot-stern.jpg",
+      "thumb": "gallery-media/shoot-stern-thumb.webp",
+      "width": 1440,
+      "height": 940,
+      "originalWidth": 1440,
+      "originalHeight": 940,
+      "alt": "Фотосессия у кормы яхты",
+      "source": "https://www.instagram.com/p/C0HtPPEoErV/",
+      "sourceUrl": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/621778094_18034745084560231_4802494353902426230_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzI0NDc2MTAxNTYxMjYyMzU3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CNiJ9&_nc_ohc=k8Fq3aTbImcQ7kNvwFXMW4w&_nc_oc=AdoxUxkwUE21Qy317EPb80qH5FGAtHgDAFy_DKgYF1Lv5CA6BhU102kQJuB3xWXG0Kk&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=O2dbaeMTgfzcJSkdt7kRRg&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVwmK8gsukd8ss19ChHlcYYcD9WnplrnYRZRY85EtO4wA&oe=6B205472",
+      "author": null,
+      "bytes": 350770,
+      "sha256": "ab0989e256d55567796dfa3fdc481dc118d1d6800ce4fd5b73830dfec52691bd"
+    },
+    {
+      "key": "shoot-red",
+      "code": "DQUD8IqiMJK",
+      "src": "gallery-media/shoot-red.jpg",
+      "thumb": "gallery-media/shoot-red-thumb.webp",
+      "width": 1440,
+      "height": 1335,
+      "originalWidth": 1440,
+      "originalHeight": 1335,
+      "alt": "Портрет в красном платье на яхте",
+      "source": "https://www.instagram.com/p/DQUD8IqiMJK/",
+      "sourceUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/572913776_18512423083064537_2722137468319214147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzc1MjY0MTcxNjExODE0MzU2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CNiJ9&_nc_ohc=-NjX4CTwSKgQ7kNvwFbeKLD&_nc_oc=AdrHEUK58hQJiQOUKdDLkTvS1kIzGKShDCLySzMva-ZXGrnSQhA4AP_6xLv98ajuxMA&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=LSvP_vTVfYitIR3fFRcKoQ&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXfZ8TYwogwtvOaHyAEwlVQDYGJJX73ExbvbY4YbhQdyg&oe=6B204C89",
+      "author": null,
+      "bytes": 542071,
+      "sha256": "dba45b36cb9bc9e09df73809f04f36e5cc0f4a407c953ac56d2d067343715e01"
+    },
+    {
+      "key": "party-gender",
+      "code": "C7OuTx9IuYd",
+      "src": "gallery-media/party-gender.jpg",
+      "thumb": "gallery-media/party-gender-thumb.webp",
+      "width": 1093,
+      "height": 1366,
+      "originalWidth": 1093,
+      "originalHeight": 1366,
+      "alt": "Гендер-пати на яхте",
+      "source": "https://www.instagram.com/p/C7OuTx9IuYd/",
+      "sourceUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/636932092_18516884128072730_6398793551995386786_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzM3MjgzNjg0MDM5NTY5NTY0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA5My5zZHIucmVndWxhcl9waG90by5DMy5DSiJ9&_nc_ohc=D-tzGzdMkkoQ7kNvwHdhJv_&_nc_oc=AdogJYjhiIvnqgu5PesNATxbauI-hcjhxjP7NfRNwQm5maY5vPHVqi6X-MecqVV3wWw&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=vqjOS1zpedOuhIRVyO8uiA&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUJDsZSJGOcOWdUg1-KTAfkqEQv1cAJ4ZsruSZK-SFKFA&oe=6B207C37",
+      "author": null,
+      "bytes": 282984,
+      "sha256": "366e18b8c28888fb999f5f63c11b6a13f0e8ead589b3499bb13ee4b333384e00"
+    },
+    {
+      "key": "santa-team",
+      "code": "C1eE_hrI_7H",
+      "src": "gallery-media/santa-team.jpg",
+      "thumb": "gallery-media/santa-team-thumb.webp",
+      "width": 1440,
+      "height": 1800,
+      "originalWidth": 1440,
+      "originalHeight": 1800,
+      "alt": "Новогодняя фотосессия команды на яхте",
+      "source": "https://www.instagram.com/p/C1eE_hrI_7H/",
+      "sourceUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/623503806_17998104137853492_4258054470888398528_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzI2OTA3MjMzNzE4Nzg5NzAzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5DSiJ9&_nc_ohc=1K1Y8LqlrkcQ7kNvwFEngIl&_nc_oc=AdoxNVgHyQFKeG5REXNCmFS97c4AENjMlnt-VMxPfIYOC6h2ona4aa-sB_wTyBb_yp4&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=-BMeV8WguXu0ojFGw-1F6A&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVpIEdLIHvfP44Bz7dvRLFMEvzYFU0hMbnLvvfdCQtUBQ&oe=6B2050E0",
+      "author": null,
+      "bytes": 922032,
+      "sha256": "f2b20f796f68ea915d8067d64350154feb7adf45eff16832f52af3e2a326206d"
+    },
+    {
+      "key": "santa-ring",
+      "code": "DR9ctgWkZ3f",
+      "src": "gallery-media/santa-ring.jpg",
+      "thumb": "gallery-media/santa-ring-thumb.webp",
+      "width": 1440,
+      "height": 1440,
+      "originalWidth": 1440,
+      "originalHeight": 1440,
+      "alt": "Новогодний портрет на яхте",
+      "source": "https://www.instagram.com/p/DR9ctgWkZ3f/",
+      "sourceUrl": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/591165887_18519507019064537_6456896216761068948_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzc4MjMwNTUzNDQ3ODIyODk1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CNiJ9&_nc_ohc=YFe9C5NNz8IQ7kNvwGWC6DC&_nc_oc=AdpvMuiO10-RDcHOZ0aFvYM5DXtq8_TfibKdDSkL_PT_lVFIoxHqnmBaS9qw9xTnTn0&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=S66BNIUgqsjhL1WNECt05A&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWToATuEoAUNn57hDMbSiuCjOpVGx3aoOhjuSMAKdyaog&oe=6B205B04",
+      "author": null,
+      "bytes": 583373,
+      "sha256": "9989502dd17b5be94ae901f904afde1e0cd84e07dab71b8fcd71df1a30e231cd"
+    },
+    {
+      "key": "santa-helm",
+      "code": "C1pvUk2IOM9",
+      "src": "gallery-media/santa-helm.jpg",
+      "thumb": "gallery-media/santa-helm-thumb.webp",
+      "width": 1440,
+      "height": 1800,
+      "originalWidth": 1440,
+      "originalHeight": 1800,
+      "alt": "Новогодний выход на яхте",
+      "source": "https://www.instagram.com/p/C1pvUk2IOM9/",
+      "sourceUrl": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/625977478_18101339737894864_6449063960839238878_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzI3MjM1NDcyNjM5OTc2MzI2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5DSiJ9&_nc_ohc=IyBKcPqZldsQ7kNvwEG6-5O&_nc_oc=Ado41laGicSMmwduf_4bniT2ay43thsBf-NRujS8Dg8rqwGq-yn5KVsHKQ782zB2nnY&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=zTObt83cs5lmrJWuORBB0w&_nc_ss=7cb8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXYL1MB2XjUo8j7PXvaL9aulmnQNRsxrn-_VOcB4jFgqw&oe=6B2056D7",
+      "author": null,
+      "bytes": 325692,
+      "sha256": "6902ec353d8f7170231eccc1328e8b4dc2209be1540b8dd8c89e11c8a7173f18"
+    },
+    {
+      "key": "date-owner",
+      "src": "gallery-media/date-owner.webp",
+      "thumb": "gallery-media/date-owner-thumb.webp",
+      "width": 2560,
+      "height": 1440,
+      "originalWidth": 6960,
+      "originalHeight": 3915,
+      "alt": "Пара на носу Арабеллы",
+      "source": "Оригинал владельца: Арабелла/summer-0O4A0922.jpg",
+      "bytes": 660054,
+      "sha256": "96a4f6b06f5bca408befbe326ef9df80d968194c0cdc6b7442dd941dc703e844"
+    },
+    {
+      "key": "date-selfie",
+      "src": "../../assets/rental-date.jpg",
+      "thumb": "gallery-media/date-selfie-thumb.webp",
+      "width": 924,
+      "height": 1155,
+      "originalWidth": 924,
+      "originalHeight": 1155,
+      "alt": "Пара на романтической прогулке",
+      "source": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "bytes": 84365,
+      "sha256": "cc7bfcc5d75b05453cecc6080f86371d566398a47f3da0c54d40231a9e083f4a"
+    },
+    {
+      "key": "date-mountains",
+      "src": "rental-date-02.jpg",
+      "thumb": "gallery-media/date-mountains-thumb.webp",
+      "width": 960,
+      "height": 1200,
+      "originalWidth": 960,
+      "originalHeight": 1200,
+      "alt": "Объятия на фоне моря и гор",
+      "source": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "bytes": 97224,
+      "sha256": "537f608bdec450d2cde162e9355b8e9cdc33245c929945f0dd74ffb8f1fe0c91"
+    },
+    {
+      "key": "company-sailing",
+      "src": "gallery-media/company-sailing.webp",
+      "thumb": "gallery-media/company-sailing-thumb.webp",
+      "width": 2560,
+      "height": 1440,
+      "originalWidth": 6960,
+      "originalHeight": 3915,
+      "alt": "Гости на Арабелле в открытом море",
+      "source": "Оригинал владельца: Арабелла/summer-0O4A0915.jpg",
+      "bytes": 672724,
+      "sha256": "67b689d7213de0e9a2a7f359ce8da5d0834df9fd155e49f8d92698e9f0acfed0"
+    },
+    {
+      "key": "company-family",
+      "src": "../../assets/owner-sailing-family-on-deck.webp",
+      "thumb": "gallery-media/company-family-thumb.webp",
+      "width": 1080,
+      "height": 1440,
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "alt": "Время с близкими на палубе",
+      "source": "Материалы владельца, существующая галерея прогулок",
+      "bytes": 276472,
+      "sha256": "3cc1c0161b9e5ca74b9e7da58690035c55c9ed5d3a7e932c6b4f36d8ddb53bee"
+    },
+    {
+      "key": "adventure-swim",
+      "src": "../../assets/owner-sailing-swimming-stop.webp",
+      "thumb": "gallery-media/adventure-swim-thumb.webp",
+      "width": 1200,
+      "height": 900,
+      "originalWidth": 1200,
+      "originalHeight": 900,
+      "alt": "Купание в открытом море",
+      "source": "Материалы владельца, существующая галерея прогулок",
+      "bytes": 183746,
+      "sha256": "5b2c1558d7526b24c20f8432da126e54fe640532f8463fe27e3a126c07f8373a"
+    },
+    {
+      "key": "adventure-friends",
+      "src": "../../assets/owner-sailing-swimming-with-friends.webp",
+      "thumb": "gallery-media/adventure-friends-thumb.webp",
+      "width": 811,
+      "height": 1440,
+      "originalWidth": 811,
+      "originalHeight": 1440,
+      "alt": "Друзья купаются у яхты",
+      "source": "Материалы владельца, существующая галерея прогулок",
+      "bytes": 264378,
+      "sha256": "57741066d96a62840bb4e6d3268971a98b8bafb45e293e384141fc95b6a46ea8"
+    }
+  ],
+  "albums": [
+    {
+      "label": "Фотосессии",
+      "title": "Проводили фотосессии",
+      "detail": "Для пар, семей и индивидуальных съёмок",
+      "keys": [
+        "shoot-portrait",
+        "shoot-owner",
+        "shoot-lifebuoy",
+        "shoot-family",
+        "shoot-stern",
+        "shoot-red"
+      ]
+    },
+    {
+      "label": "Свидания",
+      "title": "Устраивали свидания",
+      "detail": "Время только друг для друга",
+      "keys": [
+        "date-owner",
+        "date-selfie",
+        "date-mountains"
+      ]
+    },
+    {
+      "label": "Праздники",
+      "title": "Отмечали ваши праздники",
+      "detail": "Дни рождения и гендер-пати",
+      "keys": [
+        "party-gender"
+      ]
+    },
+    {
+      "label": "Своей компанией",
+      "title": "Выходили своей компанией",
+      "detail": "С друзьями, близкими и коллегами",
+      "keys": [
+        "company-sailing",
+        "company-family"
+      ]
+    },
+    {
+      "label": "Приключения",
+      "title": "Придумывали приключения",
+      "detail": "И открывали море по-новому",
+      "keys": [
+        "adventure-swim",
+        "adventure-friends"
+      ]
+    },
+    {
+      "label": "Новый год",
+      "title": "Встречали вместе Новый год",
+      "detail": "И делились праздничным настроением",
+      "keys": [
+        "santa-team",
+        "santa-ring",
+        "santa-helm"
+      ]
+    }
+  ]
+}
