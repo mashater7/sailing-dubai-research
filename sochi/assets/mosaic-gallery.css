@@ -27,3 +27,5 @@ body.air-page .section.mosaic-section{position:relative;isolation:isolate;overfl
 .moments-sailboat{position:absolute;top:8px;right:-220px;width:760px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.5;pointer-events:none;z-index:0}
 @media(min-width:1600px){.moments-sailboat{width:850px;right:-200px}}
 @media(max-width:760px){body.air-page .section.mosaic-section{padding:40px 0 32px}.moments-inner{width:calc(100% - 32px)}.moments-sailboat{top:0;right:-145px;width:420px}}
+/* Shorter mobile rows keep the same gutter as the longest row. */
+@media(max-width:760px){.media-mosaic .media-row{justify-content:flex-start}}
