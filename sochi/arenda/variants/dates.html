@@ -1,0 +1,91 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Галерея свиданий — вариант блока</title><style>body{margin:0;background:#fff}</style></head><body><section id="rental-date-gallery" aria-labelledby="rdg-heading">
+  <header class="rdg-intro"><p>За годы нашей работы</p><h2 id="rdg-heading">мы с вами…</h2></header>
+  <p class="rdg-nav-label">Выберите повод и посмотрите фотографии</p>
+  <nav class="rdg-topics" aria-label="Поводы выйти в море">
+    <button type="button" data-topic="0" aria-pressed="false">Фотосессии</button>
+    <button type="button" data-topic="1" aria-pressed="true">Свидания</button>
+    <button type="button" data-topic="2" aria-pressed="false">Праздники</button>
+    <button type="button" data-topic="3" aria-pressed="false">Своей компанией</button>
+    <button type="button" data-topic="4" aria-pressed="false">Приключения</button>
+    <button type="button" data-topic="5" aria-pressed="false">Новый год</button>
+  </nav>
+  <div class="rdg-heading"><div><h3 data-title>Устраивали свидания</h3><p data-detail>Время только друг для друга</p></div><span class="rdg-total" data-total>2 фотографии</span></div>
+  <div class="rdg-gallery" role="group" aria-label="Фотографии выбранного повода">
+    <div class="rdg-frame" data-frame><img data-main alt="" decoding="async" draggable="false"></div>
+    <div class="rdg-bar"><p aria-live="polite" aria-atomic="true"><span data-position>01 / 02</span><span class="rdg-credit">Фотографии наших гостей</span></p><div class="rdg-arrows"><button type="button" data-prev aria-label="Предыдущая фотография">← Назад</button><button type="button" data-next aria-label="Следующая фотография">Дальше →</button></div></div>
+    <div class="rdg-thumbnails" data-thumbnails role="group" aria-label="Все фотографии подборки"></div>
+  </div>
+</section>
+<style>
+@font-face{font-family:Onest;src:url("../../assets/direction-fonts/Onest.ttf")}@font-face{font-family:Oranienbaum;src:url("../../assets/Oranienbaum.ttf")}500&family=Oranienbaum&display=swap');
+#rental-date-gallery{--rdg-ink:#142733;--rdg-muted:#4a606d;--rdg-line:#ced8df;--rdg-surface:#f5f7f8;box-sizing:border-box;width:100%;margin:0 auto;padding:36px 32px 40px;background:#fff;color:var(--rdg-ink);font:400 14px/1.5 Onest,Arial,sans-serif}
+#rental-date-gallery *{box-sizing:border-box}
+#rental-date-gallery p,#rental-date-gallery h2,#rental-date-gallery h3{margin:0}
+#rental-date-gallery button{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#rental-date-gallery button:focus-visible{outline:2px solid #2354d8;outline-offset:4px}
+#rental-date-gallery button:active:not(:disabled){transform:translateY(1px)}
+#rental-date-gallery .rdg-intro p{color:var(--rdg-muted);margin-bottom:8px}
+#rental-date-gallery h2{font:400 64px/1 Oranienbaum,Georgia,serif;letter-spacing:-.03em}
+#rental-date-gallery .rdg-nav-label{margin:28px 0 10px;color:var(--rdg-muted);font-size:12px}
+#rental-date-gallery .rdg-topics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;border-bottom:1px solid var(--rdg-line)}
+#rental-date-gallery .rdg-topics button{min-height:48px;padding:10px 0 14px;text-align:left;border-bottom:2px solid transparent;color:var(--rdg-muted);margin-bottom:-1px}
+#rental-date-gallery .rdg-topics button[aria-pressed=true]{color:var(--rdg-ink);border-bottom-color:var(--rdg-ink);font-weight:500}
+#rental-date-gallery .rdg-heading{display:flex;justify-content:space-between;gap:24px;align-items:end;margin:32px 0 20px}
+#rental-date-gallery h3{font:400 44px/1.06 Oranienbaum,Georgia,serif;letter-spacing:-.025em}
+#rental-date-gallery [data-detail]{margin-top:10px;color:var(--rdg-muted)}
+#rental-date-gallery .rdg-total{white-space:nowrap;color:var(--rdg-muted);font-size:12px;padding-bottom:2px}
+#rental-date-gallery .rdg-frame{height:640px;position:relative;overflow:hidden;background:var(--rdg-surface);border-radius:4px;touch-action:pan-y pinch-zoom}
+#rental-date-gallery .rdg-frame img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+#rental-date-gallery .rdg-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 16px}
+#rental-date-gallery .rdg-bar p{display:flex;gap:24px;align-items:center;font-size:12px;color:var(--rdg-muted)}
+#rental-date-gallery [data-position]{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--rdg-ink)}
+#rental-date-gallery .rdg-arrows{display:flex;gap:10px}
+#rental-date-gallery .rdg-arrows button{border:1px solid var(--rdg-line);border-radius:24px;min-height:46px;padding:10px 18px;white-space:nowrap}
+#rental-date-gallery .rdg-arrows button:disabled{opacity:.4;cursor:default}
+#rental-date-gallery .rdg-thumbnails{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px}
+#rental-date-gallery .rdg-thumbnails button{width:76px;height:90px;padding:3px;border:1px solid transparent;border-radius:3px;opacity:.65}
+#rental-date-gallery .rdg-thumbnails button[aria-pressed=true]{border-color:var(--rdg-ink);opacity:1}
+#rental-date-gallery .rdg-thumbnails img{display:block;width:100%;height:100%;object-fit:cover;border-radius:1px}
+@media(hover:hover){#rental-date-gallery .rdg-topics button:hover{color:var(--rdg-ink)}#rental-date-gallery .rdg-arrows button:hover:not(:disabled){background:var(--rdg-ink);color:#fff}#rental-date-gallery .rdg-thumbnails button:hover{opacity:1}}
+@media(max-width:760px){#rental-date-gallery{padding:28px 20px 32px}#rental-date-gallery h2{font-size:48px}#rental-date-gallery .rdg-nav-label{margin-top:24px}#rental-date-gallery .rdg-topics{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}#rental-date-gallery .rdg-topics button{font-size:12px;min-height:48px;padding:10px 0}#rental-date-gallery .rdg-heading{margin-top:26px;gap:12px;align-items:start}#rental-date-gallery h3{font-size:36px}#rental-date-gallery [data-detail]{font-size:13px;margin-top:8px}#rental-date-gallery .rdg-total{font-size:11px;max-width:9ch;white-space:normal;text-align:right;padding-top:5px}#rental-date-gallery .rdg-frame{height:auto;aspect-ratio:4/5}#rental-date-gallery .rdg-bar{gap:10px;margin:0 0 14px}#rental-date-gallery .rdg-bar p{display:block}#rental-date-gallery .rdg-credit{display:none}#rental-date-gallery .rdg-arrows{gap:8px}#rental-date-gallery .rdg-arrows button{padding:10px 14px;font-size:12px}#rental-date-gallery .rdg-thumbnails button{width:64px;height:78px}}
+@media(max-width:360px){#rental-date-gallery{padding-inline:16px}#rental-date-gallery h3{font-size:32px}#rental-date-gallery .rdg-topics{gap:0 9px}#rental-date-gallery .rdg-topics button{font-size:11px}}
+</style>
+<script>
+{
+ const root=document.getElementById('rental-date-gallery');
+ const assets={photoshoot:'../../assets/rental-photoshoot.jpg',date:'../../assets/rental-date.jpg',dateTwo:'rental-date-02.jpg',celebration:'../../assets/rental-celebration.jpg',company:'../../assets/rental-company.jpg',adventure:'../../assets/rental-adventure.jpg',newyear:'../../assets/rental-newyear.jpg'};
+ const albums=[
+  {title:'Проводили фотосессии',detail:'Для пар и индивидуальных съёмок',photos:[['photoshoot','Фотосессия на парусной яхте']]},
+  {title:'Устраивали свидания',detail:'Время только друг для друга',photos:[['date','Пара на романтической прогулке на яхте'],['dateTwo','Пара обнимается на яхте на фоне моря и гор']]},
+  {title:'Отмечали ваши праздники',detail:'Дни рождения и гендер-пати',photos:[['celebration','Гендер-пати на яхте']]},
+  {title:'Выходили своей компанией',detail:'С друзьями, близкими и коллегами',photos:[['company','Гости выходят в море на яхтах']]},
+  {title:'Придумывали приключения',detail:'Воплощали ваши креативные идеи',photos:[['adventure','Прыжок с яхты в море']]},
+  {title:'Встречали вместе Новый год',detail:'И делились праздничным настроением',photos:[['newyear','Новогодний выход на яхте']]}
+ ];
+ const topics=[...root.querySelectorAll('[data-topic]')],main=root.querySelector('[data-main]'),thumbs=root.querySelector('[data-thumbnails]'),previous=root.querySelector('[data-prev]'),next=root.querySelector('[data-next]');
+ const reduced=matchMedia('(prefers-reduced-motion:reduce)');let album=1,photo=0,gesture=null;
+ Object.values(assets).forEach(src=>{const preload=new Image();preload.src=src;});
+ function showPhoto(index,instant=false){
+  const photos=albums[album].photos;photo=Math.max(0,Math.min(photos.length-1,index));const [key,alt]=photos[photo];
+  main.getAnimations().forEach(animation=>animation.cancel());main.src=assets[key];main.alt=alt;
+  root.querySelector('[data-position]').textContent=String(photo+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0');previous.disabled=photo===0;next.disabled=photo===photos.length-1;
+  [...thumbs.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===photo)));
+  if(!instant&&!reduced.matches)main.animate([{opacity:.65},{opacity:1}],{duration:180,easing:'ease-out'});
+ }
+ function showAlbum(index,instant=false){
+  album=index;photo=0;topics.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+  root.querySelector('[data-title]').textContent=albums[index].title;root.querySelector('[data-detail]').textContent=albums[index].detail;
+  const count=albums[index].photos.length;root.querySelector('[data-total]').textContent=count===1?'1 фотография':count+' фотографии';
+  thumbs.replaceChildren(...albums[index].photos.map(([key,alt],i)=>{const button=document.createElement('button');button.type='button';button.setAttribute('aria-label','Показать фотографию '+(i+1));button.setAttribute('aria-pressed',String(i===0));const image=document.createElement('img');image.src=assets[key];image.alt=alt;button.append(image);button.addEventListener('click',event=>showPhoto(i,event.detail===0));button.addEventListener('keydown',event=>{const index=event.key==='ArrowRight'?photo+1:event.key==='ArrowLeft'?photo-1:null;if(index!==null){event.preventDefault();showPhoto(index,true);thumbs.children[photo].focus();}});return button;}));
+  showPhoto(0,instant);
+ }
+ topics.forEach((button,i)=>button.addEventListener('click',event=>showAlbum(i,event.detail===0)));
+ previous.addEventListener('click',event=>showPhoto(photo-1,event.detail===0));next.addEventListener('click',event=>showPhoto(photo+1,event.detail===0));
+ const frame=root.querySelector('[data-frame]');
+ root.querySelector('.rdg-gallery').insertBefore(root.querySelector('.rdg-bar'),frame);
+ frame.addEventListener('pointerdown',event=>{if(event.pointerType==='touch')gesture={x:event.clientX,y:event.clientY};});
+ frame.addEventListener('pointerup',event=>{if(!gesture)return;const dx=event.clientX-gesture.x,dy=event.clientY-gesture.y;gesture=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.25)showPhoto(photo+(dx<0?1:-1));});
+ frame.addEventListener('pointercancel',()=>{gesture=null;});showAlbum(1,true);
+}
+</script>
+</body></html>

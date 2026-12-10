@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light">
+  <title>Аренда яхт · VLASOVSAIL</title>
+  <style>
+    /* Design Taste Frontend: variance 6 / motion 2 / density 3.
+       An editorial spread within the existing VLASOVSAIL identity. */
+    @font-face{font-family:Oranienbaum;src:url('../../assets/Oranienbaum.ttf') format('truetype');font-weight:400;font-display:swap}
+    @font-face{font-family:Onest;src:url('../../assets/direction-fonts/Onest.ttf') format('truetype');font-weight:100 900;font-display:swap}
+    :root{--ink:#142733;--muted:#4a606d;--line:#ced8df;--paper:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 14px/1.5 Onest,Arial,sans-serif}
+    a{color:inherit}
+    button{font:inherit;color:inherit}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+    .wrap{width:min(1320px,calc(100% - 120px));margin-inline:auto}
+    .site-header{border-bottom:1px solid #edf0f2}
+    .header-inner{height:80px;display:flex;align-items:center;gap:32px}
+    .brand{font-size:20px;letter-spacing:.055em;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500;white-space:nowrap}
+    .main-nav{display:flex;gap:28px;margin-left:auto;align-items:center}
+    .main-nav a{font-size:13px;text-decoration:none;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+    .main-nav a[aria-current]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1px}
+    .call{border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;padding:0 23px;min-height:46px;font-size:13px;white-space:nowrap;cursor:pointer}
+    .menu{display:none;background:none;border:0;padding:0;min-width:44px;min-height:44px;cursor:pointer}
+    .proposal{position:relative;padding:58px 0 48px;isolation:isolate}
+    .proposal::before{content:'';position:absolute;z-index:-1;left:-285px;top:-12px;width:500px;height:630px;background:url('../../assets/pappas-compass.svg') center/contain no-repeat;opacity:.55;pointer-events:none}
+    .spread{display:grid;grid-template-columns:1.18fr .9fr 1fr 1fr;grid-template-rows:146px 174px 184px;gap:27px 32px}
+    .intro{grid-column:1;grid-row:1;align-self:start}
+    .intro p{color:var(--muted);margin:0 0 12px;font-size:13px}
+    .intro h1{font:400 clamp(46px,4.15vw,60px)/1.04 Oranienbaum,Georgia,serif;letter-spacing:-.025em;white-space:nowrap;margin:0 0 15px}
+    .choose{display:inline-flex;align-items:center;gap:20px;text-decoration:none;min-height:44px;font-size:13px}
+    .choose span{font-size:25px;line-height:1}
+    figure{margin:0;min-width:0}
+    figure img{display:block;width:100%;object-fit:cover;border-radius:4px}
+    figcaption{padding-top:12px}
+    h2,h3{font:400 30px/1.06 Oranienbaum,Georgia,serif;letter-spacing:-.018em;margin:0}
+    figcaption p{color:var(--muted);font-size:12px;line-height:1.5;margin:7px 0 0;max-width:30ch}
+    .photoshoot{grid-column:1;grid-row:2/4;padding-right:10px}
+    .photoshoot img{height:265px;object-position:50% 43%}
+    .photoshoot h2{font-size:35px}
+    .date{grid-column:2;grid-row:1/4;padding-top:24px}
+    .date img{height:409px;object-position:48% center}
+    .date h2{font-size:36px}
+    .celebration{grid-column:3;grid-row:1/3}
+    .celebration img{height:238px;object-position:50% 37%}
+    .company{grid-column:4;grid-row:1/3;padding-top:39px}
+    .company img{height:199px;object-position:72% 65%}
+    .adventure{grid-column:3;grid-row:3}
+    .newyear{grid-column:4;grid-row:3}
+    .adventure img,.newyear img{height:105px}
+    .adventure img{object-position:50% 43%}
+    .newyear img{object-position:50% 62%}
+    .adventure h2,.newyear h2{font-size:27px}
+    .adventure figcaption,.newyear figcaption{padding-top:9px}
+    .adventure p,.newyear p{margin-top:5px}
+    .catalog{border-top:1px solid var(--line);padding-top:32px;padding-bottom:38px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
+    .catalog h2{font-size:50px;line-height:1.08}
+    .catalog p{color:var(--muted);font-size:14px;margin:0;max-width:31ch}
+    .mobile-nav{display:none}
+    @media(hover:hover){.main-nav a:hover,.choose:hover{text-decoration:underline;text-underline-offset:6px}.call:hover{background:var(--muted);border-color:var(--muted)}}
+    @media(min-width:761px) and (max-width:1150px){.wrap{width:calc(100% - 64px)}.header-inner{gap:20px}.main-nav{gap:18px}.main-nav a{font-size:11px}.spread{column-gap:22px}.intro h1{font-size:45px}.intro p,.choose{font-size:11px}.company h2,.celebration h2{font-size:27px}figcaption p{font-size:11px}.adventure h2,.newyear h2{font-size:25px}}
+    @media(max-width:760px){
+      .wrap{width:calc(100% - 40px)}
+      .header-inner{height:72px;gap:17px}
+      .brand{font-size:16px;letter-spacing:.035em;margin-right:auto}
+      .main-nav{display:none}
+      .menu{display:block;font-size:12px}
+      .call{font-size:12px;padding:0 13px;min-height:44px}
+      .mobile-nav.is-open{display:grid;position:absolute;top:72px;left:0;right:0;padding:12px 20px 18px;background:#fff;border-bottom:1px solid var(--line);z-index:3}
+      .mobile-nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}
+      .proposal{padding-top:29px;padding-bottom:27px}
+      .proposal::before{left:-230px;top:0;width:390px;height:540px;opacity:.45}
+      .spread{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:22px 19px}
+      .intro{grid-column:1/-1;grid-row:auto;position:relative;padding-bottom:4px}
+      .intro p{font-size:12px;margin-bottom:9px}
+      .intro h1{font-size:46px;margin-bottom:0;line-height:1.04}
+      .choose{position:absolute;right:0;bottom:3px;width:100px;gap:9px;font-size:11px;line-height:1.4}
+      .choose span{font-size:23px}
+      .photoshoot,.date,.celebration,.company,.adventure,.newyear{grid-column:auto;grid-row:auto;padding:0}
+      .photoshoot img,.date img{height:126px}
+      .celebration img,.company img,.adventure img,.newyear img{height:96px}
+      .photoshoot img{object-position:center 43%}
+      .date img{object-position:50% 45%}
+      .company img{object-position:70% 75%}
+      figcaption,.adventure figcaption,.newyear figcaption{padding-top:9px}
+      h2,.photoshoot h2,.date h2,.celebration h2,.company h2,.adventure h2,.newyear h2{font-size:24px;line-height:1.05}
+      figcaption p,.adventure p,.newyear p{font-size:11px;line-height:1.45;margin-top:6px;max-width:none}
+      .catalog{padding-top:24px;padding-bottom:28px;display:block}
+      .catalog h2{font-size:39px}
+      .catalog p{font-size:12px;line-height:1.55;margin-top:12px;max-width:35ch}
+    }
+    @media(max-width:360px){.wrap{width:calc(100% - 32px)}.header-inner{gap:10px}.brand{font-size:14px}.intro h1{font-size:42px}.spread{column-gap:15px}.choose{width:86px;font-size:10px}h2,.photoshoot h2,.date h2,.adventure h2,.newyear h2,.celebration h2,.company h2{font-size:23px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+  </style>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" data-preview-link aria-label="VLASOVSAIL, макет главной страницы">VLASOVSAIL</a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#" data-preview-link>Морские прогулки</a>
+        <a href="#" data-preview-link>Черноморская рыбалка</a>
+        <a href="#" data-preview-link aria-current="page">Аренда яхт и катеров</a>
+      </nav>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="mobile-nav">Меню</button>
+      <button class="call" type="button" title="Макет кнопки звонка">Позвонить</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Мобильная навигация" inert>
+      <a href="#" data-preview-link>Морские прогулки</a>
+      <a href="#" data-preview-link>Черноморская рыбалка</a>
+      <a href="#" data-preview-link aria-current="page">Аренда яхт и катеров</a>
+    </nav>
+  </header>
+  <main>
+    <section class="proposal wrap" data-proposal aria-labelledby="memories-title">
+      <div class="spread">
+        <header class="intro">
+          <p>За годы нашей работы</p>
+          <h1 id="memories-title">Мы с вами…</h1>
+          <a class="choose" href="#catalog">Выбрать свою яхту <span aria-hidden="true">↗</span></a>
+        </header>
+        <figure class="photoshoot" data-topic="0">
+          <img src="../../assets/rental-photoshoot.jpg" alt="Гостья на носу парусной яхты во время фотосессии" width="761" height="951">
+          <figcaption><h2>Проводили фотосессии</h2><p>Для пар и индивидуальных съёмок</p></figcaption>
+        </figure>
+        <figure class="date" data-topic="1">
+          <img src="../../assets/rental-date.jpg" alt="Пара отдыхает на палубе парусной яхты" width="761" height="951">
+          <figcaption><h2>Устраивали свидания</h2><p>Время только друг для друга</p></figcaption>
+        </figure>
+        <figure class="celebration" data-topic="2">
+          <img src="../../assets/rental-celebration.jpg" alt="Праздник на яхте с цветным конфетти" width="761" height="951">
+          <figcaption><h2>Отмечали ваши праздники</h2><p>Дни рождения и гендер-пати</p></figcaption>
+        </figure>
+        <figure class="company" data-topic="3">
+          <img src="../../assets/rental-company.jpg" alt="Парусные яхты выходят в море вместе" width="761" height="951">
+          <figcaption><h2>Выходили своей компанией</h2><p>С друзьями, близкими и коллегами</p></figcaption>
+        </figure>
+        <figure class="adventure" data-topic="4">
+          <img src="../../assets/rental-adventure.jpg" alt="Приключение под парусом: прыжок в море с яхты" width="638" height="798">
+          <figcaption><h2>Придумывали приключения</h2><p>Воплощали ваши креативные идеи</p></figcaption>
+        </figure>
+        <figure class="newyear" data-topic="5">
+          <img src="../../assets/rental-newyear.jpg" alt="Гости встречают Новый год на яхте в праздничных костюмах" width="1012" height="1350">
+          <figcaption><h2>Встречали Новый год</h2><p>И делились праздничным настроением</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="catalog wrap" id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Яхты и катера</h2>
+      <p>Под парусом или с ветерком на катере.<br>Выберите яхту для своего повода.</p>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('[data-preview-link]').forEach(link=>link.addEventListener('click',event=>event.preventDefault()));
+    const menu=document.querySelector('.menu');
+    const nav=document.querySelector('#mobile-nav');
+    function closeMenu(){menu.setAttribute('aria-expanded','false');nav.classList.remove('is-open');nav.inert=true;}
+    menu.addEventListener('click',()=>{const opening=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(opening));nav.classList.toggle('is-open',opening);nav.inert=!opening;});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});
+    document.addEventListener('click',event=>{if(!event.target.closest('.site-header'))closeMenu();});
+  </script>
+</body>
+</html>
