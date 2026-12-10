@@ -71,3 +71,18 @@
 .rental-memory-photo-controls button:not(:disabled):active,.rental-story-controls button:not(:disabled):active{transform:scale(.96)}
 @media(hover:hover){.rental-story-controls button:not(:disabled):hover{background:transparent;color:#142733;border-color:transparent}.rental-memory-photo-controls button:not(:disabled):hover::before{background:#fff}.rental-story-controls button:not(:disabled):hover::before{background:#e4e8ea}}
 @media(prefers-reduced-motion:reduce){.rental-memory-photo-controls button::before,.rental-story-controls button::before{transition:none}.rental-memory-photo-controls button:not(:disabled):active,.rental-story-controls button:not(:disabled):active{transform:none}}
+/* The rental enquiry uses the homepage's photograph, typography and field geometry. */
+.service-arenda .photo-enquiry{--home-inset:max(32px,calc((100vw - 1280px)/2));--ui-field-height:48px;--ui-field-radius:8px;scroll-margin-top:100px}
+.service-arenda .photo-enquiry h2{font:400 clamp(44px,4.4vw,66px)/1.05 Oranienbaum,Georgia,serif;letter-spacing:-.025em;margin:0 0 32px;text-wrap:balance}
+.service-arenda .photo-enquiry .editorial-booking-inner{grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:64px}
+.service-arenda .photo-enquiry .enquiry-form{display:block;width:100%;max-width:320px;justify-self:end;margin:0;padding:0;border:0;background:transparent;box-shadow:none}
+.service-arenda .photo-enquiry .form-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.service-arenda .photo-enquiry .enquiry-form label{font:450 14px/20px Onest,Arial,sans-serif;color:#fff}
+.service-arenda .photo-enquiry .enquiry-form input{box-sizing:border-box;width:100%;height:48px;min-height:48px;margin:8px 0 0;padding:11px 14px;border:1px solid #fff;border-radius:8px;background:#fffffff5;color:#142733;color-scheme:light;font:400 16px/24px Onest,Arial,sans-serif}
+.service-arenda .photo-enquiry .enquiry-form .ui-control{display:inline-flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;width:100%;height:48px;min-height:48px;margin:20px 0 0;padding:11px 20px;border:1px solid #fff;border-radius:999px;background:#fff;color:#142733;font:500 15px/24px Onest,Arial,sans-serif;letter-spacing:0;white-space:nowrap}
+.service-arenda .photo-enquiry .ui-icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5}
+.service-arenda .photo-enquiry .enquiry-form .form-note{margin:12px 0 0}
+.service-arenda .photo-enquiry .enquiry-form input:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.service-arenda .photo-enquiry .enquiry-form [aria-invalid=true]{border:2px solid #c32f44}
+@media(max-width:1100px){.service-arenda .photo-enquiry .editorial-booking-inner{gap:40px}}
+@media(max-width:760px){.service-arenda .photo-enquiry{--home-inset:24px;scroll-margin-top:88px}.service-arenda .photo-enquiry .editorial-booking-inner{grid-template-columns:1fr;gap:96px}.service-arenda .photo-enquiry .enquiry-form{justify-self:start}}
