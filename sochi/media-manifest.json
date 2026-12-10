@@ -1377,6 +1377,15 @@
       "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
       "sha256": "fd94958bb88c583f4732af3baefbc975acf21bb42989c4dbc77fbbf4aa87d9f6",
       "bytes": 103629
+    },
+    {
+      "file": "assets/nautical-helm.svg",
+      "sourceFile": "github-publication/repository/sochi/assets/nautical-helm.svg",
+      "sourceUrl": null,
+      "sourcePage": null,
+      "note": "Контурный декоративный штурвал, SVG-разметка для FAQ по запросу владельца.",
+      "sha256": "acf5cb4d1f70b43058b8edec5d1de9c0fc8825c0f67bf94fc09f91dd6af0924c",
+      "bytes": 1043
     }
   ]
 }

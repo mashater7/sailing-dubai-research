@@ -1,4 +1,11 @@
 /* December 9: the owner's corrections, shared with the home visual language. */
+/* Quiet nautical linework stays behind content and cannot intercept controls. */
+#faq{position:relative;isolation:isolate;overflow:clip}
+#faq::before{content:'';position:absolute;width:420px;aspect-ratio:1;left:-100px;bottom:-120px;background:url('./nautical-helm.svg') center/contain no-repeat;opacity:.065;pointer-events:none;z-index:-1;transform:rotate(-14deg)}
+@media(max-width:760px){#faq::before{width:290px;left:auto;right:-130px;bottom:-80px;opacity:.05}}
+.service-arenda #catalog{position:relative;isolation:isolate;overflow:clip}
+.service-arenda #catalog::after{content:'';position:absolute;right:-90px;bottom:55px;width:350px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.65;pointer-events:none;z-index:-1;transform:scaleX(-1)}
+@media(max-width:760px){.service-arenda #catalog::after{width:240px;right:-110px;bottom:12px;opacity:.5}}
 .air-page #fleet{position:relative;isolation:isolate}
 .air-page #fleet::before{content:"";position:absolute;inset:0 -24px;z-index:-1;background:url('./pappas-compass.svg') right top/680px auto no-repeat;pointer-events:none;opacity:.8}
 .home-contacts-copy{position:relative;isolation:isolate;overflow:clip}

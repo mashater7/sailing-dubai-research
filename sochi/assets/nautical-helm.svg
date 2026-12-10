@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#142733" stroke-linecap="round" stroke-linejoin="round">
+ <defs><g id="spoke"><path d="M195 162V70l-3-10V31c0-12 16-12 16 0v29l-3 10v92" stroke-width="2"/><path d="M192 48h16m-13 24h10m-10 7h10m-10 48h10m-10 7h10" stroke-width="1.5"/></g></defs>
+ <g><circle cx="200" cy="200" r="132" stroke-width="3"/><circle cx="200" cy="200" r="123" stroke-width="1.5"/><circle cx="200" cy="200" r="115" stroke-width="3"/><circle cx="200" cy="200" r="39" stroke-width="3"/><circle cx="200" cy="200" r="29" stroke-width="1.5"/><circle cx="200" cy="200" r="12" stroke-width="2"/>
+ <use href="#spoke"/><use href="#spoke" transform="rotate(45 200 200)"/><use href="#spoke" transform="rotate(90 200 200)"/><use href="#spoke" transform="rotate(135 200 200)"/><use href="#spoke" transform="rotate(180 200 200)"/><use href="#spoke" transform="rotate(225 200 200)"/><use href="#spoke" transform="rotate(270 200 200)"/><use href="#spoke" transform="rotate(315 200 200)"/>
+ </g>
+</svg>

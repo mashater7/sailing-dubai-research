@@ -248,6 +248,84 @@
       "source": "Материалы владельца, существующая галерея прогулок",
       "bytes": 264378,
       "sha256": "57741066d96a62840bb4e6d3268971a98b8bafb45e293e384141fc95b6a46ea8"
+    },
+    {
+      "key": "owner-shoot-sail",
+      "src": "gallery-media/owner-shoot-sail.jpg",
+      "thumb": "gallery-media/owner-shoot-sail.jpg",
+      "width": 1920,
+      "height": 2560,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "alt": "Портрет у паруса на фоне моря",
+      "source": "Материалы владельца: фотосессии/photo_2026-06-23_22-42-14.jpg",
+      "bytes": 329588,
+      "sha256": "67640911a71cb4bf5b0c71853cf9366d1509fbca8427690c97507e8ed91848c8"
+    },
+    {
+      "key": "owner-shoot-bow",
+      "src": "gallery-media/owner-shoot-bow.jpg",
+      "thumb": "gallery-media/owner-shoot-bow.jpg",
+      "width": 1920,
+      "height": 2560,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "alt": "Фотосессия на носу парусной яхты",
+      "source": "Материалы владельца: фотосессии/photo_2026-06-23_22-42-18.jpg",
+      "bytes": 497715,
+      "sha256": "58daa6aee6c8fcf60ac14aef4e87a6b17f12c76b9ae6117cc8e76ba93476e1c7"
+    },
+    {
+      "key": "owner-shoot-backstage",
+      "src": "gallery-media/owner-shoot-backstage.jpg",
+      "thumb": "gallery-media/owner-shoot-backstage.jpg",
+      "width": 1440,
+      "height": 1920,
+      "originalWidth": 1440,
+      "originalHeight": 1920,
+      "alt": "Съёмка на палубе под парусом",
+      "source": "Материалы владельца: фотосессии/photo_2026-12-10_16-02-01.jpg",
+      "bytes": 315118,
+      "sha256": "3929f1dc176bcd0d43b1c9a16fddd4b9fc9b9df3d79c3132a0218b5e3f8d1458"
+    },
+    {
+      "key": "owner-shoot-helm",
+      "src": "gallery-media/owner-shoot-helm.jpg",
+      "thumb": "gallery-media/owner-shoot-helm.jpg",
+      "width": 1440,
+      "height": 1920,
+      "originalWidth": 1440,
+      "originalHeight": 1920,
+      "alt": "Портретная фотосессия у штурвала",
+      "source": "Материалы владельца: фотосессии/photo_2026-12-10_16-02-07.jpg",
+      "bytes": 349238,
+      "sha256": "876fd18cdb5c153865adeda468a0e95374f515e48bcf0ba86a448a86932b47ed"
+    },
+    {
+      "key": "owner-date-sunset",
+      "src": "gallery-media/owner-date-sunset.jpg",
+      "thumb": "gallery-media/owner-date-sunset.jpg",
+      "width": 1242,
+      "height": 1553,
+      "originalWidth": 1242,
+      "originalHeight": 1553,
+      "alt": "Свидание на яхте в лучах заката",
+      "source": "Материалы владельца: свидания/623332300_18104426854749631_5526147318565287839_n.jpg",
+      "bytes": 256916,
+      "sha256": "2f799c32f8bffc70e7ff0cce8158ff89627a7fd7f62b5f56aceb138c8b562ea0"
+    },
+    {
+      "key": "owner-party-proposal",
+      "src": "gallery-media/owner-party-proposal.jpg",
+      "thumb": "gallery-media/owner-party-proposal.jpg",
+      "width": 1440,
+      "height": 959,
+      "originalWidth": 1440,
+      "originalHeight": 959,
+      "alt": "Предложение руки и сердца на яхте",
+      "source": "Материалы владельца: праздники/photo_2026-12-10_16-24-58.jpg",
+      "bytes": 201710,
+      "sha256": "2554a27551edbb0db60ebb23ef507756287697d8462cce9a2ce8d3edc0430d2a"
     }
   ],
   "albums": [
@@ -261,7 +339,11 @@
         "shoot-lifebuoy",
         "shoot-family",
         "shoot-stern",
-        "shoot-red"
+        "shoot-red",
+        "owner-shoot-sail",
+        "owner-shoot-bow",
+        "owner-shoot-backstage",
+        "owner-shoot-helm"
       ]
     },
     {
@@ -271,7 +353,8 @@
       "keys": [
         "date-owner",
         "date-selfie",
-        "date-mountains"
+        "date-mountains",
+        "owner-date-sunset"
       ]
     },
     {
@@ -279,7 +362,8 @@
       "title": "Отмечали ваши праздники",
       "detail": "Дни рождения и гендер-пати",
       "keys": [
-        "party-gender"
+        "party-gender",
+        "owner-party-proposal"
       ]
     },
     {
