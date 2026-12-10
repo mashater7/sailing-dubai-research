@@ -1,5 +1,9 @@
 # Interface references
 
+## Rental memories, 10 December 2026
+
+The compact captioned photography block on arenda/ adapts the semantic figure/image/caption grouping of [Gallery Grid with Captions by LN](https://21st.dev/@ln-dev7/components/gallery-02), component 26909, retrieved through 21st.dev. The six-column desktop/native mobile rail, Onest typography and colours follow this site's homepage. No React, Tailwind, gradients or reference images were imported. The rental copy and five event photographs come from the [owner's archived rental page](https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/); the sixth photograph is another image from that same original page. Historical counts reproduce the owner's archived text. Birthdays and gender parties were confirmed by the owner in this chat. The hero reuses the homepage component and existing wide/portrait sources.
+
 ## Current native interface
 
 [Place Card by ravikatiyar162](https://21st.dev/ravikatiyar162/card-22/default), component 7734, was retrieved earlier through 21st.dev. It informed the initial image/content/price/action hierarchy using real source records. The current vessel photo controls and native horizontal rail are a later adaptation of the Barnhouse reference below. Sample ratings, badges, tilt, React and Framer dependencies were not copied. No new 21st component was fetched for this revision.

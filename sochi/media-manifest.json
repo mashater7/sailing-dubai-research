@@ -1323,6 +1323,60 @@
       "note": "Кадр соответствующего видеоотзыва, без подмены фотографии.",
       "sha256": "51571ae2841d29d264d3d7abdde17ce1fdf983af189bb80a049c8c4b7152c9b2",
       "bytes": 40977
+    },
+    {
+      "file": "assets/rental-photoshoot.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-photoshoot.jpg",
+      "sourceUrl": "https://taplink.st/p/7/9/a/a/66300338.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "57615005b50a49f8c61d55eb3de80fa2118a736ab4b97b6717d87ae0325f12e6",
+      "bytes": 67332
+    },
+    {
+      "file": "assets/rental-date.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-date.jpg",
+      "sourceUrl": "https://taplink.st/p/a/c/d/e/66307031.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "cc7bfcc5d75b05453cecc6080f86371d566398a47f3da0c54d40231a9e083f4a",
+      "bytes": 84365
+    },
+    {
+      "file": "assets/rental-company.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-company.jpg",
+      "sourceUrl": "https://taplink.st/p/7/6/f/4/66300860.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "ef42da28242d4c6ac97c8e6c6fb1309cea9319b311a12a6513437b921a3122fe",
+      "bytes": 65595
+    },
+    {
+      "file": "assets/rental-adventure.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-adventure.jpg",
+      "sourceUrl": "https://taplink.st/p/8/8/e/b/66320003.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "dad15b0c4d7da4cd4924b6a732620984046b5068434f665993e8d7f082c37baa",
+      "bytes": 81082
+    },
+    {
+      "file": "assets/rental-newyear.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-newyear.jpg",
+      "sourceUrl": "https://taplink.st/p/d/7/e/1/66302866.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "05c08e9bd3364eadfb028354fce9ca2973f82416f6b969bc1ed7ebc6d3dc1e4f",
+      "bytes": 162966
+    },
+    {
+      "file": "assets/rental-celebration.jpg",
+      "sourceFile": "github-publication/repository/sochi/assets/rental-celebration.jpg",
+      "sourceUrl": "https://taplink.st/p/b/8/d/2/66320004.jpg?0",
+      "sourcePage": "https://web.archive.org/web/20260515074517/https://yachts1.ru/p/rent/",
+      "note": "Реальная фотография из соответствующего блока архивной страницы аренды yachts1.ru.",
+      "sha256": "fd94958bb88c583f4732af3baefbc975acf21bb42989c4dbc77fbbf4aa87d9f6",
+      "bytes": 103629
     }
   ]
 }
