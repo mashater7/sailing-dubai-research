@@ -61,3 +61,13 @@
 .rental-memory-photo-controls span{padding:6px 12px;background:#fff;border-radius:18px;color:#142733;font:400 12px/1.5 Onest,Arial,sans-serif;font-variant-numeric:tabular-nums}
 .rental-memory-photo[data-photo-dragging]{scroll-snap-type:none;cursor:grabbing;user-select:none}
 .rental-memory-photo[data-photo-dragging] a{cursor:grabbing}
+/* Small optical controls retain a full touch target. Position stays available to readers. */
+.rental-story-position,.rental-memory-photo-controls [data-memory-photo-count]{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;border:0!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+.rental-memory-photo-controls button,.rental-story-controls button{position:relative;isolation:isolate;width:44px;height:44px;border:0;background:transparent;color:#142733}
+.rental-memory-photo-controls button::before,.rental-story-controls button::before{content:'';position:absolute;inset:7px;border-radius:50%;background:rgb(255 255 255 / .86);box-shadow:0 1px 5px #14273315;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);pointer-events:none;transition:background-color 140ms ease}
+.rental-story-controls button::before{background:#f1f3f4;box-shadow:none}
+.rental-memory-photo-controls button svg,.rental-story-controls button svg{position:relative;z-index:1;width:14px;height:14px}
+.rental-memory-photo-controls button:disabled{opacity:.4}
+.rental-memory-photo-controls button:not(:disabled):active,.rental-story-controls button:not(:disabled):active{transform:scale(.96)}
+@media(hover:hover){.rental-story-controls button:not(:disabled):hover{background:transparent;color:#142733;border-color:transparent}.rental-memory-photo-controls button:not(:disabled):hover::before{background:#fff}.rental-story-controls button:not(:disabled):hover::before{background:#e4e8ea}}
+@media(prefers-reduced-motion:reduce){.rental-memory-photo-controls button::before,.rental-story-controls button::before{transition:none}.rental-memory-photo-controls button:not(:disabled):active,.rental-story-controls button:not(:disabled):active{transform:none}}
