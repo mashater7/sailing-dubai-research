@@ -1,0 +1,53 @@
+{
+  "source": "Карточки действующего сайта и подписанные папки владельца",
+  "boats": [
+    {
+      "slug": "alysia",
+      "name": "АлисиА",
+      "photos": 5,
+      "peoplePhotos": 2
+    },
+    {
+      "slug": "arabella",
+      "name": "Арабелла",
+      "photos": 3,
+      "peoplePhotos": 2
+    },
+    {
+      "slug": "shadow",
+      "name": "Шэдоу",
+      "photos": 4,
+      "peoplePhotos": 2
+    },
+    {
+      "slug": "kaisa",
+      "name": "Каиса",
+      "photos": 4,
+      "peoplePhotos": 2
+    },
+    {
+      "slug": "silvia",
+      "name": "Сильвия",
+      "photos": 3,
+      "peoplePhotos": 0
+    },
+    {
+      "slug": "dragonfly",
+      "name": "DragonFly",
+      "photos": 2,
+      "peoplePhotos": 0
+    },
+    {
+      "slug": "grandezza",
+      "name": "Grandezza",
+      "photos": 2,
+      "peoplePhotos": 0
+    },
+    {
+      "slug": "adel",
+      "name": "Адель",
+      "photos": 4,
+      "peoplePhotos": 0
+    }
+  ]
+}
