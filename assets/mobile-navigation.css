@@ -1,0 +1,32 @@
+/* Barnhouse reference principle: brand left, menu right, one full-screen list. */
+.mobile-menu-contacts,.menu-close-icon{display:none}
+html body .site-header .menu-toggle svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5}
+html body .site-header .menu-toggle .menu-close-icon{display:none}
+@media(max-width:1024px){
+ html body .site-header{position:relative;inset:0 0 auto;height:auto;min-height:72px;padding:0;z-index:80;border-bottom:0}
+ html[data-nav-enhanced] body .site-header{position:fixed;height:72px}
+ html[data-nav-enhanced] body:not(.air-page):not(.has-air-hero){padding-top:72px}
+ html body .site-header .header-inner{position:static;display:flex;align-items:center;justify-content:space-between;width:calc(100% - 40px);min-height:72px;padding:0;margin:0 auto;border:0;border-radius:0;gap:20px;background:none;box-shadow:none;transform:none}
+ html body .site-header .brand{flex:0 0 auto;margin:0}
+ html body .site-header .brand-name{font:550 16px/1.3 Onest,Arial,sans-serif;letter-spacing:.055em}
+ html body .site-header .header-contact.header-call{display:none}
+ html body .site-header .header-inner .menu-toggle{display:none;flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:10px;margin:0 0 0 auto;border:0;border-radius:0;background:transparent;color:inherit;box-shadow:none}
+ html[data-header-theme="photo"] body .site-header .header-inner .menu-toggle{background:transparent;border:0;color:#fff}
+ html[data-nav-enhanced] body .site-header .header-inner .menu-toggle{display:inline-flex}
+ html body .site-header .menu-toggle::before,html body .site-header .menu-toggle::after{content:none}
+ html body .site-header .main-nav{position:static;display:flex;flex-direction:column;align-items:stretch;width:100%;margin:0;padding:24px 0;gap:0;border:0;border-radius:0;box-shadow:none;background:#fff;color:var(--ink);font-family:Onest,Arial,sans-serif;transform:none}
+ html:not([data-nav-enhanced]) body .site-header .header-inner{flex-wrap:wrap}
+ html[data-nav-enhanced] body .site-header .main-nav{display:none}
+ html[data-nav-enhanced] body .site-header .main-nav[data-open]{position:fixed;display:flex;inset:72px 0 0;width:100%;height:calc(100dvh - 72px);max-height:none;overflow-y:auto;overscroll-behavior:contain;padding:16px 24px max(32px,env(safe-area-inset-bottom));background:var(--ink,#142733);color:#fff;transform:none;animation:none}
+ html body .site-header .main-nav>a{display:flex;align-items:center;justify-content:flex-start;width:100%;min-height:58px;margin:0;padding:14px 0;border:0;border-bottom:1px solid #ffffff29;border-radius:0;font:450 20px/1.4 Onest,Arial,sans-serif;text-align:left;text-decoration:none;white-space:normal;color:inherit}
+ html body .site-header .mobile-menu-contacts{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:28px;padding-bottom:16px}
+ html body .site-header .mobile-menu-contacts a{display:inline-flex;align-items:center;min-height:48px;width:auto;margin:0;padding:0;font:450 20px/1.4 Onest,Arial,sans-serif;color:inherit;text-decoration:none;border:0}
+ html body .site-header .mobile-menu-contacts .mobile-menu-booking{padding:11px 18px;border:1px solid #ffffff80;border-radius:999px;font-size:14px}
+ html[data-menu-open],html[data-menu-open] body{overflow:hidden}
+ html[data-menu-open] body .site-header{background:var(--ink,#142733);color:#fff;border-color:transparent}
+ html[data-menu-open] body .site-header .brand,html[data-menu-open] body .site-header .menu-toggle{color:#fff;background:transparent}
+ html body .site-header .menu-toggle[aria-expanded=true] .menu-open-icon{display:none}
+ html body .site-header .menu-toggle[aria-expanded=true] .menu-close-icon{display:block}
+ html body .site-header :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:5px}
+}
+@media(max-width:360px){html body .site-header .brand-name{font-size:15px}}

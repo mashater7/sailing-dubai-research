@@ -7,13 +7,6 @@ import {validateEnquiry,buildTelegramUrl,moscowToday} from './enquiry.mjs?v=2026
 import {initEditorial} from './editorial.mjs?v=20261207-layout';
 import {initScrollCollections} from './scroll-collections.mjs?v=20261210-shared-hero';
 initProgrammePicker();
-const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
-const closeMenu=()=>{nav?.removeAttribute('data-open');toggle?.setAttribute('aria-expanded','false');};
-toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.toggleAttribute('data-open',open);});
-nav?.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle?.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});
-document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
-matchMedia('(min-width:1025px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
 document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const url=new URL(a.href,location.href);if(url.pathname!==location.pathname||url.origin!==location.origin)return;const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));if(target?.tagName==='DETAILS')target.open=true;}));
 document.querySelectorAll('.enquiry-form').forEach(form=>{
  if(form.hasAttribute('data-simple-enquiry')){
