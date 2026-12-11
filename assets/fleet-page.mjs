@@ -13,5 +13,6 @@ document.querySelectorAll('.fleet-page .catalog-card').forEach(card=>{
   sync();
  }));
  card.querySelectorAll('[data-boat-prev],[data-boat-next]').forEach(button=>button.addEventListener('click',()=>queueMicrotask(sync)));
+ new MutationObserver(sync).observe(card.querySelector('[data-boat-gallery]'),{subtree:true,attributes:true,attributeFilter:['tabindex']});
  queueMicrotask(sync);
 });

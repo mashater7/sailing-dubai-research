@@ -1,5 +1,5 @@
 import {initFleetSelector} from './fleet-selector.mjs?v=20261207-choice';
-import {initFleetGalleries} from './fleet-gallery.mjs?v=20261207-scroll';
+import {initFleetGalleries} from './fleet-gallery.mjs?v=ac51dd10768e';
 import {initProgrammePicker} from './programme-picker.mjs?v=20261206-options';
 import {initMotion} from './interface-motion.mjs?v=20261207-scroll';
 import {initMediaGalleries} from './media-gallery.mjs?v=e9e28f28e3bb';
@@ -9,6 +9,7 @@ import {initScrollCollections} from './scroll-collections.mjs?v=20261210-shared-
 initProgrammePicker();
 document.querySelectorAll('[data-open-booking]').forEach(a=>a.addEventListener('click',()=>{const url=new URL(a.href,location.href);if(url.pathname!==location.pathname||url.origin!==location.origin)return;const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));if(target?.tagName==='DETAILS')target.open=true;}));
 document.querySelectorAll('.enquiry-form').forEach(form=>{
+ if(form.hasAttribute('data-direct-enquiry'))return;
  if(form.hasAttribute('data-simple-enquiry')){
   const errorBox=form.querySelector('.form-error');
   form.addEventListener('input',()=>{errorBox.textContent='';for(const input of form.querySelectorAll('[aria-invalid]'))input.removeAttribute('aria-invalid');});

@@ -1,4 +1,4 @@
-// Native outer scrolling owns touch gestures; inner photos change only by controls.
+// Horizontal gestures on a photo change that boat's photos; body swipes browse boats.
 const readyPhotos=new WeakSet(),readyRails=new WeakSet();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const instant=()=>reduced.matches||document.documentElement.dataset.input==='keyboard';
@@ -28,6 +28,29 @@ export function initFleetGalleries(){
     };
     previous?.addEventListener('click',event=>{index=Math.max(0,index-1);render(event.detail===0);});
     next?.addEventListener('click',event=>{index=Math.min(frames.length-1,index+1);render(event.detail===0);});
+    let gesture=null,suppressUntil=0;
+    gallery.addEventListener('pointerdown',event=>{
+      suppressUntil=0;
+      if(event.pointerType!=='touch'||!event.isPrimary||event.target.closest('button'))return;
+      gesture={id:event.pointerId,x:event.clientX,y:event.clientY,dragging:false};
+    });
+    gallery.addEventListener('pointermove',event=>{
+      if(!gesture||gesture.id!==event.pointerId)return;
+      const dx=event.clientX-gesture.x,dy=event.clientY-gesture.y;
+      if(!gesture.dragging&&Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.2){gesture.dragging=true;gallery.setPointerCapture(event.pointerId);}
+      if(!gesture.dragging)return;
+      event.preventDefault();strip.style.transitionDuration='0ms';
+      const edge=(index===0&&dx>0)||(index===frames.length-1&&dx<0),offset=edge?dx*.2:dx;
+      strip.style.transform=`translateX(calc(${-index*100}% + ${offset}px))`;
+    },{passive:false});
+    gallery.addEventListener('pointerup',event=>{
+      if(!gesture||gesture.id!==event.pointerId)return;
+      const dx=event.clientX-gesture.x,dy=event.clientY-gesture.y,swiped=gesture.dragging&&Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2;
+      if(swiped){index=Math.max(0,Math.min(frames.length-1,index+(dx<0?1:-1)));suppressUntil=performance.now()+600;}
+      gesture=null;render();
+    });
+    gallery.addEventListener('pointercancel',()=>{gesture=null;render(true);});
+    gallery.addEventListener('click',event=>{if(event.detail!==0&&performance.now()<suppressUntil){event.preventDefault();event.stopImmediatePropagation();suppressUntil=0;}},true);
     if(expand){
       expand.disabled=!document.querySelector('.lightbox');
       expand.addEventListener('click',()=>{

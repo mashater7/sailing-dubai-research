@@ -1,4 +1,4 @@
-import {initVisibleFormFocus} from './form-visibility.mjs?v=20261212';
+import {initVisibleFormFocus} from './form-visibility.mjs?v=20261212-direct';
 initVisibleFormFocus();
 // The indicator follows actual aria-pressed state, including keyboard and resize.
 // Sliding behavior adapted to native filter buttons from 21st Sliding Tabs:
@@ -20,18 +20,6 @@ document.querySelectorAll('.filter-bar').forEach(bar=>{
  new ResizeObserver(()=>{bar.dataset.filterResizing='';sync();cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>delete bar.dataset.filterResizing);}).observe(bar);
  sync();requestAnimationFrame(()=>{sync();bar.dataset.filterReady='';});
  document.fonts.ready.then(sync);
-});
-
-// Fit the active photo's native ratio, including portrait family photographs.
-// The build supplies the first ratio before paint; no crop or matte is needed.
-document.querySelectorAll('[data-boat-gallery]').forEach(gallery=>{
- const frames=[...gallery.querySelectorAll('.catalog-frame')];
- const sync=()=>{
-  const frame=frames.find(f=>f.getAttribute('tabindex')==='0')||frames[0],img=frame?.querySelector('img');
-  const width=Number(img?.getAttribute('width')),height=Number(img?.getAttribute('height'));
-  if(width>0&&height>0)gallery.style.setProperty('--boat-ratio',`${width}/${height}`);
- };
- new MutationObserver(sync).observe(gallery,{subtree:true,attributes:true,attributeFilter:['tabindex']});sync();
 });
 
 // A portrait elsewhere in the rail must not leave blank space below this boat.

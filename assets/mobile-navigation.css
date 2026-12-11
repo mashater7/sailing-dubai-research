@@ -6,6 +6,7 @@ html body .site-header .menu-toggle .menu-close-icon{display:none}
  html body .site-header{position:relative;inset:0 0 auto;height:auto;min-height:72px;padding:0;z-index:80;border-bottom:0}
  html[data-nav-enhanced] body .site-header{position:fixed;height:72px}
  html[data-nav-enhanced] body:not(.air-page):not(.has-air-hero){padding-top:72px}
+ html:not([data-menu-open]) body:not(.air-page):not(.has-air-hero) .site-header{background:#fff;color:var(--ink)}
  html body .site-header .header-inner{position:static;display:flex;align-items:center;justify-content:space-between;width:calc(100% - 40px);min-height:72px;padding:0;margin:0 auto;border:0;border-radius:0;gap:20px;background:none;box-shadow:none;transform:none}
  html body .site-header .brand{flex:0 0 auto;margin:0}
  html body .site-header .brand-name{font:550 16px/1.3 Onest,Arial,sans-serif;letter-spacing:.055em}

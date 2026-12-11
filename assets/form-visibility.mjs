@@ -3,7 +3,7 @@ export function initVisibleFormFocus(){
  let frame;
  const ensureVisible=()=>{
   const input=document.activeElement;
-  if(!input?.matches('.photo-enquiry input,.sailing-enquiry input'))return;
+  if(!input?.matches('.photo-enquiry input,.sailing-enquiry input,.direct-enquiry input'))return;
   const box=input.getBoundingClientRect(),header=document.querySelector('.site-header')?.getBoundingClientRect();
   const viewport=window.visualViewport,offset=viewport?.offsetTop||0;
   const top=Math.max(offset,header?.bottom||0)+16,bottom=offset+(viewport?.height||innerHeight)-16;
