@@ -1,0 +1,72 @@
+/* December 9: the owner's corrections, shared with the home visual language. */
+/* Quiet nautical linework stays behind content and cannot intercept controls. */
+#faq{position:relative;isolation:isolate;overflow:clip}
+#faq::before{content:'';position:absolute;width:420px;aspect-ratio:1;left:-100px;bottom:-120px;background:url('./nautical-helm.svg?v=e7cb132f1b28') center/contain no-repeat;opacity:.065;pointer-events:none;z-index:-1;transform:rotate(-14deg)}
+@media(max-width:760px){#faq::before{width:290px;left:auto;right:-130px;bottom:-80px;opacity:.05}}
+.service-arenda #catalog{position:relative;isolation:isolate;overflow:clip}
+.service-arenda #catalog::after{content:'';position:absolute;right:-90px;bottom:55px;width:350px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.65;pointer-events:none;z-index:-1;transform:scaleX(-1)}
+@media(max-width:760px){.service-arenda #catalog::after{width:240px;right:-110px;bottom:12px;opacity:.5}}
+.air-page #fleet{position:relative;isolation:isolate}
+.air-page #fleet::before{content:"";position:absolute;inset:0 -24px;z-index:-1;background:url('./pappas-compass.svg') right top/680px auto no-repeat;pointer-events:none;opacity:.8}
+.home-contacts-copy{position:relative;isolation:isolate;overflow:clip}
+.home-contacts-copy> :not(.home-contacts-sailboat){position:relative;z-index:1}
+.home-contacts-sailboat{position:absolute;pointer-events:none;right:-40px;bottom:-100px;width:320px;aspect-ratio:276/452;background:url('./pappas-sailboat.svg') center/contain no-repeat;opacity:.5}
+.reviews-platforms{display:flex;flex-wrap:wrap;gap:16px}
+.reviews-platforms .review-platform{display:flex;flex:1 1 220px;align-items:center;justify-content:space-between;gap:28px;min-height:88px;padding:18px 22px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font:500 18px/1.4 Onest,Arial,sans-serif;transition:background-color 160ms,border-color 160ms}
+.review-platform-copy{display:flex;flex-direction:column;gap:5px}
+.review-platform-action{font-size:13px;font-weight:400;color:var(--muted)}
+.review-platform-arrow{display:grid;place-items:center;align-self:stretch;min-width:44px;border-left:1px solid var(--line);padding-left:20px;font-size:26px}
+.reviews-platforms .review-platform:hover{border-color:var(--action);background:#f5f7fc}
+.reviews-platforms .review-platform:focus-visible{outline:3px solid var(--action);outline-offset:4px}
+.service-page .reviews-platforms .review-platform{flex-basis:100%}
+.service-page .hero.hero-product{min-height:650px;display:flex;align-items:center;padding:60px max(32px,calc((100vw - 1280px)/2));margin:0;width:100%;border-radius:0}
+.service-page .hero.hero-product .hero-copy{position:relative;inset:auto;max-width:1120px;width:100%;padding:0}
+.service-page .hero.hero-product h1{font:400 clamp(58px,6vw,88px)/1.02 Oranienbaum,Georgia,serif;letter-spacing:-.025em;max-width:16ch;margin:0 0 24px}
+.service-page .hero.hero-product .hero-intro{max-width:54ch;font-size:16px;line-height:1.6;margin:0 0 30px;color:#fff}
+.service-page .hero.hero-product::before{background:linear-gradient(90deg,#041a29d9,#041a2980 68%,#041a2930)}
+.service-essentials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:0 0 30px;padding:24px 0 0;border-top:1px solid #ffffff80;max-width:1040px}
+.service-essentials>div{display:flex;flex-direction:column-reverse;justify-content:end;gap:9px;min-width:0}
+.service-essentials dt{font:400 13px/1.5 Onest,Arial,sans-serif;color:#fff;max-width:24ch}
+.service-essentials dd{font:400 clamp(25px,2.7vw,38px)/1.12 Oranienbaum,Georgia,serif;margin:0;color:#fff}
+.service-page .hero-actions .button,.service-private>.button{display:inline-flex;align-items:center;gap:24px;min-height:50px;border-radius:999px;text-decoration:none}
+.service-page .hero-actions svg,.service-private>.button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;flex:none}
+.service-page .service-story{display:grid;grid-template-columns:1fr 1fr;gap:80px;padding-block:96px 72px}
+.service-page .service-story p{font:400 16px/1.75 Onest,Arial,sans-serif;color:var(--muted);max-width:60ch;margin:0 0 18px}
+.service-page .service-story .small{font-size:13px}
+.service-page .service-moments{position:relative;isolation:isolate;width:100%;max-width:none;padding:0 0 80px;overflow:clip}
+.service-moments .moments-inner{width:100%;max-width:none}
+.service-moments .section-head{width:calc(100% - 64px);max-width:1280px;margin:0 auto 32px}
+.service-moments .media-rows{grid-template-rows:repeat(2,240px)}
+.service-moments .album-item{border-radius:6px}
+.service-moments .media-row{justify-content:flex-start}
+.service-moments .media-play{width:44px;height:44px;border-radius:50%;background:#142733cc}
+.service-page .service-private>.button{margin-top:32px}
+.service-page .sailing-enquiry h2{max-width:15ch;font-size:clamp(48px,5vw,72px)}
+.service-page #fleet{padding-block:96px}
+.service-page #reviews h2,.service-page #faq h2,.service-page #fleet h2,.service-story h2,.service-moments h2{font:400 clamp(44px,4.4vw,66px)/1.05 Oranienbaum,Georgia,serif;letter-spacing:-.025em}
+@media(min-width:761px){
+ .service-moments .media-rows{display:flex;flex-direction:row;width:100%;gap:8px}
+ .service-moments .media-row{display:contents}
+ .service-moments .album-item{flex:var(--media-width-ratio,1) 1 0%;width:auto;height:auto}
+ .service-moments .media-gallery-controls{display:none}
+}
+@media(max-width:760px){
+ .air-page #fleet::before{background-size:420px auto;inset:0 -12px}
+ .reviews-platforms .review-platform{flex-basis:100%;min-height:76px;padding:14px 18px;font-size:17px}
+ .service-page .hero.hero-product{min-height:720px;padding:36px 24px}
+ .service-page .hero.hero-product h1{font-size:54px;margin-bottom:20px}
+ .service-page .hero.hero-product .hero-intro{font-size:15px;margin-bottom:24px}
+ .service-essentials{grid-template-columns:1fr 1fr;gap:24px 16px;padding-top:20px;margin-bottom:26px}
+ .service-essentials dd{font-size:30px}
+ .service-essentials dt{font-size:12px}
+ .service-page .hero-actions .button{font-size:14px;gap:14px;padding-inline:20px}
+ .service-page .service-story{grid-template-columns:1fr;gap:24px;padding-block:64px 40px}
+ .service-page .service-story h2{margin:0}
+ .service-moments .section-head{width:calc(100% - 48px);margin-bottom:24px}
+ .service-moments .media-rows{grid-template-rows:repeat(2,190px)}
+ .service-page .service-moments{padding-bottom:48px}
+ .service-page #fleet{padding-block:64px}
+ .service-private>.button{white-space:normal;font-size:14px;gap:16px}
+}
+@media(max-width:360px){.service-page .hero.hero-product h1{font-size:46px}.service-essentials dd{font-size:26px}.service-page .hero.hero-product{padding-inline:24px}}
+@media(prefers-reduced-motion:reduce){.reviews-platforms .review-platform{transition:none}}
