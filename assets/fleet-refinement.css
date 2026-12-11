@@ -1,17 +1,40 @@
-/* Shared refinements requested by the owner: authentic photos, clear prices. */
-.catalog-card .catalog-frame img{object-fit:contain;background:#fff}
-.catalog-card .catalog-photo{aspect-ratio:16/9;background:#fff}
-.catalog-card .catalog-rate{white-space:nowrap}
-.catalog-card .catalog-rate span{display:inline;font:inherit;color:inherit}
-.catalog-card .catalog-bottom{justify-content:flex-start}
-.boat-layout .boat-cover{aspect-ratio:3/2;object-fit:contain;background:#fff}
+/* One photo component: native ratio, one edge, no matte or circular overlays. */
+body .catalog-card{min-width:0;background:transparent;border-radius:0;overflow:visible}
+body .catalog-card .catalog-photo{position:relative;display:block;width:100%;height:auto;max-height:none;aspect-ratio:var(--boat-ratio,16/9);margin:0;border-radius:10px;overflow:hidden;background:transparent;isolation:isolate}
+body .catalog-card .catalog-photo-window{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:inherit;overflow:hidden}
+body .catalog-card .catalog-photo-strip{border-radius:inherit}
+body .catalog-card .catalog-frame{display:block;flex:0 0 100%;width:100%;height:100%;min-width:0;border-radius:inherit;overflow:hidden}
+body .catalog-card .catalog-frame img{display:block;width:100%;height:100%;padding:0;border:0;border-radius:inherit;object-fit:contain;background:transparent}
+body .catalog-card[data-cover-title] .catalog-photo::after{display:none}
+body .catalog-card .catalog-body{padding:16px 0;gap:8px;background:transparent}
+body .catalog-card .catalog-body:hover{background:transparent}
+body .catalog-card .catalog-label h2,body .catalog-card .catalog-label h3{font:500 28px/1.15 Onest,Arial,sans-serif;letter-spacing:-.025em;margin:5px 0 0}
+body .catalog-card .catalog-capacity{font-size:14px;line-height:1.5;margin:8px 0 0;min-height:0;max-width:none;color:var(--muted)}
+body .catalog-card .catalog-rate{margin:0;font:500 22px/1.4 Onest,Arial,sans-serif;white-space:nowrap}
+body .catalog-card .catalog-rate span{display:inline;font:inherit;color:inherit}
+body .catalog-card .catalog-bottom{display:flex;align-items:center;gap:12px;margin-top:12px}
+body .catalog-card .catalog-detail{display:inline-flex;align-items:center;gap:8px;width:auto;min-width:0;height:auto;min-height:44px;padding:0;margin:0;border:0;border-radius:0;background:transparent;color:var(--ink);font:500 14px/1.5 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;box-shadow:none}
+body .catalog-card .catalog-detail svg{display:block;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}
+body .catalog-card .catalog-detail::before,body .catalog-card .catalog-detail::after{content:none;display:none}
+body .catalog-card .catalog-photo-tools{display:flex;justify-content:flex-end;position:absolute;inset:auto 4px 4px auto;z-index:3;padding:0}
+body .catalog-card .catalog-photo-tools>[data-photo-count]{display:none}
+body .catalog-card .catalog-photo-buttons{display:flex;gap:8px}
+body .catalog-card .catalog-photo-buttons button{display:grid;place-items:center;position:relative;width:44px;height:44px;min-width:44px;min-height:44px;padding:12px;border:0;border-radius:8px;background:#fffffff2;color:var(--ink);box-shadow:none}
+body .catalog-card .catalog-photo-buttons button::before,body .catalog-card .catalog-photo-buttons button::after{content:none;display:none}
+body .catalog-card .catalog-photo-buttons button:disabled{visibility:hidden;pointer-events:none}
+body .catalog-card .catalog-photo-buttons svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}
+body .catalog-card .catalog-expand{display:none}
+body .boat-layout .boat-cover{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;background:transparent;border-radius:10px}
 .boat-layout .boat-price span{font:inherit;color:inherit}
-.fleet-page .fleet-page-intro::before{left:auto;right:-100px;top:-110px;width:500px;height:500px;opacity:.65}
-.fleet-page .fleet-page-heading{position:relative}
-.fleet-page .fleet-page-intro{overflow:clip}
+.fleet-selector-footer{display:flex;justify-content:flex-start;margin-top:24px}
+body.air-page .fleet-selector .catalog-label{display:block}
+body.air-page .has-fleet-selector .catalog-label{display:none}
+.fleet-page .fleet-page-intro{position:relative;isolation:isolate;overflow:visible;min-height:230px}
+.fleet-page .fleet-page-intro::before{content:'';position:absolute;left:auto;right:0;top:12px;width:200px;height:200px;background:url('./pappas-compass.svg') center/contain no-repeat;opacity:.5;pointer-events:none;z-index:-1}
+body.air-page #fleet::before{content:'';position:absolute;inset:16px 0 auto auto;width:200px;height:200px;background:url('./pappas-compass.svg') center/contain no-repeat;opacity:.5;pointer-events:none;z-index:-1}
 .service-arenda #catalog{position:relative;isolation:isolate}
-.service-arenda #catalog::before{content:'';position:absolute;z-index:-1;top:-120px;right:0;width:420px;height:420px;background:url('./pappas-compass.svg') center/contain no-repeat;opacity:.55;pointer-events:none}
-.filter-bar[data-sliding-filter]{position:relative;display:inline-flex;align-items:stretch;gap:0;width:420px;max-width:100%;padding:4px;border:1px solid var(--line);border-radius:999px;background:#f5f7f8;isolation:isolate}
+.service-arenda #catalog::before{content:'';position:absolute;z-index:-1;top:20px;right:0;width:200px;height:200px;background:url('./pappas-compass.svg') center/contain no-repeat;opacity:.5;pointer-events:none}
+.filter-bar[data-sliding-filter]{position:relative;display:inline-flex;align-items:stretch;gap:0;width:420px;max-width:100%;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface,#f5f7f8);isolation:isolate}
 .filter-bar[data-sliding-filter] button{position:relative;z-index:1;flex:1 1 0;min-width:0;min-height:44px;margin:0;padding:10px 12px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:500 15px/24px Onest,Arial,sans-serif;white-space:nowrap;transition:color 200ms ease-out}
 .filter-bar[data-sliding-filter] button[aria-pressed=true]{color:#fff;background:transparent}
 .filter-bar[data-sliding-filter] button:focus-visible{outline:3px solid var(--action);outline-offset:3px}
@@ -19,45 +42,54 @@
 .filter-bar[data-filter-ready] .filter-indicator{transition:transform 250ms cubic-bezier(.22,1,.36,1)}
 .filter-bar[data-filter-resizing] .filter-indicator{transition:none}
 @media(max-width:760px){
- .fleet-page .fleet:not(.fleet-gallery),.service-page .fleet:not(.fleet-gallery){grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}
- .fleet-page .catalog-label h2,.service-page .catalog-label h3{font:500 23px/1.15 Onest,Arial,sans-serif;letter-spacing:-.025em;margin-top:6px}
- .catalog-card .catalog-body{padding:12px 0 0}
- .catalog-card .catalog-label>span{font-size:12px;line-height:1.4}
- .catalog-card .catalog-capacity{font-size:12px;line-height:1.5;min-height:36px;margin:8px 0 0}
- .catalog-card .catalog-bottom{margin-top:8px;gap:0}
- .catalog-card .catalog-rate{font:500 clamp(15px,4.2vw,19px)/1.5 Onest,Arial,sans-serif;letter-spacing:-.025em}
- .catalog-card .catalog-rate span{font:inherit}
- .catalog-photo .catalog-photo-buttons{gap:2px}
- .catalog-photo .catalog-photo-buttons button{width:44px;height:44px;min-width:44px;padding:12px}
- .catalog-card .catalog-photo-tools{right:0;bottom:0;left:auto;padding:0}
- .catalog-card .catalog-expand{top:0;right:0;width:44px;height:44px;padding:13px}
- .catalog-card .catalog-expand,.catalog-card .catalog-photo-buttons button{position:relative;border:0;background:transparent;color:var(--ink);box-shadow:none}
- .catalog-card .catalog-expand{position:absolute}
- .catalog-card .catalog-expand::before,.catalog-card .catalog-photo-buttons button::before{content:'';position:absolute;inset:7px;border-radius:50%;background:#fffffff0;z-index:-1}
- .catalog-card .catalog-photo-buttons button:disabled{opacity:0;pointer-events:none}
- .catalog-card .catalog-photo-tools>[data-photo-count]{display:none}
- .catalog-card .catalog-expand:hover,.catalog-card .catalog-photo-buttons button:hover{background:transparent;color:var(--action)}
- .fleet-page .fleet-thumbnails{gap:4px;margin-top:6px;padding:4px 2px}
- .fleet-page .fleet-thumbnails a{flex-basis:44px;min-height:44px;border-radius:2px}
- .fleet-page .fleet-thumbnails img{width:44px;height:44px;object-fit:contain}
+ body.service-page .fleet:not(.fleet-gallery){display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+ body.service-page .fleet-gallery>.catalog-card{flex:0 0 100%;width:100%;min-width:0}
+ body .catalog-card .catalog-body{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:4px 12px;padding:12px 0 0;border-bottom:0}
+ body .catalog-card .catalog-label{grid-column:1;grid-row:1;min-width:0}
+ body .catalog-card .catalog-label>span{font-size:12px;line-height:1.4}
+ body .catalog-card .catalog-label h2,body .catalog-card .catalog-label h3{font-size:26px;line-height:1.15;margin:4px 0 0}
+ body .catalog-card .catalog-capacity{grid-column:1/-1;grid-row:2;font-size:14px;line-height:1.5;margin:3px 0 0;min-height:0}
+ body .catalog-card .catalog-bottom{grid-column:2;grid-row:1;align-self:end;margin:0;gap:0}
+ body .catalog-card .catalog-rate{font-size:18px;line-height:1.4;letter-spacing:-.02em}
+ body .catalog-card .catalog-detail{min-height:36px;font-size:14px}
+ .fleet-page[data-fleet-enhanced] .fleet-thumbnails{display:none}
+ .fleet-page .fleet-page-intro{display:block;padding-top:28px;padding-bottom:24px;min-height:196px}
+ .fleet-page .fleet-page-intro::before{width:168px;height:168px;top:12px;right:0}
+ .fleet-page .fleet-page-lead{margin-top:18px;font-size:15px}
  .filter-bar[data-sliding-filter]{display:flex;width:100%;flex-wrap:nowrap}
- .filter-bar[data-sliding-filter] button{padding:10px 12px;font-size:13px}
- .service-arenda .filter-bar[data-sliding-filter] button{padding-inline:8px;font-size:12px}
- .fleet-page .fleet-page-intro::before{width:330px;height:330px;right:-115px;top:-50px}
- .service-arenda #catalog::before{width:300px;height:300px;top:-70px;right:-20px}
- body.air-page .fleet-selector .fleet-choice-panels{gap:12px}
- body.air-page .fleet-selector .fleet-choice-panels>.catalog-card{flex:0 0 calc((100% - 12px)/2);width:calc((100% - 12px)/2)}
- body.air-page .fleet-selector .catalog-photo{aspect-ratio:16/9}
- body.air-page .fleet-selector .catalog-photo-title{position:static;padding:0 0 10px;background:none;color:var(--ink)}
- body.air-page .fleet-selector [data-cover-title] .catalog-photo::after{display:none}
- body.air-page .fleet-selector .catalog-photo-title span{font-size:12px;color:var(--muted)}
- body.air-page .fleet-selector .catalog-photo-title h3{font:500 23px/1.15 Onest,Arial,sans-serif;color:var(--ink)}
- body.air-page .fleet-selector .catalog-photo{overflow:visible;aspect-ratio:auto;display:flex;flex-direction:column}
- body.air-page .fleet-selector .catalog-photo-window{position:relative;aspect-ratio:16/9;overflow:hidden}
- body.air-page .fleet-selector .catalog-expand{top:auto;bottom:44px}
- body.air-page .fleet-selector .catalog-body{display:block;min-height:0;padding:10px 0}
- body.air-page .fleet-selector .catalog-capacity{max-width:none;min-height:36px}
- .service-page .fleet-gallery>.catalog-card{flex-basis:calc((100% - 12px)/2);width:calc((100% - 12px)/2);min-width:0}
- .service-page .fleet-gallery{gap:12px}
+ .filter-bar[data-sliding-filter] button{padding:10px 8px;font-size:13px}
+ .service-arenda .filter-bar[data-sliding-filter] button{padding-inline:6px;font-size:12px}
+ body.air-page .fleet-selector{width:calc(100% - 32px);padding-block:56px}
+ body.air-page .fleet-selector .fleet-choice-panels{display:flex;gap:20px;align-items:flex-start;overflow-x:auto}
+ body.air-page .fleet-selector .fleet-choice-panels>.catalog-card{flex:0 0 100%;width:100%;min-width:0}
+ body.air-page .fleet-choice-heading{display:block;margin:0 0 24px}
+ body.air-page .fleet-choice-heading h2{font-size:42px;margin:0}
+ body.air-page .fleet-selector .catalog-label{display:block}
+ body.air-page .fleet-selector .catalog-capacity{font-size:14px;max-width:none}
+ body.air-page #fleet::before{width:168px;height:168px;inset:24px 0 auto auto}
+ .fleet-selector-footer{margin-top:28px}
+ body.air-page .fleet-selector .fleet-all-link{min-height:48px;padding:11px 22px;font-size:15px}
+ body.air-page .fleet-selector .fleet-navigation{display:none}
+ body .editorial-booking.photo-enquiry{min-height:0;padding:40px 0;scroll-margin-top:104px}
+ body .editorial-booking.photo-enquiry::before,body .sailing-enquiry::before{background:linear-gradient(180deg,rgba(3,29,45,.62),rgba(3,29,45,.76))}
+ body .editorial-booking.photo-enquiry .editorial-booking-inner{display:grid;grid-template-columns:1fr;gap:28px;width:calc(100% - 40px);min-width:0}
+ body .editorial-booking.photo-enquiry h2{font-size:42px;line-height:1.1;letter-spacing:-.025em;margin:0;max-width:none}
+ body .editorial-booking.photo-enquiry .enquiry-form{width:100%;max-width:none;min-width:0;margin:0;padding:0}
+ body .editorial-booking.photo-enquiry .form-grid{display:grid;grid-template-columns:1fr;gap:16px}
+ body .editorial-booking.photo-enquiry .enquiry-form input{display:block;width:100%;min-width:0;height:52px;margin:8px 0 0;padding:12px 14px;font-size:16px}
+ body .editorial-booking.photo-enquiry .enquiry-form [type=submit]{display:flex;width:100%;max-width:100%;height:auto;min-height:52px;justify-content:space-between;gap:16px;padding:12px 18px;margin:20px 0 0;font-size:15px;line-height:24px;white-space:normal}
+ body .editorial-booking.photo-enquiry .enquiry-form [type=submit] svg{flex:0 0 20px;width:20px;height:20px}
+ body .photo-enquiry .form-note,body .sailing-enquiry .sailing-enquiry-note{margin:12px 0 0;font-size:13px;line-height:1.5;max-width:none}
+ body .sailing-enquiry{min-height:0;padding:40px 0;scroll-margin-top:104px}
+ body .sailing-enquiry .sailing-enquiry-inner{display:grid;grid-template-columns:1fr;width:calc(100% - 40px);min-height:0;gap:32px}
+ body .sailing-enquiry h2{font-size:42px;line-height:1.1;max-width:none;letter-spacing:-.025em;margin:0}
+ body .sailing-enquiry .sailing-enquiry-form{width:100%;max-width:none;margin:0;align-self:auto}
+ body .sailing-enquiry .sailing-enquiry-submit{height:auto;min-height:52px;white-space:normal}
+ body .form-grid[id],body input{scroll-margin-top:104px}
+ body .video-reviews .video-review{flex:0 0 220px;width:220px;max-width:220px}
 }
 @media(prefers-reduced-motion:reduce){.filter-bar[data-sliding-filter] button,.filter-bar[data-filter-ready] .filter-indicator{transition:none}}
+@media(max-width:360px){
+ body .catalog-card .catalog-label{grid-column:1/-1}
+ body .catalog-card .catalog-bottom{grid-column:1/-1;grid-row:3;justify-self:start;margin-top:6px}
+}
