@@ -1,29 +1,27 @@
-/* Mixed card spans adapted from 21st Bento Grid Testimonials, in the site's native type and colors. */
+/* Alternating photograph/review tiles, following zavidovobarn.ru desktop reviews. */
 .sailing-review-grid{display:none}
 @media(max-width:760px){
- body.service-progulki #reviews{display:block;width:calc(100% - 40px);margin:0 20px;padding:48px 0;background:none;border:0;border-radius:0}
+ body.service-progulki #reviews{display:block;width:calc(100% - 32px);margin:0 16px;padding:48px 0;background:none;border:0;border-radius:0}
  body.service-progulki #reviews .reviews-widget-head{padding:0;margin:0 0 24px}
- body.service-progulki #reviews .reviews-widget-kicker{display:none}
- body.service-progulki #reviews h2{max-width:12ch;margin:0 0 14px;font:400 clamp(38px,10.5vw,46px)/1.04 Oranienbaum,Georgia,serif;letter-spacing:-.025em;color:var(--ink)}
- body.service-progulki #reviews .reviews-widget-intro{max-width:30ch;margin:0;color:var(--muted);font:400 14px/1.6 Onest,Arial,sans-serif}
- body.service-progulki #reviews .reviews-widget-head .reviews-platforms,body.service-progulki #reviews .reviews-widget-content{display:none}
- body.service-progulki #reviews .sailing-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- body.service-progulki #reviews .sailing-review-card{display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-width:0;margin:0;padding:20px 16px 12px;border:0;border-radius:16px;background:var(--surface);color:var(--ink)}
- body.service-progulki #reviews .sailing-review-card blockquote{margin:0;padding:0;border:0;color:inherit;font:400 18px/1.4 Onest,Arial,sans-serif;letter-spacing:-.025em;overflow-wrap:break-word}
- body.service-progulki #reviews .sailing-review-card figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:0;min-width:0}
- body.service-progulki #reviews .sailing-review-author{font:500 12px/1.5 Onest,Arial,sans-serif;overflow-wrap:break-word}
- body.service-progulki #reviews .sailing-review-source{display:inline-flex;align-items:center;min-height:44px;max-width:100%;color:var(--muted);font:400 12px/1.4 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
- body.service-progulki #reviews .sailing-review-card--lead{grid-column:1/-1;gap:28px;padding:24px 24px 12px;background:var(--ink);color:var(--sea)}
- body.service-progulki #reviews .sailing-review-card--lead blockquote{max-width:21ch;font-size:26px;line-height:1.25}
- body.service-progulki #reviews .sailing-review-card--lead figcaption{flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
- body.service-progulki #reviews .sailing-review-card--lead .sailing-review-source{color:inherit}
- body.service-progulki #reviews .sailing-review-card--wide{grid-column:1/-1;padding:24px 24px 12px;background:var(--surface-deep)}
- body.service-progulki #reviews .sailing-review-card--wide blockquote{font-size:21px;line-height:1.4;max-width:30ch}
- body.service-progulki #reviews .sailing-review-card--wide figcaption{flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
- body.service-progulki #reviews .sailing-review-source:focus-visible{outline:2px solid currentColor;outline-offset:3px}
- body.service-progulki #reviews .sailing-review-caption{grid-column:1/-1;margin:4px 0 0;color:var(--muted);font:400 12px/1.6 Onest,Arial,sans-serif}
+ body.service-progulki #reviews .reviews-widget-kicker,body.service-progulki #reviews .reviews-widget-intro,body.service-progulki #reviews .reviews-widget-head .reviews-platforms,body.service-progulki #reviews .reviews-widget-content{display:none}
+ body.service-progulki #reviews h2{max-width:14ch;margin:0;font:400 clamp(36px,9.8vw,44px)/1.08 Oranienbaum,Georgia,serif;letter-spacing:-.025em;color:var(--ink)}
+ body.service-progulki #reviews .sailing-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+ body.service-progulki #reviews .sailing-review-photo{min-width:0;min-height:220px;border-radius:12px;overflow:hidden;background:var(--surface)}
+ body.service-progulki #reviews .sailing-review-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;aspect-ratio:3/4}
+ body.service-progulki #reviews .sailing-review-card{display:flex;flex-direction:column;min-width:0;min-height:220px;margin:0;padding:18px 14px 8px;border:0;border-radius:12px;background:var(--ink);color:var(--sea)}
+ body.service-progulki #reviews .sailing-review-card figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;margin:0 0 12px}
+ body.service-progulki #reviews .sailing-review-author{font:500 11px/1.45 Onest,Arial,sans-serif;letter-spacing:.025em;text-transform:uppercase;overflow-wrap:break-word}
+ body.service-progulki #reviews time{font:400 10px/1.5 Onest,Arial,sans-serif;color:inherit}
+ body.service-progulki #reviews .sailing-review-stars{display:block;margin:0 0 12px;font:400 12px/1 Onest,Arial,sans-serif;letter-spacing:1px;color:inherit}
+ body.service-progulki #reviews .sailing-review-card blockquote{margin:0 0 12px;padding:0;border:0;color:inherit;font:400 13px/1.55 Onest,Arial,sans-serif;letter-spacing:0;overflow-wrap:break-word}
+ body.service-progulki #reviews .sailing-review-source{display:flex;align-items:center;min-height:44px;margin-top:auto;color:inherit;font:400 10px/1.4 Onest,Arial,sans-serif;letter-spacing:.025em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+ body.service-progulki #reviews .sailing-review-caption{grid-column:1/-1;margin:12px 0 0;color:var(--muted);font:400 11px/1.6 Onest,Arial,sans-serif}
+ body.service-progulki #reviews .sailing-review-all{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--ink);font:400 12px/1.5 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:5px}
+ body.service-progulki #reviews :is(.sailing-review-source,.sailing-review-all):focus-visible{outline:2px solid currentColor;outline-offset:3px}
 }
-@media(max-width:360px){
- body.service-progulki #reviews .sailing-review-card--small{padding:20px 8px 12px;gap:20px}
- body.service-progulki #reviews .sailing-review-card--small blockquote{font-size:16px;line-height:1.45}
+@media(min-width:500px) and (max-width:760px){
+ body.service-progulki #reviews .sailing-review-card{padding:24px 22px 12px}
+ body.service-progulki #reviews .sailing-review-card blockquote{font-size:15px}
+ body.service-progulki #reviews .sailing-review-author{font-size:13px}
+ body.service-progulki #reviews :is(time,.sailing-review-source){font-size:12px}
 }
