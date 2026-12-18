@@ -1,7 +1,17 @@
 /* Mobile fleet: swipe anywhere on a card to browse yachts. Photo arrows stay independent. */
+/* Approved light sea treatment for every shared booking section. */
+html body .booking-section.direct-booking{background:#dceaf0;color:var(--ink,#142733)}
+html body .direct-booking .direct-booking-inner{border-top:0;padding-top:0}
+html body .direct-booking .direct-booking-intro>p,html body form.direct-enquiry label>span{color:#334e5c}
+html body form.direct-enquiry input:not([type=hidden]){background:#fff;border-color:#b7c9d3}
+html body form.direct-enquiry input[aria-invalid=true]{border-color:#a42424}
+html body form.direct-enquiry button.button[type=submit]{display:inline-flex;justify-content:center;width:fit-content;gap:0;background:var(--action,#2354d8);border-color:var(--action,#2354d8);color:#fff;text-align:center}
+@media(hover:hover){html body form.direct-enquiry button.button[type=submit]:hover{background:var(--action-hover,#1945bf);border-color:var(--action-hover,#1945bf)}}
+html body form.direct-enquiry button.button[type=submit]:active{background:var(--action-hover,#1945bf)}
 @media(max-width:1100px){
  body [data-fleet-gallery] .catalog-photo{touch-action:pan-x pan-y pinch-zoom}
 }
 @media(max-width:760px){
+ html body .booking-section.direct-booking{padding-block:32px}
  html body form.direct-enquiry button.button[type=submit]{display:inline-flex;justify-content:center;gap:0;width:fit-content;min-height:46px;height:auto;padding:11px 24px;font-size:14px;line-height:22px;text-align:center}
 }
