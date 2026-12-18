@@ -1,4 +1,5 @@
-// Horizontal gestures on a photo change that boat's photos; body swipes browse boats.
+// Mobile carousel swipes browse boats, including gestures starting on photos.
+// Standalone galleries keep photo swipes; photo buttons work in either context.
 const readyPhotos=new WeakSet(),readyRails=new WeakSet();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const instant=()=>reduced.matches||document.documentElement.dataset.input==='keyboard';
@@ -32,6 +33,7 @@ export function initFleetGalleries(){
     gallery.addEventListener('pointerdown',event=>{
       suppressUntil=0;
       if(event.pointerType!=='touch'||!event.isPrimary||event.target.closest('button'))return;
+      if(gallery.closest('[data-fleet-gallery]')&&matchMedia('(max-width:1100px)').matches)return;
       gesture={id:event.pointerId,x:event.clientX,y:event.clientY,dragging:false};
     });
     gallery.addEventListener('pointermove',event=>{

@@ -1,0 +1,7 @@
+/* Mobile fleet: swipe anywhere on a card to browse yachts. Photo arrows stay independent. */
+@media(max-width:1100px){
+ body [data-fleet-gallery] .catalog-photo{touch-action:pan-x pan-y pinch-zoom}
+}
+@media(max-width:760px){
+ html body form.direct-enquiry button.button[type=submit]{display:inline-flex;justify-content:center;gap:0;width:fit-content;min-height:46px;height:auto;padding:11px 24px;font-size:14px;line-height:22px;text-align:center}
+}
